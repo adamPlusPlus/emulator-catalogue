@@ -16,3 +16,8 @@ only files whose sha256 changed, verifies them, and falls back to its built-in c
 
 Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
+
+## Licence
+
+[CC-BY-4.0](LICENSE): reuse it freely, crediting "Emulator catalogue (github.com/adamPlusPlus/emulator-catalogue)".
+The package names and launch commands taken from ES-DE for Android are MIT-licensed; see [NOTICE](NOTICE).
