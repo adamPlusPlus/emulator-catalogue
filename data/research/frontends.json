@@ -1,0 +1,1991 @@
+{
+ "fetched": "2026-12-11",
+ "apps": [
+  {
+   "id": "es-de",
+   "name": "ES-DE Frontend",
+   "kind": "frontend",
+   "platforms": [
+    "android",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "MIT (desktop); Android release is paid and partly closed source",
+   "price": "paid",
+   "links": {
+    "github": null,
+    "website": "https://www.es-de.org/",
+    "source": "https://gitlab.com/es-de/emulationstation-de"
+   },
+   "blurb": "A game-console-style menu that lists your games by system with box art and launches them in the emulators you already have installed.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Android (Patreon APK)",
+     "pick": "Most Android users: earliest updates, direct from the developer. Not on Google Play (Google has not approved it).",
+     "sources": [
+      {
+       "kind": "patreon",
+       "url": "https://www.patreon.com/es_de",
+       "note": "Official primary channel; APK and update notices go to patrons. Release posts are locked to members."
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "Android (Samsung Galaxy Store)",
+     "package": "org.es_de.frontend.galaxy",
+     "pick": "Samsung devices, or if you prefer a store purchase with automatic updates.",
+     "sources": [
+      {
+       "kind": "other",
+       "url": "https://galaxystore.samsung.com/detail/org.es_de.frontend.galaxy",
+       "note": "Samsung Galaxy Store listing linked from es-de.org"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "Android (Huawei AppGallery)",
+     "pick": "Huawei devices.",
+     "sources": [
+      {
+       "kind": "other",
+       "url": "https://appgallery.huawei.com/#/app/C111315115",
+       "note": "Huawei AppGallery listing linked from es-de.org; JS-rendered, details not readable"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows installer / portable",
+     "file": "ES-DE_<ver>-x64.exe | ES-DE_<ver>-x64_Portable.zip",
+     "pick": "Installer for a normal PC; portable zip to keep everything in one folder or drive.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.es-de.org/",
+       "note": "Direct links on packages.es-de.org"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS DMG",
+     "file": "ES-DE_<ver>-arm64.dmg | ES-DE_<ver>-x64.dmg",
+     "pick": "arm64 for Apple silicon (M-series), x64 for Intel Macs. macOS 11+.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.es-de.org/"
+      },
+      {
+       "kind": "other",
+       "url": "https://formulae.brew.sh/cask/es-de",
+       "note": "Homebrew cask (linked from es-de.org)"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux AppImage",
+     "file": "ES-DE_x64.AppImage | ES-DE_aarch64.AppImage | ES-DE_x64_SteamDeck.AppImage",
+     "pick": "SteamDeck build for Steam Deck/Steam Machine; x64 for normal PCs; aarch64 for ARM boards.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.es-de.org/"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "3.5.0",
+    "date": "2026-09-30"
+   },
+   "verified": [
+    "https://appgallery.huawei.com/#/app/C111315115",
+    "https://formulae.brew.sh/cask/es-de",
+    "https://galaxystore.samsung.com/detail/org.es_de.frontend.galaxy",
+    "https://gitlab.com/es-de/emulationstation-de",
+    "https://www.es-de.org/",
+    "https://www.patreon.com/es_de"
+   ],
+   "notes": "No Play, F-Droid or IzzyOnDroid listing (org.es_de.frontend 404 on all three). Amazon Appstore listing was pulled. Desktop is free; only Android is paid. Site names git.es-de.org as source host (bot-check page); GitLab repo still loads. AUR/Haiku/FreeBSD packages exist but are community-run or may lag."
+  },
+  {
+   "id": "daijisho",
+   "name": "Daijishō",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "Closed source (assets repo is MIT)",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/TapiocaFox/Daijishou",
+    "website": null
+   },
+   "blurb": "A free, polished Android launcher that turns your phone or handheld into a retro console menu and opens games in your emulators.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.magneticchen.daijishou",
+     "pick": "Everyone: the Play build is the current one.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.magneticchen.daijishou",
+       "note": "Play listing by TapiocaFox; free; updated Dec 2, 2026; version 1.8.2"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "file": "<versionCode>.apk",
+     "pick": "Only if you cannot use Play; several versions behind.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/TapiocaFox/Daijishou/releases/latest",
+       "note": "Latest GitHub release v1.5.0, asset 416.apk; lags Play"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.8.2 (Play)",
+    "date": "2026-12-02"
+   },
+   "verified": [
+    "https://github.com/TapiocaFox/Daijishou",
+    "https://github.com/TapiocaFox/Daijishou/releases",
+    "https://github.com/TapiocaFox/Daijishou/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.magneticchen.daijishou"
+   ],
+   "notes": "README says it will always be free and links only Google Play. Not on F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "beacon",
+   "name": "Beacon Game Launcher",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "Proprietary",
+   "price": "paid",
+   "links": {
+    "github": null,
+    "website": null
+   },
+   "blurb": "A paid Android game launcher that gathers your emulated and Android games into one controller-friendly library.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.radikal.gamelauncher",
+     "pick": "Only official source.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.radikal.gamelauncher",
+       "note": "Play listing by NERDS TAKE OVER; $2.99; updated Dec 7, 2026; version 1.9.0.3"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.9.0.3",
+    "date": "2026-12-07"
+   },
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.radikal.gamelauncher"
+   ],
+   "notes": "Play is the only official channel; 'free/mod' APK sites are unofficial modified copies. Not on F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "pegasus",
+   "name": "Pegasus Frontend",
+   "kind": "frontend",
+   "platforms": [
+    "android",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "beta",
+   "license": "GPL-3.0-or-later",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/mmatyas/pegasus-frontend",
+    "website": "https://pegasus-frontend.org/"
+   },
+   "blurb": "A free, highly themeable game launcher for PC, Android and small Linux boards that shows your collection and starts each game in your emulator.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Android APK",
+     "file": "pegasus-fe_<ver>_android64.apk | pegasus-fe_<ver>_android.apk",
+     "pick": "android64 for modern 64-bit devices; android (32-bit) for old ones. Stable alpha16 ships only android.apk.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/mmatyas/pegasus-frontend/releases/latest",
+       "note": "Latest release is a weekly build: weekly_2024w38 (2024-10-05)"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/mmatyas/pegasus-frontend/releases/tag/alpha16",
+       "note": "Stable: alpha16"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows zip",
+     "file": "pegasus-fe_<ver>_win-mingw-static.zip",
+     "pick": "Extract and run.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/mmatyas/pegasus-frontend/releases/latest"
+      },
+      {
+       "kind": "site",
+       "url": "https://pegasus-frontend.org/",
+       "note": "Download page (links load dynamically from GitHub)"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS zip",
+     "file": "pegasus-fe_<ver>_macos-static.zip",
+     "pick": "macOS 10.13+.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/mmatyas/pegasus-frontend/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux",
+     "file": "pegasus-fe_<ver>_x11-static.zip | pegasus-frontend_<ver>_amd64.deb | pegasus-fe_<ver>_rpi4-static.zip",
+     "pick": "Flathub for desktop Linux; .deb for Debian/Ubuntu; rpi*/odroid zips for those boards.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/org.pegasus_frontend.Pegasus",
+       "note": "Verified on Flathub; 'Alpha 15' build from 2025-03-31"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/mmatyas/pegasus-frontend/releases/latest"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "weekly_2024w38 (stable alpha16)",
+    "date": "2024-10-05"
+   },
+   "verified": [
+    "https://flathub.org/apps/org.pegasus_frontend.Pegasus",
+    "https://github.com/mmatyas/pegasus-frontend",
+    "https://github.com/mmatyas/pegasus-frontend/releases/latest",
+    "https://github.com/mmatyas/pegasus-frontend/releases/tag/alpha16",
+    "https://pegasus-frontend.org/"
+   ],
+   "notes": "Still labelled alpha; no new release since Oct 2024 though the repo has recent commits. Not on Play, F-Droid or IzzyOnDroid (org.pegasus_frontend.android 404). Repo license shows NOASSERTION; GPL-3.0+ per Flathub."
+  },
+  {
+   "id": "launchbox",
+   "name": "LaunchBox / Big Box",
+   "kind": "frontend",
+   "platforms": [
+    "windows",
+    "android"
+   ],
+   "status": "active",
+   "license": "Proprietary",
+   "price": "freemium",
+   "links": {
+    "github": null,
+    "website": "https://www.launchbox-app.com/"
+   },
+   "blurb": "A popular game library manager that imports your games, downloads artwork and launches emulators; Big Box is its TV-style full-screen mode.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "LaunchBox for Windows",
+     "file": "LaunchBox-Setup.exe",
+     "pick": "Free forever. Premium (Regular or Lifetime, one-time) adds Big Box, themes and more.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.launchbox-app.com/windows/download",
+       "note": "Email address requested before the download link"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "LaunchBox for Android",
+     "pick": "Free up to 100 games; Premium unlocks unlimited. Android 8+ (10+ recommended).",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.launchbox-app.com/android/download",
+       "note": "Direct APK via emailed link; not on Google Play"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "not shown (site loads version dynamically)",
+    "date": null
+   },
+   "verified": [
+    "https://www.launchbox-app.com/",
+    "https://www.launchbox-app.com/android",
+    "https://www.launchbox-app.com/android/download",
+    "https://www.launchbox-app.com/premium",
+    "https://www.launchbox-app.com/windows/download"
+   ],
+   "notes": "Android app left Google Play in 2020 (com.unbrokensoftware.launchbox 404); Play buyers can ask support to move the license. Premium prices load dynamically and were not readable. Windows and Android Premium are separate (bundle available)."
+  },
+  {
+   "id": "reset-collection",
+   "name": "RESET Collection",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "Proprietary",
+   "price": "paid",
+   "links": {
+    "github": null,
+    "website": null
+   },
+   "blurb": "A paid Android frontend that scrapes box art and game info for your own ROM backups and can act as your home screen.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.retroloungelab.resetcollection",
+     "pick": "Only official source.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection",
+       "note": "Play listing by Retro Lounge Lab; $4.99; updated Nov 19, 2026; version 2.1"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.1",
+    "date": "2026-11-19"
+   },
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection"
+   ],
+   "notes": "Not on F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "iisu",
+   "name": "iiSU",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "beta",
+   "license": "Not stated (no license file)",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/iisu-network/iiSU",
+    "website": "https://iisu.network"
+   },
+   "blurb": "An early-alpha Android frontend styled after classic console menus, built for single- and dual-screen handhelds.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "file": "iiSU-Alpha-<minor>.apk",
+     "pick": "Only official build; has a built-in updater and works with Obtainium.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/iisu-network/iiSU/releases/latest",
+       "note": "Release 0.0.7.5, asset iiSU-Alpha-7.5.apk"
+      },
+      {
+       "kind": "site",
+       "url": "https://iisu.network",
+       "note": "Links to the GitHub release"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "0.0.7.5 (Alpha)",
+    "date": "2026-11-09"
+   },
+   "verified": [
+    "https://github.com/iisu-network/iiSU",
+    "https://github.com/iisu-network/iiSU/releases/latest",
+    "https://iisu.network"
+   ],
+   "notes": "Alpha. No Play listing found; package not confirmed. Site has a Ko-fi; its price FAQ is unanswered (download currently free)."
+  },
+  {
+   "id": "console-launcher",
+   "name": "Console Launcher",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "Not stated",
+   "price": "freemium",
+   "links": {
+    "github": "https://github.com/likeich/console-launcher",
+    "website": null
+   },
+   "blurb": "A controller-first Android home screen that makes a phone feel like a handheld console, with a built-in emulation frontend.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.k2.consolelauncher",
+     "pick": "Most users; stable release, optional one-time premium unlock.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.k2.consolelauncher",
+       "note": "Play listing by Kyle Eichlin; free with in-app purchases; updated Apr 10, 2026"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "GitHub beta APK",
+     "file": "ConsoleLauncher-v<ver>.apk",
+     "pick": "Testers who want the newer 2.0 emulation features early; README says GitHub has the most up-to-date versions.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/likeich/console-launcher/releases/latest",
+       "note": "v2.0.0-beta.8.10, asset ConsoleLauncher-v2.0.0-beta.8.10.apk"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.0.0-beta.8.10 (GitHub)",
+    "date": "2026-11-27"
+   },
+   "verified": [
+    "https://github.com/likeich/console-launcher",
+    "https://github.com/likeich/console-launcher/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.k2.consolelauncher"
+   ],
+   "notes": "Not on F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "cocoon",
+   "name": "Cocoon (formerly CocoonFE / Cocoon Shell)",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "beta",
+   "license": "Not stated (no license file)",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/KansoMirai/CocoonFE",
+    "website": null
+   },
+   "blurb": "A customisable Android launcher for retro handhelds, best known for proper dual-screen support on devices like the AYN Thor.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "file": "cocoon-beta-<ver-with-dashes>.apk",
+     "pick": "Only official build; README offers Obtainium for updates.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/KansoMirai/CocoonFE/releases/latest",
+       "note": "beta-3.13, asset cocoon-beta-3-13.apk"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "beta-3.13",
+    "date": "2026-12-09"
+   },
+   "verified": [
+    "https://github.com/KansoMirai/CocoonFE",
+    "https://github.com/KansoMirai/CocoonFE/releases/latest",
+    "https://github.com/inssekt/CocoonFE"
+   ],
+   "notes": "Old repo inssekt/CocoonFE redirects to KansoMirai/CocoonFE. Not on Play. Package not confirmed, so F-Droid/Izzy not checked by package. Linux/Windows versions planned."
+  },
+  {
+   "id": "lemuroid",
+   "name": "Lemuroid",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/Swordfish90/Lemuroid",
+    "website": null
+   },
+   "blurb": "An all-in-one Android emulator app: the emulators (libretro cores) are built in, so you just point it at your games and play.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.swordfish.lemuroid",
+     "pick": "Most users.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.swordfish.lemuroid",
+       "note": "Play listing by Filippo Scognamiglio; free; updated Apr 19, 2026; version 1.17.0"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "F-Droid",
+     "package": "com.swordfish.lemuroid",
+     "pick": "If you avoid Google services; built from source.",
+     "sources": [
+      {
+       "kind": "fdroid",
+       "url": "https://f-droid.org/packages/com.swordfish.lemuroid/",
+       "note": "F-Droid main repo; version 1.17.0 (added Apr 29, 2026)"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "package": "com.swordfish.lemuroid",
+     "file": "lemuroid-app-free-dynamic-release.apk",
+     "pick": "Sideloading without a store.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/latest",
+       "note": "1.17.0, asset lemuroid-app-free-dynamic-release.apk"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.17.0",
+    "date": "2026-04-21"
+   },
+   "verified": [
+    "https://f-droid.org/packages/com.swordfish.lemuroid/",
+    "https://github.com/Swordfish90/Lemuroid",
+    "https://github.com/Swordfish90/Lemuroid/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.swordfish.lemuroid"
+   ],
+   "notes": "Self-contained emulator app rather than a launcher for other emulators. Play, F-Droid and GitHub builds are signed differently, so switching needs a reinstall."
+  },
+  {
+   "id": "argosy",
+   "name": "Argosy",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/rommapp/argosy-launcher",
+    "website": null
+   },
+   "blurb": "A gamepad-first Android launcher from the RomM project that can sync your library, saves and your own game files from a RomM server.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "package": "com.nendo.argosy",
+     "file": "argosy-v<ver>-arm64.apk | argosy-v<ver>-arm32.apk | argosy-v<ver>.apk",
+     "pick": "arm64 for almost all current handhelds/phones; arm32 for old 32-bit devices; plain apk is the universal build.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/rommapp/argosy-launcher/releases/latest",
+       "note": "v3.5.0, assets argosy-v3.5.0-arm64.apk, argosy-v3.5.0-arm32.apk, argosy-v3.5.0.apk"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "3.5.0",
+    "date": "2026-12-10"
+   },
+   "verified": [
+    "https://github.com/rommapp/argosy-launcher",
+    "https://github.com/rommapp/argosy-launcher/releases/latest"
+   ],
+   "notes": "RomM server optional (local-only use works). Android 8+. Not on Play, F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "titanius",
+   "name": "Titanius Launcher",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "beta",
+   "license": "MIT",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/dsolonenko/titanius-launcher",
+    "website": null
+   },
+   "blurb": "A minimal, controller-first Android launcher that can reuse ROM folders already scraped by AmberELEC, JELOS or ArkOS.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "GitHub APK",
+     "package": "app.titanius.launcher",
+     "file": "titanius-launcher-<ver>.apk",
+     "pick": "Only official build.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/dsolonenko/titanius-launcher/releases/latest",
+       "note": "0.5.228, asset titanius-launcher-0.5.228.apk"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "0.5.228",
+    "date": "2026-09-05"
+   },
+   "verified": [
+    "https://github.com/dsolonenko/titanius-launcher",
+    "https://github.com/dsolonenko/titanius-launcher/releases/latest"
+   ],
+   "notes": "README calls it experimental. Not on Play, F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "plain-launcher",
+   "name": "Plain Launcher",
+   "kind": "frontend",
+   "platforms": [
+    "android",
+    "windows",
+    "linux"
+   ],
+   "status": "active",
+   "license": "MIT",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/BokoYoss/plain-launcher",
+    "website": null
+   },
+   "blurb": "A minimal, button-driven emulation frontend and app launcher made in Godot, mainly for Android handhelds.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Android APK",
+     "file": "PlainLauncher.apk",
+     "pick": "Main, best-tested build; can be the home launcher.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/BokoYoss/plain-launcher/releases/latest",
+       "note": "v32, asset PlainLauncher.apk"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows zip (experimental)",
+     "file": "PlainLauncher-windows.zip",
+     "pick": "PC testing; less tested.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/BokoYoss/plain-launcher/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux / Steam Deck / PortMaster",
+     "file": "PlainLauncher-linux.zip | PlainLauncher-portmaster.zip",
+     "pick": "linux zip for PC/Steam Deck; portmaster zip for muOS/ROCKNIX/Knulli-style handhelds (drop into PortMaster autoinstall).",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/BokoYoss/plain-launcher/releases/latest"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "v32",
+    "date": "2026-11-08"
+   },
+   "verified": [
+    "https://github.com/BokoYoss/plain-launcher",
+    "https://github.com/BokoYoss/plain-launcher/releases/latest"
+   ],
+   "notes": "Not on Play; package not confirmed."
+  },
+  {
+   "id": "blip-launcher",
+   "name": "Blip Launcher",
+   "kind": "frontend",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "Proprietary",
+   "price": "freemium",
+   "links": {
+    "github": null,
+    "website": null
+   },
+   "blurb": "A Google Play launcher for Android handhelds that puts your games and emulators behind a console-like home screen.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Google Play",
+     "package": "com.bliplauncher",
+     "pick": "Only official source found.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=com.bliplauncher",
+       "note": "Play listing by Endika Gutierrez; free with in-app purchases; updated Dec 3, 2026; version 1.7.1"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.7.1",
+    "date": "2026-12-03"
+   },
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.bliplauncher"
+   ],
+   "notes": "Lightly checked: Play listing only. Not on F-Droid or IzzyOnDroid."
+  },
+  {
+   "id": "obtainium",
+   "name": "Obtainium",
+   "kind": "helper",
+   "platforms": [
+    "android"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/ImranR98/Obtainium",
+    "website": "https://obtainium.imranr.dev"
+   },
+   "blurb": "An Android app that installs and updates other apps straight from their official GitHub/GitLab/website release pages, handy for emulators not on Play.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "GitHub / IzzyOnDroid build",
+     "package": "dev.imranr.obtainium",
+     "file": "app-arm64-v8a-release.apk | app-armeabi-v7a-release.apk | app-x86_64-release.apk | app-release.apk",
+     "pick": "Most users; arm64-v8a for modern devices, app-release.apk is universal.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/ImranR98/Obtainium/releases/latest",
+       "note": "v1.7.5"
+      },
+      {
+       "kind": "izzy",
+       "url": "https://apt.izzysoft.de/fdroid/index/apk/dev.imranr.obtainium",
+       "note": "IzzyOnDroid; version 1.7.5"
+      }
+     ]
+    },
+    {
+     "os": "android",
+     "name": "F-Droid build",
+     "package": "dev.imranr.obtainium.fdroid",
+     "file": "app-arm64-v8a-fdroid-release.apk | app-fdroid-release.apk",
+     "pick": "If you use F-Droid. Different package from the main build, so the two do not update each other.",
+     "sources": [
+      {
+       "kind": "fdroid",
+       "url": "https://f-droid.org/packages/dev.imranr.obtainium.fdroid/",
+       "note": "F-Droid main repo; version 1.7.4"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/ImranR98/Obtainium/releases/latest",
+       "note": "Same flavour also on GitHub"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.7.5",
+    "date": "2026-11-23"
+   },
+   "verified": [
+    "https://apt.izzysoft.de/fdroid/index/apk/dev.imranr.obtainium",
+    "https://f-droid.org/packages/dev.imranr.obtainium.fdroid/",
+    "https://github.com/ImranR98/Obtainium",
+    "https://github.com/ImranR98/Obtainium/releases/latest",
+    "https://obtainium.imranr.dev"
+   ],
+   "notes": "Not on Google Play. Already in emulator-sources.json as id 'obtainium'."
+  },
+  {
+   "id": "kodi",
+   "name": "Kodi (with game add-ons)",
+   "kind": "frontend",
+   "platforms": [
+    "android",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-2.0-or-later",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/xbmc/xbmc",
+    "website": "https://kodi.tv/"
+   },
+   "blurb": "A free media-centre app; its Games feature with libretro-based add-ons can also browse and play retro games, but it is mainly for video and music.",
+   "builds": [
+    {
+     "os": "android",
+     "name": "Android",
+     "package": "org.xbmc.kodi",
+     "file": "kodi-<ver>-Omega-arm64-v8a.apk | kodi-<ver>-Omega-armeabi-v7a.apk",
+     "pick": "Play for easy updates; F-Droid/site APK carry the newer 21.3. arm64-v8a for modern devices.",
+     "sources": [
+      {
+       "kind": "playStore",
+       "url": "https://play.google.com/store/apps/details?id=org.xbmc.kodi",
+       "note": "Play listing by Kodi Foundation; updated Feb 5, 2025; version 21.2"
+      },
+      {
+       "kind": "fdroid",
+       "url": "https://f-droid.org/packages/org.xbmc.kodi/",
+       "note": "F-Droid main repo; version 21.3"
+      },
+      {
+       "kind": "site",
+       "url": "https://kodi.tv/download/android/",
+       "note": "APKs via mirrors.kodi.tv"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows",
+     "file": "kodi-<ver>-Omega-x64.exe | kodi-<ver>-Omega-x86.exe",
+     "pick": "Store for automatic updates; x64 installer otherwise.",
+     "sources": [
+      {
+       "kind": "msstore",
+       "url": "https://apps.microsoft.com/detail/9nblggh4t892",
+       "note": "Microsoft Store listing by Kodi Foundation"
+      },
+      {
+       "kind": "site",
+       "url": "https://kodi.tv/download/windows/"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS",
+     "file": "kodi-<ver>-Omega-arm64.dmg | kodi-<ver>-Omega-x86_64.dmg",
+     "pick": "arm64 for Apple silicon, x86_64 for Intel.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://kodi.tv/download/macos/"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux",
+     "pick": "Flathub for most distros.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/tv.kodi.Kodi",
+       "note": "Verified; 21.3-Omega"
+      },
+      {
+       "kind": "site",
+       "url": "https://kodi.tv/download/linux/"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "21.3-Omega",
+    "date": "2025-10-31"
+   },
+   "verified": [
+    "https://apps.microsoft.com/detail/9nblggh4t892",
+    "https://f-droid.org/packages/org.xbmc.kodi/",
+    "https://flathub.org/apps/tv.kodi.Kodi",
+    "https://github.com/xbmc/xbmc",
+    "https://kodi.tv/",
+    "https://kodi.tv/download/",
+    "https://kodi.tv/download/android/",
+    "https://kodi.tv/download/linux/",
+    "https://kodi.tv/download/macos/",
+    "https://kodi.tv/download/windows/",
+    "https://play.google.com/store/apps/details?id=org.xbmc.kodi"
+   ],
+   "notes": "A note entry, not a dedicated emulation frontend. Avoid third-party Kodi 'builds' and repos that bundle ROMs. kodi.tv refused WebFetch (403) but answered direct requests (200)."
+  },
+  {
+   "id": "playnite",
+   "name": "Playnite",
+   "kind": "frontend",
+   "platforms": [
+    "windows"
+   ],
+   "status": "active",
+   "license": "MIT",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/JosefNemec/Playnite",
+    "website": "https://playnite.link/"
+   },
+   "blurb": "A free, open-source Windows library that unifies Steam, GOG, Epic and emulated games in one place, with a TV-friendly fullscreen mode.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Installer / portable",
+     "file": "PlayniteInstaller.exe | Playnite<ver-no-dot>.exe | <ver>.7z",
+     "pick": "Installer for most; the .7z package for a portable install; NNtoNN.exe files are in-place update patches.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://playnite.link/download.html",
+       "note": "Links https://playnite.link/download/PlayniteInstaller.exe"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/JosefNemec/Playnite/releases/latest",
+       "note": "10.67, assets Playnite1067.exe, 10.67.7z, patches 1065to1067.exe / 1066to1067.exe"
+      },
+      {
+       "kind": "forge",
+       "url": "https://codeberg.org/Playnite/Playnite",
+       "note": "Named as an official source on playnite.link"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "10.67",
+    "date": "2026-12-09"
+   },
+   "verified": [
+    "https://codeberg.org/Playnite/Playnite",
+    "https://github.com/JosefNemec/Playnite",
+    "https://github.com/JosefNemec/Playnite/releases/latest",
+    "https://playnite.link/",
+    "https://playnite.link/download.html"
+   ],
+   "notes": "Not in Microsoft Store (only an unrelated 'Playnite for Command Palette' add-on). playnite.link failed scripted TLS checks; page read via WebFetch. download.html now 302-redirects to playnite.link (home page, 200); installer link was read from download.html earlier the same day."
+  },
+  {
+   "id": "retrobat",
+   "name": "RetroBat",
+   "kind": "frontend",
+   "platforms": [
+    "windows"
+   ],
+   "status": "active",
+   "license": "Open source (repo license shows NOASSERTION)",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/RetroBat-Official/retrobat",
+    "website": "https://www.retrobat.org/"
+   },
+   "blurb": "A ready-made Windows bundle of EmulationStation plus automatic emulator setup, so you get a console-style menu with little configuration.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Setup",
+     "file": "RetroBat-v<ver>-stable-win64-setup.exe | RetroBat-v<ver>-stable-win64-setup_7z.exe",
+     "pick": "Either works; _7z variant is a self-extracting archive. Internet needed: emulators download on first use.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/RetroBat-Official/retrobat/releases/latest",
+       "note": "8.4.1"
+      },
+      {
+       "kind": "site",
+       "url": "https://www.retrobat.org/en/download/",
+       "note": "Primary button points to the GitHub release; alternative links on retrobat.org and retrobat.ovh"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "8.4.1",
+    "date": "2026-12-05"
+   },
+   "verified": [
+    "https://github.com/RetroBat-Official/retrobat",
+    "https://github.com/RetroBat-Official/retrobat/releases/latest",
+    "https://www.retrobat.org/",
+    "https://www.retrobat.org/en/download/"
+   ],
+   "notes": "No ROMs or BIOS included. The older github.com/kaylh/RetroBat archive is not the release channel."
+  },
+  {
+   "id": "attract-mode",
+   "name": "Attract-Mode",
+   "kind": "frontend",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/mickelson/attract",
+    "website": "https://attractmode.org/"
+   },
+   "blurb": "A lightweight, highly customisable arcade-cabinet style frontend for launching emulators from a big-screen menu.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Windows zip",
+     "file": "attract-v<ver>-win64.zip | attract-v<ver>-win32.zip",
+     "pick": "win64 for modern PCs.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/mickelson/attract/releases/latest",
+       "note": "v2.7.0"
+      },
+      {
+       "kind": "site",
+       "url": "https://attractmode.org/download.html"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS app (older)",
+     "file": "attract-v2.6.1.dmg",
+     "pick": "Only Mac build; older than Windows. Consider Attract-Mode Plus.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://attractmode.org/download.html",
+       "note": "v2.6.1 DMG hosted on GitHub"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux (source)",
+     "pick": "Build from source or use RetroPie's experimental package.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://attractmode.org/download.html",
+       "note": "Source tarball + compile guide; AUR/PPA are unofficial"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.7.0",
+    "date": "2023-06-11"
+   },
+   "verified": [
+    "https://attractmode.org/",
+    "https://attractmode.org/download.html",
+    "https://github.com/mickelson/attract",
+    "https://github.com/mickelson/attract/releases/latest"
+   ],
+   "notes": "No release since 2023; active development continues in the Attract-Mode Plus fork."
+  },
+  {
+   "id": "attract-mode-plus",
+   "name": "Attract-Mode Plus",
+   "kind": "frontend",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/oomek/attractplus",
+    "website": null
+   },
+   "blurb": "The actively developed fork of Attract-Mode, an arcade-cabinet style frontend with prebuilt packages for Windows, Mac, Linux and Raspberry Pi.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Windows",
+     "file": "attractplus_<ver>_Windows.7z",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/oomek/attractplus/releases/latest",
+       "note": "3.2.3"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS",
+     "file": "attractplus_<ver>_MacOS.7z",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/oomek/attractplus/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux .deb",
+     "file": "attractplus_<ver>_ubuntu-24.04_X11_amd64.deb | attractplus_<ver>_ubuntu-24.04_KMS_amd64.deb | attractplus_<ver>_bookworm_arm64_KMS.deb",
+     "pick": "Match your distro (ubuntu-22.04/24.04, Debian bullseye/bookworm) and arch; X11 for desktops, KMS for running without a desktop (cabinets, Raspberry Pi).",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/oomek/attractplus/releases/latest"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "3.2.3",
+    "date": "2026-04-03"
+   },
+   "verified": [
+    "https://github.com/oomek/attractplus",
+    "https://github.com/oomek/attractplus/releases/latest"
+   ],
+   "notes": "attractplus.org did not resolve; GitHub is the verified official source."
+  },
+  {
+   "id": "hyperspin",
+   "name": "HyperSpin 2",
+   "kind": "frontend",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "status": "active",
+   "license": "Proprietary",
+   "price": "freemium",
+   "links": {
+    "github": null,
+    "website": "https://hyperspin-fe.com"
+   },
+   "blurb": "A flashy arcade-style frontend with spinning wheels and animated themes; free for up to 10 systems, one-time paid upgrade for more.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "HyperHQ setup (Windows)",
+     "pick": "Installs via the HyperHQ setup app.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://hyperspin-fe.com/get-hyperspin/"
+      },
+      {
+       "kind": "site",
+       "url": "https://downloads.hyperspin-fe.com/",
+       "note": "Official download host"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "HyperHQ setup (Linux)",
+     "file": "HyperHQ_Setup_Latest.run",
+     "pick": "Bazzite, SteamOS desktop mode, Ubuntu, Fedora, Arch, CachyOS.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://hyperspin-fe.com/get-hyperspin/",
+       "note": "Linux link: downloads.hyperspin-fe.com/releases/HyperHQ_Setup_Latest.run"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "not stated",
+    "date": null
+   },
+   "verified": [
+    "https://downloads.hyperspin-fe.com/",
+    "https://hyperspin-fe.com",
+    "https://hyperspin-fe.com/get-hyperspin/"
+   ],
+   "notes": "Free tier up to 10 systems; Platinum is a one-time $50. Ships no games. Pre-loaded 'HyperSpin drives' sold or shared online are piracy, not official. Not on Steam (Steam 'Hyperspin' is an unrelated game)."
+  },
+  {
+   "id": "lutris",
+   "name": "Lutris",
+   "kind": "frontend",
+   "platforms": [
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0-or-later",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/lutris/lutris",
+    "website": "https://lutris.net/"
+   },
+   "blurb": "A Linux game manager that installs and launches PC games, Windows games via Wine, and emulators from one library.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "Flathub",
+     "pick": "Easiest on any distro.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/net.lutris.Lutris",
+       "note": "Verified; 0.5.23"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "GitHub / distro packages",
+     "file": "Lutris-<ver>-x86_64.AppImage | lutris_<ver>_all.deb",
+     "pick": "AppImage for any distro without Flatpak; .deb for Debian/Ubuntu.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/lutris/lutris/releases/latest",
+       "note": "v0.5.23"
+      },
+      {
+       "kind": "site",
+       "url": "https://lutris.net/downloads",
+       "note": "Lists distro repos, PPA, openSUSE OBS, tarball"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "0.5.23",
+    "date": "2026-11-26"
+   },
+   "verified": [
+    "https://flathub.org/apps/net.lutris.Lutris",
+    "https://github.com/lutris/lutris",
+    "https://github.com/lutris/lutris/releases/latest",
+    "https://lutris.net/",
+    "https://lutris.net/downloads"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "gamehub",
+   "name": "GameHub",
+   "kind": "frontend",
+   "platforms": [
+    "linux"
+   ],
+   "status": "discontinued",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/tkashkin/GameHub",
+    "website": null
+   },
+   "blurb": "A Linux game library app for Steam, GOG, Humble and emulators; no longer maintained.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "GitHub (last release)",
+     "file": "GameHub-<ver>-bionic-amd64.deb | GameHub-jammy-<ver>-<commit>-x86_64.AppImage | GameHub-jammy-<ver>-<commit>.flatpak",
+     "pick": "Existing users only; prefer Lutris, Heroic or Cartridges.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/tkashkin/GameHub/releases/latest",
+       "note": "0.16.3-2-master (2022-05-24)"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "0.16.3-2-master",
+    "date": "2022-05-24"
+   },
+   "verified": [
+    "https://github.com/tkashkin/GameHub",
+    "https://github.com/tkashkin/GameHub/releases/latest"
+   ],
+   "notes": "Repository archived. Flathub page com.github.tkashkin.gamehub returns 404 (removed)."
+  },
+  {
+   "id": "cartridges",
+   "name": "Cartridges",
+   "kind": "frontend",
+   "platforms": [
+    "linux",
+    "windows",
+    "mac"
+   ],
+   "status": "active",
+   "license": "GPL-3.0-or-later",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/kra-mo/cartridges",
+    "website": null,
+    "source": "https://codeberg.org/kramo/cartridges"
+   },
+   "blurb": "A simple GNOME game launcher that imports games from Steam, Lutris, Heroic, emulators and more into one clean grid.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "Flathub",
+     "pick": "Main, recommended build.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/page.kramo.Cartridges",
+       "note": "Verified; 2.13.1 (2025-09-24)"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows / macOS",
+     "file": "Cartridges.Windows.exe | Cartridges.macOS.zip",
+     "pick": "Windows/mac builds lag the Flathub release.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/kra-mo/cartridges/releases/latest",
+       "note": "v2.12.1; GitHub is a mirror of Codeberg"
+      },
+      {
+       "kind": "forge",
+       "url": "https://codeberg.org/kramo/cartridges",
+       "note": "Primary repo"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.13.1 (Flathub)",
+    "date": "2025-09-24"
+   },
+   "verified": [
+    "https://codeberg.org/kramo/cartridges",
+    "https://flathub.org/apps/page.kramo.Cartridges",
+    "https://github.com/kra-mo/cartridges",
+    "https://github.com/kra-mo/cartridges/releases/latest"
+   ],
+   "notes": "Development moved to Codeberg; GitHub repo says 'Mirrored from codeberg.org/kramo/cartridges'. Codeberg releases not individually checked."
+  },
+  {
+   "id": "romm",
+   "name": "RomM",
+   "kind": "helper",
+   "platforms": [
+    "linux",
+    "windows",
+    "mac"
+   ],
+   "status": "active",
+   "license": "AGPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/rommapp/romm",
+    "website": "https://romm.app"
+   },
+   "blurb": "A self-hosted web app that organises your own ROM collection with artwork and metadata and lets you browse, download or play it in a browser.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "Docker (self-hosted server)",
+     "pick": "Run on a NAS or home server with Docker; any OS with Docker works.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/rommapp/romm/releases/latest",
+       "note": "5.5.2; no binary assets, distributed as a container image"
+      },
+      {
+       "kind": "site",
+       "url": "https://docs.romm.app/latest/getting-started/quick-start/",
+       "note": "Official install guide"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "5.5.2",
+    "date": "2026-12-08"
+   },
+   "verified": [
+    "https://docs.romm.app/latest/getting-started/quick-start/",
+    "https://github.com/rommapp/romm",
+    "https://github.com/rommapp/romm/releases/latest",
+    "https://romm.app"
+   ],
+   "notes": "Server software, not a desktop app. Companion clients: Argosy (Android) and a Playnite plugin. Container registry page not checked."
+  },
+  {
+   "id": "emudeck",
+   "name": "EmuDeck",
+   "kind": "helper",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/dragoonDorise/EmuDeck",
+    "website": "https://www.emudeck.com"
+   },
+   "blurb": "A setup tool that installs and configures emulators, ES-DE, Steam ROM Manager and controls for Steam Deck, Linux and Windows in one go.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "SteamOS / Linux AppImage",
+     "file": "EmuDeck-<ver>-x86_64.AppImage | EmuDeck-<ver>-arm64.AppImage",
+     "pick": "Steam Deck/Steam Machine and desktop Linux (x86_64).",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/EmuDeck/emudeck-electron/releases/latest",
+       "note": "Installer app v2.7.1"
+      },
+      {
+       "kind": "site",
+       "url": "https://www.emudeck.com",
+       "note": "Official site (JS-rendered; links not readable by script)"
+      }
+     ]
+    },
+    {
+     "os": "windows",
+     "name": "Windows installer",
+     "file": "EmuDeck-Setup-<ver>.exe",
+     "pick": "Windows 10/11 64-bit handhelds and PCs.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/EmuDeck/emudeck-electron/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Early access (Patreon)",
+     "pick": "Only to support development and test pre-releases.",
+     "sources": [
+      {
+       "kind": "patreon",
+       "url": "https://www.patreon.com/dragoonDorise",
+       "note": "Official Patreon; early-access builds for supporters"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.7.1",
+    "date": "2026-09-29"
+   },
+   "verified": [
+    "https://emudeck.github.io/how-to-install-emudeck/windows/",
+    "https://github.com/EmuDeck/emudeck-electron/releases/latest",
+    "https://github.com/dragoonDorise/EmuDeck",
+    "https://www.emudeck.com",
+    "https://www.patreon.com/dragoonDorise"
+   ],
+   "notes": "Does not supply ROMs or BIOS. Scripts repo dragoonDorise/EmuDeck tags (2.7EA) carry no assets; installer binaries are on EmuDeck/emudeck-electron. macOS status unclear (reported beta), not verified."
+  },
+  {
+   "id": "retrodeck",
+   "name": "RetroDECK",
+   "kind": "helper",
+   "platforms": [
+    "linux"
+   ],
+   "status": "beta",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/RetroDECK/RetroDECK",
+    "website": "https://retrodeck.net"
+   },
+   "blurb": "An all-in-one Flatpak for Steam Deck and Linux that packs ES-DE plus many emulators, pre-configured, in a single sandboxed app.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "Flathub",
+     "pick": "Everyone: install from Discover/Flathub.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/net.retrodeck.retrodeck",
+       "note": "Verified; 0.10.10b"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "GitHub flatpak bundle",
+     "file": "RetroDECK.flatpak",
+     "pick": "Offline install or testing; Flathub preferred for updates.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/RetroDECK/RetroDECK/releases/latest",
+       "note": "0.10.10b"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "0.10.10b",
+    "date": "2026-10-03"
+   },
+   "verified": [
+    "https://flathub.org/apps/net.retrodeck.retrodeck",
+    "https://github.com/RetroDECK/RetroDECK",
+    "https://github.com/RetroDECK/RetroDECK/releases/latest",
+    "https://retrodeck.net",
+    "https://retrodeck.readthedocs.io/en/latest/"
+   ],
+   "notes": "Still 0.x (beta). No ROMs or BIOS included."
+  },
+  {
+   "id": "steam-rom-manager",
+   "name": "Steam ROM Manager",
+   "kind": "helper",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/SteamGridDB/steam-rom-manager",
+    "website": "https://steamgriddb.github.io/steam-rom-manager/"
+   },
+   "blurb": "Adds your emulated games to Steam as shortcuts with artwork, so you can launch them from Steam's Big Picture or Game Mode.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Windows",
+     "file": "Steam-ROM-Manager-Setup-<ver>.exe | Steam-ROM-Manager-portable-<ver>.exe | Steam-ROM-Manager-<ver>.msi | Steam-ROM-Manager-<ver>-arm64.msi",
+     "pick": "Setup exe for most; portable exe needs no install; arm64 msi for ARM PCs.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/SteamGridDB/steam-rom-manager/releases/latest",
+       "note": "v2.6.3"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS",
+     "file": "Steam-ROM-Manager-<ver>-arm64.dmg | Steam-ROM-Manager-<ver>.dmg",
+     "pick": "arm64 for Apple silicon; plain dmg for Intel.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/SteamGridDB/steam-rom-manager/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux",
+     "file": "Steam-ROM-Manager-<ver>.AppImage | steam-rom-manager_<ver>_amd64.deb | srm-cli-<ver>-linux-x64.tar.gz",
+     "pick": "Flathub or AppImage on Steam Deck; srm-cli for scripting.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/com.steamgriddb.steam-rom-manager",
+       "note": "Verified; 2.6.3"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/SteamGridDB/steam-rom-manager/releases/latest"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.6.3",
+    "date": "2026-11-11"
+   },
+   "verified": [
+    "https://flathub.org/apps/com.steamgriddb.steam-rom-manager",
+    "https://github.com/SteamGridDB/steam-rom-manager",
+    "https://github.com/SteamGridDB/steam-rom-manager/releases/latest",
+    "https://steamgriddb.github.io/steam-rom-manager/"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "skraper",
+   "name": "Skraper",
+   "kind": "helper",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "status": "active",
+   "license": "Freeware (no license named)",
+   "price": "free",
+   "links": {
+    "github": null,
+    "website": "https://www.skraper.net"
+   },
+   "blurb": "A scraper that downloads box art, videos and descriptions for your game collection in the formats ES-DE, RetroBat and others read.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Skraper (one archive for all OSes)",
+     "file": "Skraper-<ver>.7z",
+     "pick": "Windows needs .NET Framework 4.8.1; Linux runs it with mono-complete/Wine; macOS only via Wine/CrossOver, unsupported.",
+     "sources": [
+      {
+       "kind": "site",
+       "url": "https://www.skraper.net",
+       "note": "Direct file https://www.skraper.net/download/Skraper-1.4.1.7z"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.4.1",
+    "date": null
+   },
+   "verified": [
+    "https://www.skraper.net"
+   ],
+   "notes": "Uses ScreenScraper.fr data (free account recommended). Same archive listed for Windows, Linux and macOS."
+  },
+  {
+   "id": "skyscraper",
+   "name": "Skyscraper (Gemba fork)",
+   "kind": "helper",
+   "platforms": [
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/Gemba/skyscraper",
+    "website": "https://gemba.github.io/skyscraper/"
+   },
+   "blurb": "A command-line artwork and metadata scraper, popular with RetroPie and EmulationStation setups.",
+   "builds": [
+    {
+     "os": "linux",
+     "name": "AppImage",
+     "file": "Skyscraper-<ver>-x86_64.AppImage | Skyscraper-<ver>-aarch64.AppImage | Skyscraper-<ver>-x86_64-XDG.AppImage",
+     "pick": "x86_64 for PCs, aarch64 for Pi/ARM; XDG variants store data in standard XDG folders.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/Gemba/skyscraper/releases/latest",
+       "note": "3.21.2"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "3.21.2",
+    "date": "2026-11-26"
+   },
+   "verified": [
+    "https://gemba.github.io/skyscraper/",
+    "https://github.com/Gemba/skyscraper",
+    "https://github.com/Gemba/skyscraper/releases/latest"
+   ],
+   "notes": "Maintained fork of the original, discontinued Skyscraper."
+  },
+  {
+   "id": "boilr",
+   "name": "BoilR",
+   "kind": "helper",
+   "platforms": [
+    "windows",
+    "linux",
+    "mac"
+   ],
+   "status": "active",
+   "license": "MIT OR Apache-2.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/PhilipK/BoilR",
+    "website": null
+   },
+   "blurb": "Adds games from other launchers (Epic, GOG, itch and more) to your Steam library with SteamGridDB artwork.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Windows exe",
+     "file": "windows_BoilR.exe",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/PhilipK/BoilR/releases/latest",
+       "note": "v.1.11.0"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux",
+     "file": "linux_BoilR",
+     "pick": "Flathub on Steam Deck; the raw binary needs to be marked executable.",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/PhilipK/BoilR/releases/latest"
+      },
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/io.github.philipk.boilr",
+       "note": "Linked from README; not marked verified on Flathub; also carries a 2.0 beta"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "1.11.0",
+    "date": "2026-10-02"
+   },
+   "verified": [
+    "https://flathub.org/apps/io.github.philipk.boilr",
+    "https://github.com/PhilipK/BoilR",
+    "https://github.com/PhilipK/BoilR/releases/latest"
+   ],
+   "notes": "README says cross-platform incl. Mac, but the latest release has no Mac asset."
+  },
+  {
+   "id": "heroic",
+   "name": "Heroic Games Launcher",
+   "kind": "helper",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "status": "active",
+   "license": "GPL-3.0",
+   "price": "free",
+   "links": {
+    "github": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+    "website": "https://heroicgameslauncher.com/"
+   },
+   "blurb": "An open-source launcher for Epic, GOG and Amazon PC games; listed because frontends such as ES-DE and Steam ROM Manager can import its games.",
+   "builds": [
+    {
+     "os": "windows",
+     "name": "Windows",
+     "file": "Heroic-<ver>-Setup-x64.exe | Heroic-<ver>-Portable-x64.exe | Heroic-<ver>-Setup-arm64.exe",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest",
+       "note": "v2.22.4"
+      },
+      {
+       "kind": "site",
+       "url": "https://heroicgameslauncher.com/downloads",
+       "note": "Also offers 3.0.0-beta.2"
+      }
+     ]
+    },
+    {
+     "os": "mac",
+     "name": "macOS",
+     "file": "Heroic-<ver>-macOS-arm64.dmg | Heroic-<ver>-macOS-x64.dmg",
+     "sources": [
+      {
+       "kind": "github",
+       "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest"
+      }
+     ]
+    },
+    {
+     "os": "linux",
+     "name": "Linux",
+     "file": "Heroic-<ver>-linux-x86_64.AppImage | Heroic-<ver>-linux-amd64.deb | Heroic-<ver>-linux-x86_64.rpm",
+     "pick": "Flathub on Steam Deck.",
+     "sources": [
+      {
+       "kind": "flathub",
+       "url": "https://flathub.org/apps/com.heroicgameslauncher.hgl",
+       "note": "Verified; v2.22.4"
+      },
+      {
+       "kind": "github",
+       "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest"
+      }
+     ]
+    }
+   ],
+   "latest": {
+    "version": "2.22.4",
+    "date": "2026-10-15"
+   },
+   "verified": [
+    "https://flathub.org/apps/com.heroicgameslauncher.hgl",
+    "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+    "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest",
+    "https://heroicgameslauncher.com/",
+    "https://heroicgameslauncher.com/downloads"
+   ],
+   "notes": "Note only: not an emulation tool."
+  }
+ ],
+ "unverified": [
+  {
+   "name": "DIG - Emulator Front-End",
+   "tried": [
+    "https://play.google.com/store/apps/details?id=com.digdroid.alman.dig"
+   ],
+   "finding": "Play returns 404; a press correction (Oct 2026) says it was pulled from Play and digdroid.com is offline. Treat as discontinued; only third-party APK mirrors remain."
+  },
+  {
+   "name": "NeoStation",
+   "tried": [
+    "Play search 'neostation'"
+   ],
+   "finding": "Covered by press as a beta Android frontend, but no Play listing or official download found."
+  },
+  {
+   "name": "BoxShelf",
+   "tried": [
+    "Play search 'boxshelf'"
+   ],
+   "finding": "Press mention as an Android handheld launcher; no official listing found."
+  },
+  {
+   "name": "Gamedeck - The Game Launcher",
+   "tried": [
+    "https://play.google.com/store/apps/details?id=app.gamedeck"
+   ],
+   "finding": "Play listing loads (Vytron Labs, free + IAP, 1.17.0, Dec 3 2026); emulator support not checked, so left out."
+  },
+  {
+   "name": "RetroHrai! Launcher",
+   "tried": [
+    "https://play.google.com/store/apps/details?id=com.retrohrai.launcher"
+   ],
+   "finding": "Play listing loads (Partly Cloudy Apps, free, 0.6.0, Oct 6 2026); not researched further."
+  },
+  {
+   "name": "Retro Arena",
+   "tried": [
+    "Steam store search",
+    "web"
+   ],
+   "finding": "No official desktop frontend by this name found (Steam hits are unrelated games)."
+  },
+  {
+   "name": "Odin / Retroid / AYN default launchers",
+   "tried": [
+    "Play search 'odin launcher'"
+   ],
+   "finding": "Ship as device firmware; no standalone official download found."
+  },
+  {
+   "name": "Generic 'Retro Launcher' apps",
+   "tried": [
+    "Play search"
+   ],
+   "finding": "Many ad-supported clones; none verified as reputable, left out."
+  },
+  {
+   "name": "EmuDeck macOS",
+   "tried": [
+    "https://www.emudeck.com"
+   ],
+   "finding": "Site is JS-rendered; no macOS asset in emudeck-electron v2.7.1."
+  },
+  {
+   "name": "LaunchBox Premium prices",
+   "tried": [
+    "https://www.launchbox-app.com/premium"
+   ],
+   "finding": "Prices load dynamically; not readable."
+  },
+  {
+   "name": "ES-DE Patreon tier prices",
+   "tried": [
+    "https://www.patreon.com/cw/es_de"
+   ],
+   "finding": "Membership tiers load dynamically; not readable."
+  },
+  {
+   "name": "Batocera / RetroPie / Knulli etc.",
+   "tried": [],
+   "finding": "Full operating systems, not apps; out of scope."
+  },
+  {
+   "name": "CoinOPS and pre-loaded packs",
+   "tried": [],
+   "finding": "Excluded: piracy-oriented, bundle ROMs."
+  }
+ ]
+}

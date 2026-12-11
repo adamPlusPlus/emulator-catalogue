@@ -1,0 +1,2919 @@
+{
+ "fetched": "2026-12-11",
+ "sources_of_truth": {
+  "play": "https://play.google.com/store/apps/details?id=PKG&hl=en_US&gl=US",
+  "fdroid": "https://f-droid.org/repo/index-v1.json",
+  "izzyondroid": "https://apt.izzysoft.de/fdroid/repo/index-v1.json",
+  "github": "https://github.com/OWNER/REPO/releases/latest + /releases/expanded_assets/TAG",
+  "discovery": "Play search, F-Droid/IzzyOnDroid indexes, Android Authority 2026 emulator coverage, project sites"
+ },
+ "conventions": "sources[].kind: playStore|fdroid|github|gitlab|codeberg|site|discord|patreon|other (\"other\" here = Samsung Galaxy Store or a project-run Forgejo). fdroid entries on apt.izzysoft.de are the IzzyOnDroid repo. Play listings checked with hl=en_US&gl=US (absent = HTTP 404); F-Droid at f-droid.org/packages/PKG; IzzyOnDroid at apt.izzysoft.de/fdroid/index/apk/PKG - every ES-DE package was checked in all three. GitHub \"latest\" comes from the /releases/latest redirect; asset names are exact filenames from that release (file patterns in builds use <ver> placeholders). Play \"version\" values were scraped from listing HTML and may be missing. Benchmark/game-spoof packages (com.antutu.*, com.ludashi.*, com.tencent.ig, com.miHoYo.Yuanshen*) are left out of packages lists. ADDITIONS (android-more): apps here are NOT in ES-DE's Android find rules; systems use the catalogue's own system ids (not ES-DE names). Projects on their own Forgejo (git.lemon-emu.org, git.capyps5.org, git.kiwi360.org) use kind \"other\" and were read through the Forgejo /api/v1/repos/.../releases API. F-Droid / IzzyOnDroid presence was checked against both repos' index-v1.json fetched the same day (absent = not in that repo) plus the package pages. Package names for GitHub-only apps come from applicationId in the repo's build.gradle(.kts); empty packages = could not be confirmed. Play \"price\" comes from listing structured data and may miss in-app unlocks. Each app has a one-sentence \"blurb\" for newcomers.",
+ "apps": [
+  {
+   "id": "classicboy",
+   "name": "ClassicBoy",
+   "packages": [
+    "com.portableandroid.classicboyLite",
+    "com.portableandroid.classicboy"
+   ],
+   "systems": [
+    "psx",
+    "n64",
+    "gba",
+    "gb",
+    "gbc",
+    "nes",
+    "snes",
+    "genesis"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.portableandroid.classicboyLite",
+     "note": "Play listing \"ClassicBoy Retro Game Emulator\" by PortableAndroid; updated Nov 17, 2026; version 6.7.5; 1M+ installs. Free edition"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.portableandroid.classicboy",
+     "note": "Play listing \"ClassicBoy Pro - Game Emulator\" by PortableAndroid; updated Nov 17, 2026; version 7.3.6; 1M+ installs. Pro edition, separate listing (scraped price field showed 0; pricing may be in-app)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "ClassicBoy (free)",
+     "package": "com.portableandroid.classicboyLite",
+     "file": "Play Store install",
+     "pick": "Try it first; ad-supported free edition."
+    },
+    {
+     "name": "ClassicBoy Pro",
+     "package": "com.portableandroid.classicboy",
+     "file": "Play Store install",
+     "pick": "Full edition on the newer 7.x line."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "7.3.6 (Pro) / 6.7.5 (free)",
+    "date": "Nov 17, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.portableandroid.classicboyLite",
+    "https://play.google.com/store/apps/details?id=com.portableandroid.classicboy",
+    "https://f-droid.org/packages/com.portableandroid.classicboy/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.portableandroid.classicboy"
+   ],
+   "notes": "All-in-one multi-system emulator. Not on F-Droid or IzzyOnDroid (404 for this package). Developer site portableandroid.com did not load (TLS error), so it is not listed.",
+   "blurb": "A long-running all-in-one emulator app that plays several classic consoles from one menu."
+  },
+  {
+   "id": "john-gba",
+   "name": "John GBA",
+   "packages": [
+    "com.johnemulators.johngba",
+    "com.johnemulators.johngbalite"
+   ],
+   "systems": [
+    "gba"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johngba",
+     "note": "Play listing \"John GBA\" by John emulators; updated Dec 11, 2026; paid (US$2.99); 500K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johngbalite",
+     "note": "Play listing \"John GBA Lite\" by John emulators; updated Dec 11, 2026; 10M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "John GBA",
+     "package": "com.johnemulators.johngba",
+     "file": "Play Store install",
+     "pick": "Paid full version."
+    },
+    {
+     "name": "John GBA Lite",
+     "package": "com.johnemulators.johngbalite",
+     "file": "Play Store install",
+     "pick": "Free version (ads / feature limits)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 11, 2026",
+    "note": "Play listings do not expose a version string"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johngba",
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johngbalite",
+    "https://f-droid.org/packages/com.johnemulators.johngba/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.johnemulators.johngba"
+   ],
+   "notes": "Part of the John emulators family (alongside the John DataSync2 cloud-save helper, com.johnemulators.dbxsync). Not on F-Droid or IzzyOnDroid (404 for this package). johnemulators.com is only a redirect page.",
+   "blurb": "A simple, popular Game Boy Advance emulator with a free Lite version and a paid full version."
+  },
+  {
+   "id": "john-gbc",
+   "name": "John GBC",
+   "packages": [
+    "com.johnemulators.johngbc",
+    "com.johnemulators.johngbclite"
+   ],
+   "systems": [
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johngbc",
+     "note": "Play listing \"John GBC\" by John emulators; updated Dec 11, 2026; paid (US$2.99); 100K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johngbclite",
+     "note": "Play listing \"John GBC Lite\" by John emulators; updated Dec 11, 2026; 5M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "John GBC",
+     "package": "com.johnemulators.johngbc",
+     "file": "Play Store install",
+     "pick": "Paid full version."
+    },
+    {
+     "name": "John GBC Lite",
+     "package": "com.johnemulators.johngbclite",
+     "file": "Play Store install",
+     "pick": "Free version (ads / feature limits)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 11, 2026",
+    "note": "Play listings do not expose a version string"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johngbc",
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johngbclite",
+    "https://f-droid.org/packages/com.johnemulators.johngbc/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.johnemulators.johngbc"
+   ],
+   "notes": "Part of the John emulators family (alongside the John DataSync2 cloud-save helper, com.johnemulators.dbxsync). Not on F-Droid or IzzyOnDroid (404 for this package). johnemulators.com is only a redirect page.",
+   "blurb": "A lightweight Game Boy and Game Boy Color emulator from the John emulators family."
+  },
+  {
+   "id": "john-gbac",
+   "name": "John GBAC",
+   "packages": [
+    "com.johnemulators.johngbac"
+   ],
+   "systems": [
+    "gba",
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johngbac",
+     "note": "Play listing \"John GBAC\" by John emulators; updated Dec 5, 2026; 1M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "John GBAC",
+     "package": "com.johnemulators.johngbac",
+     "file": "Play Store install",
+     "pick": "Free version (ads / feature limits)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 5, 2026",
+    "note": "Play listings do not expose a version string"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johngbac",
+    "https://f-droid.org/packages/com.johnemulators.johngbac/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.johnemulators.johngbac"
+   ],
+   "notes": "Part of the John emulators family (alongside the John DataSync2 cloud-save helper, com.johnemulators.dbxsync). Not on F-Droid or IzzyOnDroid (404 for this package). johnemulators.com is only a redirect page. Shown as a free listing; scraped price may not reflect in-app unlocks.",
+   "blurb": "Combines John GBA and John GBC in one app for Game Boy, Game Boy Color and Game Boy Advance."
+  },
+  {
+   "id": "john-ness",
+   "name": "John NESS",
+   "packages": [
+    "com.johnemulators.johnness"
+   ],
+   "systems": [
+    "nes",
+    "snes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.johnemulators.johnness",
+     "note": "Play listing \"John NESS\" by John emulators; updated Dec 5, 2026; 1M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "John NESS",
+     "package": "com.johnemulators.johnness",
+     "file": "Play Store install",
+     "pick": "Free version (ads / feature limits)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 5, 2026",
+    "note": "Play listings do not expose a version string"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.johnemulators.johnness",
+    "https://f-droid.org/packages/com.johnemulators.johnness/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.johnemulators.johnness"
+   ],
+   "notes": "Part of the John emulators family (alongside the John DataSync2 cloud-save helper, com.johnemulators.dbxsync). Not on F-Droid or IzzyOnDroid (404 for this package). johnemulators.com is only a redirect page. com.johnemulators.johnnesslite was checked and is 404 on Play.",
+   "blurb": "One app for NES and Super NES games from the John emulators family."
+  },
+  {
+   "id": "nostalgia-nes",
+   "name": "Nostalgia.NES",
+   "packages": [
+    "com.nostalgiaemulators.neslite",
+    "com.nostalgiaemulators.nesfull"
+   ],
+   "systems": [
+    "nes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.neslite",
+     "note": "Play listing \"NostalgiaNes - NES Emulator\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; 5M+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.nesfull",
+     "note": "Play listing \"NostalgiaNes Pro: NES Emulator\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; paid (US$3.99); 50K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "NostalgiaNes - NES Emulator (free)",
+     "package": "com.nostalgiaemulators.neslite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "NostalgiaNes Pro: NES Emulator",
+     "package": "com.nostalgiaemulators.nesfull",
+     "file": "Play Store install",
+     "pick": "Paid, no ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.16",
+    "date": "Nov 13, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.neslite",
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.nesfull",
+    "https://f-droid.org/packages/com.nostalgiaemulators.neslite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.neslite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed.",
+   "blurb": "A long-standing, easy NES emulator for phones, with a free and a Pro version."
+  },
+  {
+   "id": "nostalgia-gbc",
+   "name": "Nostalgia.GBC",
+   "packages": [
+    "com.nostalgiaemulators.gbclite",
+    "com.nostalgiaemulators.gbcfull"
+   ],
+   "systems": [
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbclite",
+     "note": "Play listing \"Nostalgia.GBC: GB/GBC Emulator\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; 500K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbcfull",
+     "note": "Play listing \"Nostalgia.GBC Pro – GBC Emu\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; paid (US$2.49); 10K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Nostalgia.GBC: GB/GBC Emulator (free)",
+     "package": "com.nostalgiaemulators.gbclite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "Nostalgia.GBC Pro – GBC Emu",
+     "package": "com.nostalgiaemulators.gbcfull",
+     "file": "Play Store install",
+     "pick": "Paid, no ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.16",
+    "date": "Nov 13, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbclite",
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbcfull",
+    "https://f-droid.org/packages/com.nostalgiaemulators.gbclite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.gbclite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed.",
+   "blurb": "Game Boy and Game Boy Color emulator from the Nostalgia family."
+  },
+  {
+   "id": "nostalgia-gba",
+   "name": "Nostalgia.GBA",
+   "packages": [
+    "com.nostalgiaemulators.gbalite",
+    "com.nostalgiaemulators.gbafull"
+   ],
+   "systems": [
+    "gba"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbalite",
+     "note": "Play listing \"Nostalgia.GBA (GBA Emulator)\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; 500K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbafull",
+     "note": "Play listing \"Nostalgia.GBA Pro – GBA Emu\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; paid (US$2.99); 10K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Nostalgia.GBA (GBA Emulator) (free)",
+     "package": "com.nostalgiaemulators.gbalite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "Nostalgia.GBA Pro – GBA Emu",
+     "package": "com.nostalgiaemulators.gbafull",
+     "file": "Play Store install",
+     "pick": "Paid, no ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.16",
+    "date": "Nov 13, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbalite",
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbafull",
+    "https://f-droid.org/packages/com.nostalgiaemulators.gbalite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.gbalite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed.",
+   "blurb": "Game Boy Advance emulator from the Nostalgia family."
+  },
+  {
+   "id": "nostalgia-gg",
+   "name": "Nostalgia.GG",
+   "packages": [
+    "com.nostalgiaemulators.gglite",
+    "com.nostalgiaemulators.ggfull"
+   ],
+   "systems": [
+    "gamegear"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gglite",
+     "note": "Play listing \"Nostalgia.GG (GG Emulator)\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; 100K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.ggfull",
+     "note": "Play listing \"Nostalgia.GG Pro (GG Emulator)\" by Nostalgia Emulators; updated Nov 13, 2026; version 2.5.16; paid (US$2.99); 5K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Nostalgia.GG (GG Emulator) (free)",
+     "package": "com.nostalgiaemulators.gglite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "Nostalgia.GG Pro (GG Emulator)",
+     "package": "com.nostalgiaemulators.ggfull",
+     "file": "Play Store install",
+     "pick": "Paid, no ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.16",
+    "date": "Nov 13, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gglite",
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.ggfull",
+    "https://f-droid.org/packages/com.nostalgiaemulators.gglite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.gglite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed.",
+   "blurb": "Sega Game Gear emulator from the Nostalgia family."
+  },
+  {
+   "id": "nostalgia-sms",
+   "name": "Nostalgia.SMS",
+   "packages": [
+    "com.nostalgiaemulators.smslite",
+    "com.nostalgiaemulators.smsfull"
+   ],
+   "systems": [
+    "sms"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.smslite",
+     "note": "Play listing \"Nostalgia.SMS (SMS Emulator)\" by Nostalgia Emulators; updated Nov 14, 2026; version 2.5.16; 500+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.smsfull",
+     "note": "Play listing \"Nostalgia.SMS Pro (Emulator)\" by Nostalgia Emulators; updated Nov 14, 2026; version 2.5.16; paid (US$2.99); 5+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Nostalgia.SMS (SMS Emulator) (free)",
+     "package": "com.nostalgiaemulators.smslite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "Nostalgia.SMS Pro (Emulator)",
+     "package": "com.nostalgiaemulators.smsfull",
+     "file": "Play Store install",
+     "pick": "Paid, no ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.16",
+    "date": "Nov 14, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.smslite",
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.smsfull",
+    "https://f-droid.org/packages/com.nostalgiaemulators.smslite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.smslite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed.",
+   "blurb": "Sega Master System emulator from the Nostalgia family (new, few installs so far)."
+  },
+  {
+   "id": "nostalgia-snes",
+   "name": "NostalgiaSnes",
+   "packages": [
+    "com.nostalgiaemulators.sneslite"
+   ],
+   "systems": [
+    "snes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.sneslite",
+     "note": "Play listing \"NostalgiaSnes - SNES Emulator\" by Nostalgia Emulators; updated Dec 1, 2026; version 2.5.20; 100+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "NostalgiaSnes - SNES Emulator (free)",
+     "package": "com.nostalgiaemulators.sneslite",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.5.20",
+    "date": "Dec 1, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.sneslite",
+    "https://f-droid.org/packages/com.nostalgiaemulators.sneslite/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nostalgiaemulators.sneslite"
+   ],
+   "notes": "Nostalgia Emulators family. Not on F-Droid or IzzyOnDroid (404 for this package). The old nostalgiaemulators.com domain now redirects to an unrelated site, so no website is listed. Very new listing (100+ installs); no Pro listing yet (com.nostalgiaemulators.snesfull is 404).",
+   "blurb": "The newest Nostalgia app, a Super NES emulator."
+  },
+  {
+   "id": "retro8",
+   "name": "Retro8",
+   "packages": [
+    "com.neutronemulation.retro8"
+   ],
+   "systems": [
+    "nes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.neutronemulation.retro8",
+     "note": "Play listing \"Retro8 (NES Emulator)\" by Neutron Emulation; updated Feb 18, 2026; version 1.3.8; paid (US$1.99); 10K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Retro8",
+     "package": "com.neutronemulation.retro8",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.3.8",
+    "date": "Feb 18, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.neutronemulation.retro8",
+    "https://f-droid.org/packages/com.neutronemulation.retro8/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.neutronemulation.retro8"
+   ],
+   "notes": "Paid NES emulator by Neutron Emulation (maker of SuperRetro16 and Matsu). Not on F-Droid or IzzyOnDroid (404 for this package). SuperRetro16 (com.neutronemulation.super_retro_16) is no longer on US Play (404). neutronemulation.com failed TLS verification, so it is not listed.",
+   "blurb": "A paid, polished NES emulator for Android."
+  },
+  {
+   "id": "emubox",
+   "name": "EmuBox",
+   "packages": [
+    "com.emulator.box.aio"
+   ],
+   "systems": [
+    "psx",
+    "nds",
+    "gba",
+    "gb",
+    "gbc",
+    "snes",
+    "nes",
+    "genesis"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.emulator.box.aio",
+     "note": "Play listing \"EmuBox - All in one emulator\" by EmuBox JSC; updated Jun 17, 2026; version 3.6.0; 1M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "EmuBox",
+     "package": "com.emulator.box.aio",
+     "file": "Play Store install",
+     "pick": "Only build; free with ads."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "3.6.0",
+    "date": "Jun 17, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.emulator.box.aio",
+    "https://f-droid.org/packages/com.emulator.box.aio/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.emulator.box.aio",
+    "https://emubox.app/"
+   ],
+   "notes": "Free all-in-one emulator with ads. Not on F-Droid or IzzyOnDroid (404 for this package). The same developer also lists \"Emulator DS-PSX2\" (com.emulator.box.ndspsx2, 5K+ installs), not covered. emubox.app does not resolve.",
+   "blurb": "A free, ad-supported all-in-one app for several older consoles."
+  },
+  {
+   "id": "magic-dosbox",
+   "name": "Magic DosBox",
+   "packages": [
+    "bruenor.magicbox",
+    "bruenor.magicbox.free"
+   ],
+   "systems": [
+    "dos"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=bruenor.magicbox",
+     "note": "Play listing \"Magic DosBox\" by Bruenor; updated Dec 9, 2026; version 1.0.107; paid (US$3.99); 50K+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=bruenor.magicbox.free",
+     "note": "Play listing \"Magic Dosbox Lite\" by Bruenor; updated Apr 22, 2024; version 1.0.101; 500K+ installs"
+    },
+    {
+     "kind": "site",
+     "url": "https://magicbox.imejl.sk/",
+     "note": "Official site (news, guides); points to the Play listings"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Magic DosBox",
+     "package": "bruenor.magicbox",
+     "file": "Play Store install",
+     "pick": "Paid full version; the one kept up to date."
+    },
+    {
+     "name": "Magic Dosbox Lite",
+     "package": "bruenor.magicbox.free",
+     "file": "Play Store install",
+     "pick": "Free trial version; last updated 2024."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.0.107",
+    "date": "Dec 9, 2026"
+   },
+   "license": "proprietary (closed source; built on DOSBox)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=bruenor.magicbox",
+    "https://play.google.com/store/apps/details?id=bruenor.magicbox.free",
+    "https://magicbox.imejl.sk/",
+    "https://f-droid.org/packages/bruenor.magicbox/",
+    "https://apt.izzysoft.de/fdroid/index/apk/bruenor.magicbox"
+   ],
+   "notes": "DOSBox front end with touch layouts and game profiles. Not on F-Droid or IzzyOnDroid (404 for this package). DOSBox Turbo and aFreeBox were also checked; both are gone (see unverified).",
+   "blurb": "The most user-friendly way to run old DOS games on Android, with on-screen controls built for touch."
+  },
+  {
+   "id": "delta-touch",
+   "name": "Delta Touch",
+   "packages": [
+    "com.opentouchgaming.deltatouch"
+   ],
+   "systems": [
+    "doom"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch",
+     "note": "Play listing \"Delta Touch [10 x Doom engine]\" by Open Touch Gaming; updated Sep 15, 2026; version 7.2; paid (US$2.99); 50K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Delta Touch",
+     "package": "com.opentouchgaming.deltatouch",
+     "file": "Play Store install",
+     "pick": "Only build; you supply your own Doom WADs."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "7.2",
+    "date": "Sep 15, 2026"
+   },
+   "license": "proprietary launcher around GPL Doom source ports",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch",
+    "https://f-droid.org/packages/com.opentouchgaming.deltatouch/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.opentouchgaming.deltatouch",
+    "https://www.opentouchgaming.com/"
+   ],
+   "notes": "Bundles ten Doom source ports (GZDoom, Chocolate Doom, PrBoom+ and others) with touch controls. Not on F-Droid or IzzyOnDroid (404 for this package). opentouchgaming.com did not resolve at check time. Raze Touch (com.opentouchgaming.razetouch) is 404 on Play.",
+   "blurb": "A paid app that runs Doom and its mods through ten different Doom engines, with proper touch and gamepad controls."
+  },
+  {
+   "id": "quad-touch",
+   "name": "Quad Touch",
+   "packages": [
+    "com.opentouchgaming.quadtouch"
+   ],
+   "systems": [
+    "quake"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.opentouchgaming.quadtouch",
+     "note": "Play listing \"Quad Touch\" by Open Touch Gaming; updated Nov 16, 2026; version 4.1; paid (US$2.49); 10K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Quad Touch",
+     "package": "com.opentouchgaming.quadtouch",
+     "file": "Play Store install",
+     "pick": "Only build; you supply your own Quake data files."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "4.1",
+    "date": "Nov 16, 2026"
+   },
+   "license": "proprietary launcher around GPL Quake source ports",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.opentouchgaming.quadtouch",
+    "https://f-droid.org/packages/com.opentouchgaming.quadtouch/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.opentouchgaming.quadtouch"
+   ],
+   "notes": "Quake engine bundle from the Delta Touch developer. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "Runs Quake and Quake mods through several Quake engines with touch and controller support."
+  },
+  {
+   "id": "damonps2",
+   "name": "DamonPS2",
+   "packages": [
+    "com.damonplay.damonps2.free",
+    "com.damonplay.damonps2.pro.ppsspp"
+   ],
+   "systems": [
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.damonplay.damonps2.free",
+     "note": "Play listing \"PS2 Emulator DamonPS2 PPSSPP\" by DamonPS2 Emulator Studio; updated Nov 1, 2026; version 6.4.0; 10M+ installs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.damonplay.damonps2.pro.ppsspp",
+     "note": "Play listing \"DamonPS2 Pro PS2 Emulator PSP\" by DamonPS2 Emulator Studio; updated Nov 1, 2026; version 6.4.0; paid (US$9.99); 100K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "DamonPS2 (free)",
+     "package": "com.damonplay.damonps2.free",
+     "file": "Play Store install",
+     "pick": "Free, ad-supported."
+    },
+    {
+     "name": "DamonPS2 Pro",
+     "package": "com.damonplay.damonps2.pro.ppsspp",
+     "file": "Play Store install",
+     "pick": "Paid edition."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "6.4.0",
+    "date": "Nov 1, 2026"
+   },
+   "license": "proprietary (closed source; disputed - see notes)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.damonplay.damonps2.free",
+    "https://play.google.com/store/apps/details?id=com.damonplay.damonps2.pro.ppsspp",
+    "https://f-droid.org/packages/com.damonplay.damonps2.free/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.damonplay.damonps2.free",
+    "https://damonps2.com/"
+   ],
+   "notes": "Long-running closed-source PS2 emulator; the PCSX2 and PPSSPP projects have publicly accused it of using their GPL code without releasing source (not re-checked here). damonps2.com redirects to a Facebook page, so no site is listed. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A closed-source PS2 emulator on Google Play; open-source options such as NetherSX2 or ARMSX2 are usually recommended instead."
+  },
+  {
+   "id": "gamehub",
+   "name": "GameHub",
+   "packages": [
+    "com.xiaoji.egggame"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10",
+    "win11"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.xiaoji.egggame",
+     "note": "Play listing \"GameHub\" by Guangzhou Chicken Run Network Technology Co.,Ltd.; updated Oct 29, 2026; version 6.3.2; 5M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GameHub",
+     "package": "com.xiaoji.egggame",
+     "file": "Play Store install",
+     "pick": "Official app; the existing gamehub-lite record covers the de-bloated community build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "6.3.2",
+    "date": "Oct 29, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.xiaoji.egggame",
+    "https://f-droid.org/packages/com.xiaoji.egggame/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.xiaoji.egggame"
+   ],
+   "notes": "Official GameSir/Xiaoji app for PC games on Android (Wine/Box64 based); GameHub Lite in the existing list is a community-modified build of it. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A free app from controller maker GameSir that runs Windows PC games on Android through Wine and Box64."
+  },
+  {
+   "id": "pizza-boy-ds",
+   "name": "Pizza Boy Double Slice",
+   "packages": [
+    "com.pizzaemulators.pbds"
+   ],
+   "systems": [
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds",
+     "note": "Play listing \"Pizza Boy Double Slice: DS Emu\" by Pizza Emulators; updated Dec 10, 2026; version 1.5.10; 50K+ installs"
+    },
+    {
+     "kind": "site",
+     "url": "https://pizzaemulators.com/",
+     "note": "Official developer site; links this Play listing"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Pizza Boy Double Slice",
+     "package": "com.pizzaemulators.pbds",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.10",
+    "date": "Dec 10, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds",
+    "https://pizzaemulators.com/",
+    "https://f-droid.org/packages/com.pizzaemulators.pbds/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.pizzaemulators.pbds"
+   ],
+   "notes": "New Nintendo DS emulator from the Pizza Boy (GBA/GBC/SC) developer, now publishing as \"Pizza Emulators\". Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A new, polished Nintendo DS emulator from the makers of the Pizza Boy Game Boy emulators."
+  },
+  {
+   "id": "mame4droid-037",
+   "name": "MAME4droid (0.37b5)",
+   "packages": [
+    "com.seleuco.mame4all"
+   ],
+   "systems": [
+    "mame"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.seleuco.mame4all",
+     "note": "Play listing \"MAME4droid (0.37b5)\" by Seleuco; updated May 22, 2016; 5M+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "MAME4droid 0.37b5",
+     "package": "com.seleuco.mame4all",
+     "file": "Play Store install",
+     "pick": "Only for ROM sets made for MAME 0.37b5; otherwise use MAME4droid 2024."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "version": null,
+    "date": "May 22, 2016"
+   },
+   "license": "MAME license (non-commercial)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.seleuco.mame4all",
+    "https://f-droid.org/packages/com.seleuco.mame4all/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.seleuco.mame4all"
+   ],
+   "notes": "The original MAME4droid line (MAME 0.37b5), still listed on Play but not updated since 2016; a separate package from the two MAME4droid apps already covered. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "The oldest MAME4droid, kept for the 0.37b5 ROM set; frozen since 2016."
+  },
+  {
+   "id": "xpectroid",
+   "name": "Xpectroid",
+   "packages": [
+    "com.seleuco.xpectrum"
+   ],
+   "systems": [
+    "zx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.seleuco.xpectrum",
+     "note": "Play listing \"Xpectroid ZX Spectrum Emulator\" by Seleuco; updated Jan 6, 2016; 100K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Xpectroid",
+     "package": "com.seleuco.xpectrum",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "version": null,
+    "date": "Jan 6, 2016"
+   },
+   "license": "not checked",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.seleuco.xpectrum",
+    "https://f-droid.org/packages/com.seleuco.xpectrum/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.seleuco.xpectrum"
+   ],
+   "notes": "ZX Spectrum emulator by Seleuco (MAME4droid author); listing still live but last updated 2016. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A free ZX Spectrum emulator by the MAME4droid author, no longer updated."
+  },
+  {
+   "id": "frodo-c64",
+   "name": "Frodo C64",
+   "packages": [
+    "org.ab.c64"
+   ],
+   "systems": [
+    "c64"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.ab.c64",
+     "note": "Play listing \"Frodo C64\" by Arnaud Brochard; updated May 29, 2015; 100K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Frodo C64",
+     "package": "org.ab.c64",
+     "file": "Play Store install",
+     "pick": "Only build; may not install on the newest Android versions."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "version": null,
+    "date": "May 29, 2015"
+   },
+   "license": "not checked (Frodo itself is GPL)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=org.ab.c64",
+    "https://f-droid.org/packages/org.ab.c64/",
+    "https://apt.izzysoft.de/fdroid/index/apk/org.ab.c64"
+   ],
+   "notes": "Android port of the Frodo Commodore 64 emulator; Play listing still live but untouched since 2015. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "An old but free Commodore 64 emulator based on Frodo; no longer updated."
+  },
+  {
+   "id": "mobile-c64",
+   "name": "Mobile C64",
+   "packages": [
+    "de.joergjahnke.c64.android"
+   ],
+   "systems": [
+    "c64"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=de.joergjahnke.c64.android",
+     "note": "Play listing \"Mobile C64\" by Joerg Jahnke; updated Nov 29, 2026; version 1.11.23; 100K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Mobile C64",
+     "package": "de.joergjahnke.c64.android",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.11.23",
+    "date": "Nov 29, 2026"
+   },
+   "license": "not checked",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=de.joergjahnke.c64.android",
+    "https://f-droid.org/packages/de.joergjahnke.c64.android/",
+    "https://apt.izzysoft.de/fdroid/index/apk/de.joergjahnke.c64.android"
+   ],
+   "notes": "Commodore 64 emulator by Joerg Jahnke, still updated. Not on F-Droid or IzzyOnDroid (404 for this package). joergjahnke.de failed TLS verification, so no site is listed.",
+   "blurb": "A free, actively updated Commodore 64 emulator."
+  },
+  {
+   "id": "mini-vmac",
+   "name": "Mini vMac",
+   "packages": [
+    "name.osher.gil.minivmac"
+   ],
+   "systems": [
+    "mac"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=name.osher.gil.minivmac",
+     "note": "Play listing \"Mini vMac\" by Gil Osher; updated Dec 5, 2026; 100K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Mini vMac",
+     "package": "name.osher.gil.minivmac",
+     "file": "Play Store install",
+     "pick": "Free; you supply a Mac ROM and disk images."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 5, 2026"
+   },
+   "license": "not checked (Mini vMac upstream is GPL-2.0)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=name.osher.gil.minivmac",
+    "https://f-droid.org/packages/name.osher.gil.minivmac/",
+    "https://apt.izzysoft.de/fdroid/index/apk/name.osher.gil.minivmac"
+   ],
+   "notes": "Android port of Mini vMac (early black-and-white Macintosh, Mac Plus era). Not on F-Droid or IzzyOnDroid (404 for this package). Same developer publishes Mini V II (separate record).",
+   "blurb": "Runs early black-and-white Macintosh software (Mac Plus era) on Android."
+  },
+  {
+   "id": "mini-v-ii",
+   "name": "Mini V II",
+   "packages": [
+    "ninja.gil.miniv.ii"
+   ],
+   "systems": [
+    "mac"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=ninja.gil.miniv.ii",
+     "note": "Play listing \"Mini V II\" by Gil Osher; updated Dec 5, 2026; paid (US$1.99); 1K+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Mini V II",
+     "package": "ninja.gil.miniv.ii",
+     "file": "Play Store install",
+     "pick": "Paid; for colour Macintosh II software."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 5, 2026"
+   },
+   "license": "not checked",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=ninja.gil.miniv.ii",
+    "https://f-droid.org/packages/ninja.gil.miniv.ii/",
+    "https://apt.izzysoft.de/fdroid/index/apk/ninja.gil.miniv.ii"
+   ],
+   "notes": "Companion to Mini vMac by the same developer, targeting the Macintosh II (colour) model. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A paid sibling of Mini vMac for colour Macintosh II software."
+  },
+  {
+   "id": "vecdroid-x",
+   "name": "VecDroid X",
+   "packages": [
+    "com.willna.vecdroid"
+   ],
+   "systems": [
+    "vectrex"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.willna.vecdroid",
+     "note": "Play listing \"VecDroid X - Vectrex Emulator\" by WillNa; updated Nov 30, 2026; version 2.0.0; paid (US$2.49); 500+ installs"
+    }
+   ],
+   "builds": [
+    {
+     "name": "VecDroid X",
+     "package": "com.willna.vecdroid",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.0.0",
+    "date": "Nov 30, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.willna.vecdroid",
+    "https://f-droid.org/packages/com.willna.vecdroid/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.willna.vecdroid"
+   ],
+   "notes": "One of the few standalone Vectrex emulators on Android. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A paid Vectrex (vector-graphics console) emulator."
+  },
+  {
+   "id": "spectaculator",
+   "name": "Spectaculator",
+   "packages": [
+    "com.spectaculator.spectaculator"
+   ],
+   "systems": [
+    "zx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.spectaculator.spectaculator",
+     "note": "Play listing \"Spectaculator\" by Spectaculator.com; updated May 22, 2026; 100K+ installs"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.spectaculator.com/",
+     "note": "Official site; links the Play listing"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Spectaculator",
+     "package": "com.spectaculator.spectaculator",
+     "file": "Play Store install",
+     "pick": "Free download with paid unlocks."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "May 22, 2026"
+   },
+   "license": "proprietary (closed source)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.spectaculator.spectaculator",
+    "https://www.spectaculator.com/",
+    "https://f-droid.org/packages/com.spectaculator.spectaculator/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.spectaculator.spectaculator"
+   ],
+   "notes": "Long-standing commercial ZX Spectrum emulator (also on iOS and Windows). Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A polished, long-standing ZX Spectrum emulator."
+  },
+  {
+   "id": "trs80",
+   "name": "TRS-80 Emulator",
+   "packages": [
+    "org.puder.trs80"
+   ],
+   "systems": [
+    "trs80"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.puder.trs80",
+     "note": "Play listing \"TRS-80 Emulator\" by The Retro Guys; updated Oct 31, 2026; version 1.0.4; 10K+ installs"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/apuder/TRS-80",
+     "note": "Source repo; README links this Play listing. No GitHub releases."
+    }
+   ],
+   "builds": [
+    {
+     "name": "TRS-80 Emulator",
+     "package": "org.puder.trs80",
+     "file": "Play Store install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.0.4",
+    "date": "Oct 31, 2026"
+   },
+   "license": "not stated (GitHub reports NOASSERTION)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=org.puder.trs80",
+    "https://github.com/apuder/TRS-80",
+    "https://github.com/apuder/TRS-80/releases",
+    "https://f-droid.org/packages/org.puder.trs80/",
+    "https://apt.izzysoft.de/fdroid/index/apk/org.puder.trs80"
+   ],
+   "notes": "Based on xtrs; integrates the RetroStore catalogue. Not on F-Droid or IzzyOnDroid (404 for this package).",
+   "blurb": "A free TRS-80 emulator with a built-in catalogue of classic software."
+  },
+  {
+   "id": "winlator",
+   "name": "Winlator",
+   "packages": [
+    "com.winlator"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10",
+    "win11"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/brunodev85/winlator/releases/latest",
+     "note": "Official releases; /releases/latest is \"Winlator 11.3\" (tag v11.3.0, 2026-12-10) with one asset, Winlator_11.3.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://winlator.org/",
+     "note": "Official site; download button points to the GitHub releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Winlator",
+     "package": "com.winlator",
+     "file": "Winlator_<ver>.apk",
+     "pick": "Only official build. Shares the com.winlator package with Winlator Cmod Glibc and most mods, so they replace each other."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/brunodev85/winlator",
+    "version": "Winlator 11.3",
+    "tag": "v11.3.0",
+    "date": "2026-12-10",
+    "assets": [
+     "Winlator_11.3.apk"
+    ]
+   },
+   "license": "not stated in repo metadata",
+   "verified": [
+    "https://github.com/brunodev85/winlator",
+    "https://github.com/brunodev85/winlator/releases/latest",
+    "https://winlator.org/",
+    "https://play.google.com/store/apps/details?id=com.winlator",
+    "https://f-droid.org/packages/com.winlator/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.winlator"
+   ],
+   "notes": "Mainline Winlator by brunodev85, the base for Cmod, Ludashi, Frost, Amod and others. Not on Play, F-Droid or IzzyOnDroid. The existing winlator-cmod record notes mainline lacks ES-DE frontend launch support.",
+   "blurb": "The original app for running Windows PC games on Android using Wine and Box64; most other Winlator builds are forks of it."
+  },
+  {
+   "id": "winlator-amod",
+   "name": "Winlator Amod (afeimod)",
+   "packages": [
+    "com.winlator"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10",
+    "win11"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/afeimod/winlator-mod/releases/latest",
+     "note": "/releases/latest is \"10.1hotfix-Amod3fix2\" (2025-12-02): Winlator10.1-Amod3fix2.apk plus wine-10.15.whp"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Winlator Amod",
+     "package": "com.winlator",
+     "file": "Winlator<ver>-Amod<n>.apk",
+     "pick": "Same com.winlator package as mainline, so it replaces it. The .whp file is an optional Wine package installed from inside the app."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/afeimod/winlator-mod",
+    "version": "10.1hotfix-Amod3fix2",
+    "tag": "10.1hotfix-Amod3fix2",
+    "date": "2025-12-02",
+    "assets": [
+     "Winlator10.1-Amod3fix2.apk",
+     "wine-10.15.whp"
+    ]
+   },
+   "license": "MIT",
+   "verified": [
+    "https://github.com/afeimod/winlator-mod",
+    "https://github.com/afeimod/winlator-mod/releases/latest"
+   ],
+   "notes": "Community mod of mainline Winlator 10.x (repo last pushed 2026-04). Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "A community modification of Winlator with extra Wine builds and tweaks."
+  },
+  {
+   "id": "pluvia",
+   "name": "Pluvia",
+   "packages": [
+    "com.OxGames.Pluvia"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10",
+    "win11"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/oxters168/Pluvia/releases/latest",
+     "note": "/releases/latest is v1.3.2 (2025-03-02) with universal.apk"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Pluvia",
+     "package": "com.OxGames.Pluvia",
+     "file": "universal.apk",
+     "pick": "Only asset."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/oxters168/Pluvia",
+    "version": "v1.3.2",
+    "tag": "v1.3.2",
+    "date": "2025-03-02",
+    "assets": [
+     "universal.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/oxters168/Pluvia",
+    "https://github.com/oxters168/Pluvia/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.OxGames.Pluvia"
+   ],
+   "notes": "Steam client plus Winlator-based launcher; GameNative (already covered) is its actively developed fork. No release since March 2025 (repo last pushed Feb 2026). Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "Lets you log into Steam and run your Windows games on Android; mostly superseded by its fork GameNative."
+  },
+  {
+   "id": "droiddeck",
+   "name": "DroidDeck",
+   "packages": [
+    "com.droiddeck.launcher"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10",
+    "win11"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Droid-Deck/DroidDeck/releases/latest",
+     "note": "/releases/latest is \"DroidDeck 0.8.0085\" (2026-12-11)"
+    },
+    {
+     "kind": "site",
+     "url": "https://droid-deck.dev/",
+     "note": "Official site; download links go to the GitHub releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "DroidDeck (standard)",
+     "package": "com.droiddeck.launcher",
+     "file": "DroidDeck-<ver>.apk",
+     "pick": "Default choice."
+    },
+    {
+     "name": "DroidDeck (spoofed)",
+     "package": null,
+     "file": "DroidDeck-<ver>-antutu.apk / -ludashi.apk / -pubg.apk",
+     "pick": "Same app pretending to be a benchmark or game so some phones unlock full GPU clocks."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/Droid-Deck/DroidDeck",
+    "version": "DroidDeck 0.8.0085",
+    "tag": "0.8.0085",
+    "date": "2026-12-11",
+    "assets": [
+     "DroidDeck-0.8.0085-antutu.apk",
+     "DroidDeck-0.8.0085-ludashi.apk",
+     "DroidDeck-0.8.0085-pubg.apk",
+     "DroidDeck-0.8.0085.apk",
+     "SHA256SUMS.txt"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/Droid-Deck/DroidDeck",
+    "https://github.com/Droid-Deck/DroidDeck/releases/latest",
+    "https://droid-deck.dev/",
+    "https://play.google.com/store/apps/details?id=com.droiddeck.launcher"
+   ],
+   "notes": "New in late 2026: SteamOS-style Steam Big Picture front end with ARM64 Proton. Developers say a Play release is planned. Not on Play, F-Droid or IzzyOnDroid. Some setups require turning off Android's child-process restriction.",
+   "blurb": "A SteamOS-style app that runs the real Steam client and your PC games on Android handhelds."
+  },
+  {
+   "id": "limbo",
+   "name": "Limbo PC Emulator",
+   "packages": [
+    "com.limbo.emu.main"
+   ],
+   "systems": [
+    "dos",
+    "win95",
+    "win98",
+    "winxp"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/limboemu/limbo/releases/latest",
+     "note": "/releases/latest is \"Limbo Emulator 6.0.1\" (2022-03-09)"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/com.limbo.emu.main/",
+     "note": "F-Droid main repo; version 6.0.1-x86 (added 2022-03-24)"
+    },
+    {
+     "kind": "site",
+     "url": "https://virtualmachinery.weebly.com/",
+     "note": "Project homepage set on the GitHub repo"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Limbo (x86 guest)",
+     "package": "com.limbo.emu.main",
+     "file": "limbo-android-x86-<ver>-qemu-<qemu>.apk",
+     "pick": "Pick this to run DOS/Windows; same flavour as the F-Droid build."
+    },
+    {
+     "name": "Limbo (ARM guest)",
+     "package": "com.limbo.emu.main",
+     "file": "limbo-android-arm-<ver>-qemu-<qemu>.apk",
+     "pick": "Only for ARM guest operating systems."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/limboemu/limbo",
+    "version": "Limbo Emulator 6.0.1",
+    "tag": "v6.0.1-LimboEmulator",
+    "date": "2022-03-09",
+    "assets": [
+     "limbo-android-arm-6.0.1-qemu-5.1.0.apk",
+     "limbo-android-x86-6.0.1-qemu-5.1.0.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/limboemu/limbo",
+    "https://github.com/limboemu/limbo/releases/latest",
+    "https://f-droid.org/packages/com.limbo.emu.main/",
+    "https://virtualmachinery.weebly.com/",
+    "https://play.google.com/store/apps/details?id=com.limbo.emu.main",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.limbo.emu.main"
+   ],
+   "notes": "QEMU front end; no release since 2022. Not on Play or IzzyOnDroid. A paid Play listing \"Limbo x86 - PC Emulator\" by \"Skiller Apps\" (com.limbo.emu.maiy, US$10.99) is a third-party repackage, not the project, and is excluded. Vectras VM is the maintained alternative.",
+   "blurb": "An older QEMU-based virtual machine app for running x86 operating systems like DOS or Windows 9x."
+  },
+  {
+   "id": "vectras-vm",
+   "name": "Vectras VM",
+   "packages": [
+    "com.vectras.vm",
+    "com.vectrasllc.vm"
+   ],
+   "systems": [
+    "dos",
+    "win95",
+    "win98",
+    "winxp",
+    "win7"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/xoureldeen/Vectras-VM-Android/releases/latest",
+     "note": "/releases/latest is \"v4.5.0-3dfx\" (2026-10-08); per-ABI APKs"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.vectrasllc.vm",
+     "note": "Play listing \"Vectras VM (PC Emulator)\" by VECTRAS LLC; updated Dec 4, 2026; version 1.1.1; 50K+ installs. Linked from the official site getvectras.com; a different package from the GitHub builds"
+    },
+    {
+     "kind": "site",
+     "url": "https://getvectras.com/",
+     "note": "Official site (homepage of the GitHub repo); links the Play listing"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Vectras VM (GitHub, universal)",
+     "package": "com.vectras.vm",
+     "file": "vectras-vm-github-universal-<code>.apk",
+     "pick": "Safest GitHub pick if unsure of the CPU type."
+    },
+    {
+     "name": "Vectras VM (GitHub, arm64)",
+     "package": "com.vectras.vm",
+     "file": "vectras-vm-github-arm64-v8a-<code>.apk",
+     "pick": "Smaller download for modern 64-bit phones."
+    },
+    {
+     "name": "Vectras VM (GitHub, other ABIs)",
+     "package": "com.vectras.vm",
+     "file": "vectras-vm-github-armeabi-v7a-/x86-/x86_64-<code>.apk",
+     "pick": "Old 32-bit ARM devices or x86 Android."
+    },
+    {
+     "name": "Vectras VM (Play)",
+     "package": "com.vectrasllc.vm",
+     "file": "Play Store install",
+     "pick": "Separate package with its own 1.x version line; installs alongside the GitHub build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/xoureldeen/Vectras-VM-Android",
+    "version": "v4.5.0-3dfx",
+    "tag": "4.5.0-3dfx",
+    "date": "2026-10-08",
+    "assets": [
+     "vectras-vm-github-arm64-v8a-157.apk",
+     "vectras-vm-github-armeabi-v7a-157.apk",
+     "vectras-vm-github-universal-157.apk",
+     "vectras-vm-github-x86-157.apk",
+     "vectras-vm-github-x86_64-157.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/xoureldeen/Vectras-VM-Android",
+    "https://github.com/xoureldeen/Vectras-VM-Android/releases/latest",
+    "https://getvectras.com/",
+    "https://play.google.com/store/apps/details?id=com.vectrasllc.vm",
+    "https://play.google.com/store/apps/details?id=com.vectras.vm",
+    "https://f-droid.org/packages/com.vectras.vm/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.vectras.vm"
+   ],
+   "notes": "QEMU-based VM app with 3dfx (Glide) passthrough in the 4.5 line. com.vectras.vm is not on Play/F-Droid/IzzyOnDroid.",
+   "blurb": "A modern QEMU virtual-machine app for running Windows, DOS and other PC operating systems on Android."
+  },
+  {
+   "id": "rpcsx",
+   "name": "RPCSX UI Android",
+   "packages": [
+    "net.rpcsx"
+   ],
+   "systems": [
+    "ps3"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/rpcsx/rpcsx-ui-android/releases/latest",
+     "note": "/releases/latest is v20250425 (2025-04-25) with rpcsx-release.apk"
+    }
+   ],
+   "builds": [
+    {
+     "name": "RPCSX",
+     "package": "net.rpcsx",
+     "file": "rpcsx-release.apk",
+     "pick": "Only asset."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/rpcsx/rpcsx-ui-android",
+    "version": "v20250425",
+    "tag": "v20250425",
+    "date": "2025-04-25",
+    "assets": [
+     "rpcsx-release.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/rpcsx/rpcsx-ui-android",
+    "https://github.com/rpcsx/rpcsx-ui-android/releases/latest",
+    "https://play.google.com/store/apps/details?id=net.rpcsx",
+    "https://f-droid.org/packages/net.rpcsx/",
+    "https://apt.izzysoft.de/fdroid/index/apk/net.rpcsx"
+   ],
+   "notes": "Android UI for RPCSX, a PS3 emulator project. Last release April 2025 although the repo was pushed in Aug 2026. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "An experimental PS3 emulator for Android from the RPCSX project."
+  },
+  {
+   "id": "borked3ds",
+   "name": "Borked3DS",
+   "packages": [
+    "io.github.borked3ds.android"
+   ],
+   "systems": [
+    "3ds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Borked3DS/Borked3DS/releases/latest",
+     "note": "/releases/latest is \"Borked3DS v2025.03.11\"; Android APK and AAB among desktop builds (old URL borked3ds/borked3DS redirects here)"
+    },
+    {
+     "kind": "site",
+     "url": "https://borked3ds.github.io/",
+     "note": "Project site (shows only \"Coming Soon\")"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Borked3DS",
+     "package": "io.github.borked3ds.android",
+     "file": "borked3ds-v<date>-android-universal.apk",
+     "pick": "Use the .apk; the .aab is for app stores."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/Borked3DS/Borked3DS",
+    "version": "Borked3DS v2025.03.11",
+    "tag": "v2025.03.11",
+    "date": "2025-03-11",
+    "assets": [
+     "borked3ds-v2025.03.11-android-universal.aab",
+     "borked3ds-v2025.03.11-android-universal.apk",
+     "borked3ds-v2025.03.11-linux-appimage-clang-24.04.tar.xz",
+     "borked3ds-v2025.03.11-macos-universal.tar.xz",
+     "borked3ds-v2025.03.11-windows-msvc.zip",
+     "borked3ds-unified-source-20250311-bff691f.tar.xz"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/Borked3DS/Borked3DS",
+    "https://github.com/Borked3DS/Borked3DS/releases/latest",
+    "https://borked3ds.github.io/",
+    "https://play.google.com/store/apps/details?id=io.github.borked3ds.android",
+    "https://f-droid.org/packages/io.github.borked3ds.android/",
+    "https://apt.izzysoft.de/fdroid/index/apk/io.github.borked3ds.android"
+   ],
+   "notes": "Citra/Lime3DS fork; no release or push since March/April 2025 (asset list trimmed to one per platform here; the release also has more clang/gcc variants). Not on Play, F-Droid or IzzyOnDroid. Azahar is the active successor.",
+   "blurb": "A Citra-based Nintendo 3DS emulator fork; inactive since 2025."
+  },
+  {
+   "id": "easyrpg",
+   "name": "EasyRPG Player",
+   "packages": [
+    "org.easyrpg.player"
+   ],
+   "systems": [
+    "easyrpg"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.easyrpg.player",
+     "note": "Play listing \"EasyRPG Player\" by EasyRPG Team; updated Jun 2, 2025; 1M+ installs"
+    },
+    {
+     "kind": "site",
+     "url": "https://easyrpg.org/player/downloads/",
+     "note": "Official downloads: easyrpg-player-0.8.1.1-android.apk (stable) and a CI build EasyRpgPlayerActivity.apk; also links Play"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/org.easyrpg.player/",
+     "note": "F-Droid main repo, but stuck at 0.6.2.3 (2021)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/EasyRPG/Player/releases/latest",
+     "note": "Source; /releases/latest is \"0.8.1.1 Stun - Patch 1\" (2025-06-02) with no assets - binaries are on easyrpg.org"
+    }
+   ],
+   "builds": [
+    {
+     "name": "EasyRPG Player (stable APK)",
+     "package": "org.easyrpg.player",
+     "file": "easyrpg-player-<ver>-android.apk",
+     "pick": "Same version as Play.",
+     "url": "https://easyrpg.org/downloads/player/0.8.1.1/easyrpg-player-0.8.1.1-android.apk"
+    },
+    {
+     "name": "EasyRPG Player (continuous)",
+     "package": "org.easyrpg.player",
+     "file": "EasyRpgPlayerActivity.apk",
+     "pick": "Development build from ci.easyrpg.org; only if you need an unreleased fix.",
+     "url": "https://ci.easyrpg.org/downloads/android/EasyRpgPlayerActivity.apk"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "0.8.1.1",
+    "date": "2025-06-02",
+    "note": "website and Play 0.8.1.1 (Play updated Jun 2, 2025); F-Droid 0.6.2.3"
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=org.easyrpg.player",
+    "https://easyrpg.org/player/downloads/",
+    "https://f-droid.org/packages/org.easyrpg.player/",
+    "https://github.com/EasyRPG/Player/releases/latest",
+    "https://apt.izzysoft.de/fdroid/index/apk/org.easyrpg.player"
+   ],
+   "notes": "Open-source interpreter for RPG Maker 2000/2003 games. Not on IzzyOnDroid.",
+   "blurb": "Plays games made with RPG Maker 2000 and 2003; an open-source replacement for the original engine."
+  },
+  {
+   "id": "tic-80",
+   "name": "TIC-80",
+   "packages": [
+    "com.nesbox.tic"
+   ],
+   "systems": [
+    "tic80"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/nesbox/TIC-80/releases/latest",
+     "note": "/releases/latest is \"TIC-80 tiny computer 1.4.1\" (tag v1.4.1, 2026-10-27); the Android asset is named tic80-v1.4-android.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://tic80.com/create",
+     "note": "Official download page; links the GitHub APK and F-Droid"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/com.nesbox.tic/",
+     "note": "F-Droid main repo; version 1.01.00 (2023), older than GitHub"
+    }
+   ],
+   "builds": [
+    {
+     "name": "TIC-80",
+     "package": "com.nesbox.tic",
+     "file": "tic80-v<major.minor>-android.apk",
+     "pick": "Newest build; asset name uses only the minor version (v1.4) even for 1.4.1."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/nesbox/TIC-80",
+    "version": "TIC-80 tiny computer 1.4.1",
+    "tag": "v1.4.1",
+    "date": "2026-10-27",
+    "assets": [
+     "tic80-v1.4-android.apk",
+     "tic80-v1.4-win.zip",
+     "tic80-v1.4-mac.dmg",
+     "tic80-v1.4-linux.deb",
+     "tic80-v1.4-html.zip",
+     "tic80-v1.4-3ds.zip",
+     "tic80-v1.4-switch.zip"
+    ]
+   },
+   "license": "MIT",
+   "verified": [
+    "https://github.com/nesbox/TIC-80",
+    "https://github.com/nesbox/TIC-80/releases/latest",
+    "https://tic80.com/create",
+    "https://f-droid.org/packages/com.nesbox.tic/",
+    "https://play.google.com/store/apps/details?id=com.nesbox.tic",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.nesbox.tic"
+   ],
+   "notes": "Fantasy console for making and playing tiny games. Asset list trimmed to the main per-platform files. Not on Play or IzzyOnDroid.",
+   "blurb": "A free fantasy console for making and playing tiny retro-style games, similar to PICO-8."
+  },
+  {
+   "id": "ags",
+   "name": "Adventure Game Studio player",
+   "packages": [
+    "uk.co.adventuregamestudio.agsplayer"
+   ],
+   "systems": [
+    "ags"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/adventuregamestudio/ags/releases/latest",
+     "note": "/releases/latest is \"3.6.3 Release\" (tag v3.6.3.17, 2026-11-17); Android player APKs among the assets"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.adventuregamestudio.co.uk/",
+     "note": "Official site (has an \"Android Player\" forum section; no direct APK link)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "AGS player (release)",
+     "package": "uk.co.adventuregamestudio.agsplayer",
+     "file": "AGS-<ver>-release.apk",
+     "pick": "Use this to play AGS games copied to the device."
+    },
+    {
+     "name": "AGS player (debug)",
+     "package": "uk.co.adventuregamestudio.agsplayer",
+     "file": "AGS-<ver>-debug.apk",
+     "pick": "Only for troubleshooting."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/adventuregamestudio/ags",
+    "version": "3.6.3 Release",
+    "tag": "v3.6.3.17",
+    "date": "2026-11-17",
+    "assets": [
+     "AGS-3.6.3.17-release.apk",
+     "AGS-3.6.3.17-debug.apk",
+     "AGS-3.6.3.17-android-proj-release.zip",
+     "AGS-3.6.3.17.exe",
+     "ags_3.6.3.17_linux.tar.gz"
+    ]
+   },
+   "license": "Artistic-2.0 (per project; not re-checked)",
+   "verified": [
+    "https://github.com/adventuregamestudio/ags",
+    "https://github.com/adventuregamestudio/ags/releases/latest",
+    "https://www.adventuregamestudio.co.uk/",
+    "https://play.google.com/store/apps/details?id=uk.co.adventuregamestudio.agsplayer",
+    "https://f-droid.org/packages/uk.co.adventuregamestudio.agsplayer/",
+    "https://apt.izzysoft.de/fdroid/index/apk/uk.co.adventuregamestudio.agsplayer"
+   ],
+   "notes": "Official engine runtime packaged as an Android launcher for AGS point-and-click games; package from Android/agsplayer/app/build.gradle. Asset list trimmed. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "The official player for point-and-click adventures made with Adventure Game Studio."
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon / Iron Lemon",
+   "packages": [
+    "dev.lemon.lemon_emulator",
+    "dev.lemon.lemon_emulator.lite",
+    "dev.legacy.lemon_emulator",
+    "dev.ironlemon.ironlemon_emulator"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://git.lemon-emu.org/lemon/Lemon-Project/releases",
+     "note": "Project Forgejo (primary). Newest: Lemon v1.7.1 (2026-12-07) and Iron Lemon v0.3.1 (pre-release, 2026-12-07)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Ghael-V/Lemon-Project/releases/latest",
+     "note": "GitHub mirror; /releases/latest is \"Lemon-Project v1.7.1\" (2026-12-08): Lemon-v1.7.1-standard.apk, Lemon-Spoofed-v1.7.1-spoofed.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://lemon-emu.org/",
+     "note": "Official site; links both repos and the Bramble frontend"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Lemon (standard)",
+     "package": "dev.lemon.lemon_emulator",
+     "file": "Lemon-v<ver>-standard.apk",
+     "pick": "Default choice for Adreno and Mali phones."
+    },
+    {
+     "name": "Lemon (spoofed)",
+     "package": "com.antutu.ABenchMark",
+     "file": "Lemon-Spoofed-v<ver>-spoofed.apk",
+     "pick": "Pretends to be AnTuTu so some phones unlock full GPU clocks."
+    },
+    {
+     "name": "Lemon Lite",
+     "package": "dev.lemon.lemon_emulator.lite",
+     "file": "Lemon-Lite-Spoofed-v<ver>-lite-spoofed.apk",
+     "pick": "Lighter default settings; last shipped in v1.7.0, not in v1.7.1."
+    },
+    {
+     "name": "Iron Lemon",
+     "package": "dev.ironlemon.ironlemon_emulator",
+     "file": "IronLemon-v<ver>-standard.apk (Forgejo pre-release)",
+     "pick": "Alternative build on yuzu mainline from the same team.",
+     "url": "https://git.lemon-emu.org/lemon/Lemon-Project/releases?q=ironlemon"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "forgejo": {
+     "repo": "https://git.lemon-emu.org/lemon/Lemon-Project",
+     "version": "Lemon-Project v1.7.1",
+     "tag": "v1.7.1",
+     "date": "2026-12-07",
+     "assets": [
+      "Lemon-Spoofed-v1.7.1-spoofed.apk",
+      "Lemon-v1.7.1-standard.apk"
+     ]
+    },
+    "iron_lemon": {
+     "repo": "https://git.lemon-emu.org/lemon/Lemon-Project",
+     "version": "Iron Lemon v0.3.1",
+     "tag": "ironlemon-v0.3.1",
+     "date": "2026-12-07",
+     "prerelease": true,
+     "assets": [
+      "IronLemon-Spoofed-v0.3.1-spoofed.apk",
+      "IronLemon-v0.3.1-standard.apk"
+     ]
+    },
+    "github": {
+     "repo": "https://github.com/Ghael-V/Lemon-Project",
+     "version": "Lemon-Project v1.7.1",
+     "tag": "v1.7.1",
+     "date": "2026-12-08",
+     "assets": [
+      "Lemon-Spoofed-v1.7.1-spoofed.apk",
+      "Lemon-v1.7.1-standard.apk"
+     ]
+    }
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://lemon-emu.org/",
+    "https://git.lemon-emu.org/lemon/Lemon-Project/releases",
+    "https://git.lemon-emu.org/api/v1/repos/lemon/Lemon-Project/releases",
+    "https://github.com/Ghael-V/Lemon-Project",
+    "https://github.com/Ghael-V/Lemon-Project/releases/latest",
+    "https://play.google.com/store/apps/details?id=dev.lemon.lemon_emulator",
+    "https://f-droid.org/packages/dev.lemon.lemon_emulator/",
+    "https://apt.izzysoft.de/fdroid/index/apk/dev.lemon.lemon_emulator"
+   ],
+   "notes": "New yuzu-lineage Switch emulator (Oct 2026). Package ids from src/android/app/build.gradle.kts on the main and iron-lemon branches; the app updates itself with the GitHub mirror as fallback. The same team makes CapyPS5, Kiwi360 and the Bramble frontend (git.bramble-hub.org; a launcher, not an emulator). Not on Play, F-Droid or IzzyOnDroid. Switch emulators face ongoing Nintendo takedowns, so repos can vanish.",
+   "blurb": "A new Nintendo Switch emulator for Android (Adreno and Mali GPUs) with online play for local-wireless games."
+  },
+  {
+   "id": "hokkaido",
+   "name": "Hokkaido",
+   "packages": [
+    "dev.lichii.android"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/pavelgajdo/Hokkaido/releases/latest",
+     "note": "/releases/latest is \"Hokkaido 0.8.1\" (tag android-0.8.1, 2026-12-04) with app-mainline-release.apk"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Hokkaido",
+     "package": "dev.lichii.android",
+     "file": "app-mainline-release.apk",
+     "pick": "Only asset."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/pavelgajdo/Hokkaido",
+    "version": "Hokkaido 0.8.1",
+    "tag": "android-0.8.1",
+    "date": "2026-12-04",
+    "assets": [
+     "app-mainline-release.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/pavelgajdo/Hokkaido",
+    "https://github.com/pavelgajdo/Hokkaido/releases/latest",
+    "https://play.google.com/store/apps/details?id=dev.lichii.android"
+   ],
+   "notes": "Formerly Lichii (renamed Nov 2026). Eden/yuzu-based Switch emulator bundling the Banana Native tool, which builds native ports of some Switch 2 games; there is no switch2 system id, so it is filed under switch. Package from src/android/app/build.gradle.kts. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "A Switch emulator (formerly Lichii) that can also build native Android ports of a few Switch 2 games."
+  },
+  {
+   "id": "capyps5",
+   "name": "CapyPS5",
+   "packages": [
+    "org.capyps5.emulator"
+   ],
+   "systems": [
+    "ps4"
+   ],
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://git.capyps5.org/CapyPS5/CapyPS5/releases",
+     "note": "Project Forgejo (primary); newest v0.3.2 (2026-12-09) with CapyPS5-v0.3.2.apk"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Ghael-V/CapyPS5/releases/latest",
+     "note": "GitHub mirror; /releases/latest is \"CapyPS5 0.3.2\" (2026-12-09)"
+    },
+    {
+     "kind": "site",
+     "url": "https://capyps5.org/",
+     "note": "Official site"
+    }
+   ],
+   "builds": [
+    {
+     "name": "CapyPS5",
+     "package": "org.capyps5.emulator",
+     "file": "CapyPS5-v<ver>.apk",
+     "pick": "Only build."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "forgejo": {
+     "repo": "https://git.capyps5.org/CapyPS5/CapyPS5",
+     "version": "CapyPS5 v0.3.2",
+     "tag": "v0.3.2",
+     "date": "2026-12-09",
+     "assets": [
+      "CapyPS5-v0.3.2.apk"
+     ]
+    },
+    "github": {
+     "repo": "https://github.com/Ghael-V/CapyPS5",
+     "version": "CapyPS5 0.3.2",
+     "tag": "v0.3.2",
+     "date": "2026-12-09",
+     "assets": [
+      "CapyPS5-v0.3.2.apk"
+     ]
+    }
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://capyps5.org/",
+    "https://git.capyps5.org/api/v1/repos/CapyPS5/CapyPS5/releases",
+    "https://github.com/Ghael-V/CapyPS5",
+    "https://github.com/Ghael-V/CapyPS5/releases/latest",
+    "https://play.google.com/store/apps/details?id=org.capyps5.emulator"
+   ],
+   "notes": "Billed as the first PS5 emulator for Android; also runs PS4 games via backward compatibility. There is no ps5 system id, so only ps4 is listed. Releases arrive almost daily (v0.2.1 to v0.3.2 in three days). Same team as Lemon. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "A very new PS5 and PS4 emulator for Android from the Lemon team; early but fast-moving."
+  },
+  {
+   "id": "kiwi360",
+   "name": "Kiwi360",
+   "packages": [
+    "dev.kiwi360"
+   ],
+   "systems": [
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://git.kiwi360.org/Kiwi360/Kiwi360/releases",
+     "note": "Project Forgejo (primary); newest v0.3.0 (2026-12-08): Kiwi360-v0.3.0.apk plus an LGPL source zip"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Ghael-V/Kiwi360/releases/latest",
+     "note": "GitHub mirror; /releases/latest is \"Kiwi360 v0.3.0\" (2026-12-08)"
+    },
+    {
+     "kind": "site",
+     "url": "https://kiwi360.org/",
+     "note": "Official site"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Kiwi360",
+     "package": "dev.kiwi360",
+     "file": "Kiwi360-v<ver>.apk",
+     "pick": "Only build."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "forgejo": {
+     "repo": "https://git.kiwi360.org/Kiwi360/Kiwi360",
+     "version": "Kiwi360 v0.3.0",
+     "tag": "v0.3.0",
+     "date": "2026-12-08",
+     "assets": [
+      "Kiwi360-v0.3.0-lgpl-source.zip",
+      "Kiwi360-v0.3.0.apk"
+     ]
+    },
+    "github": {
+     "repo": "https://github.com/Ghael-V/Kiwi360",
+     "version": "Kiwi360 v0.3.0",
+     "tag": "v0.3.0",
+     "date": "2026-12-08",
+     "assets": [
+      "Kiwi360-v0.3.0-lgpl-source.zip",
+      "Kiwi360-v0.3.0.apk"
+     ]
+    }
+   },
+   "license": "not stated in repo metadata (ships an LGPL source zip)",
+   "verified": [
+    "https://kiwi360.org/",
+    "https://git.kiwi360.org/api/v1/repos/Kiwi360/Kiwi360/releases",
+    "https://github.com/Ghael-V/Kiwi360",
+    "https://github.com/Ghael-V/Kiwi360/releases/latest",
+    "https://play.google.com/store/apps/details?id=dev.kiwi360"
+   ],
+   "notes": "Xenia-based Xbox 360 emulator with a dashboard-style UI, from the Lemon/CapyPS5 team. Package from android/kiwi360/app/build.gradle.kts. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "A new Xbox 360 emulator for Android built on Xenia, with a console-style game library."
+  },
+  {
+   "id": "x360-mobile",
+   "name": "X360 Mobile",
+   "packages": [],
+   "systems": [
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/latest",
+     "note": "Public distribution repo; /releases/latest is \"X360 Mobile 0.6.7\" (2026-12-11): x360-mobile-0.6.7+f394f5d94.11916.apk and x360-companion-0.1.0.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.x360mobile.com/",
+     "note": "Official website named in the README"
+    }
+   ],
+   "builds": [
+    {
+     "name": "X360 Mobile",
+     "package": null,
+     "file": "x360-mobile-<ver>.apk",
+     "pick": "The emulator; README says to check the asset is named x360-mobile-{version}.apk."
+    },
+    {
+     "name": "X360 Companion",
+     "package": null,
+     "file": "x360-companion-<ver>.apk",
+     "pick": "Optional companion app shipped alongside."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL",
+    "version": "X360 Mobile 0.6.7",
+    "tag": "v0.6.7+f394f5d94.11916",
+    "date": "2026-12-11",
+    "assets": [
+     "x360-companion-0.1.0.apk",
+     "x360-mobile-0.6.7+f394f5d94.11916.apk"
+    ]
+   },
+   "license": "not stated in repo metadata",
+   "verified": [
+    "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL",
+    "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/latest",
+    "https://raw.githubusercontent.com/Ashnar2602/X360-Mobile---OFFICIAL/HEAD/update-manifest.json",
+    "https://x360mobile.com/"
+   ],
+   "notes": "Xenia Canary/EDGE-based Xbox 360 emulator, public since mid-2026. The GitHub repo holds only signed APKs and metadata, not source, so the package name could not be confirmed (packages left empty). The in-app updater reads update-manifest.json. Android Authority flagged security concerns at launch. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "An experimental Xbox 360 emulator for high-end Android phones, distributed as signed APKs."
+  },
+  {
+   "id": "xendroid-plus",
+   "name": "Xendroid+",
+   "packages": [
+    "xendroid.compose"
+   ],
+   "systems": [
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/phforner0/Xendroid-Plus/releases/latest",
+     "note": "/releases/latest is \"Xendroid+ 0.5.1\" (tag XenDroid-v222-b0faeae4, 2026-12-10) with XenDroid_Release_b0faeae4.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://phforner0.github.io/Xendroid-Plus/",
+     "note": "Official project page; download button links the same GitHub asset"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Xendroid+",
+     "package": "xendroid.compose",
+     "file": "XenDroid_Release_<commit>.apk",
+     "pick": "Only asset. Same package as XenDroid, so it replaces it."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/phforner0/Xendroid-Plus",
+    "version": "Xendroid+ 0.5.1",
+    "tag": "XenDroid-v222-b0faeae4",
+    "date": "2026-12-10",
+    "assets": [
+     "XenDroid_Release_b0faeae4.apk"
+    ]
+   },
+   "license": "AGPL-3.0",
+   "verified": [
+    "https://github.com/phforner0/Xendroid-Plus",
+    "https://github.com/phforner0/Xendroid-Plus/releases/latest",
+    "https://phforner0.github.io/Xendroid-Plus/"
+   ],
+   "notes": "Enhanced fork of XenDroid (already covered) tuned for Snapdragon/Adreno, with frame generation. Its package (app/build.gradle) is the same as XenDroid's. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "A popular, faster fork of the XenDroid Xbox 360 emulator."
+  },
+  {
+   "id": "armflash",
+   "name": "ARMFlash",
+   "packages": [
+    "com.armsx.flasharm"
+   ],
+   "systems": [
+    "flash"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/jpolo1224/ARMFlash/releases/latest",
+     "note": "/releases/latest is \"ARMFlash 1.6\" (2026-11-27) with ARMFlash-1.6.apk"
+    }
+   ],
+   "builds": [
+    {
+     "name": "ARMFlash",
+     "package": "com.armsx.flasharm",
+     "file": "ARMFlash-<ver>.apk",
+     "pick": "Only asset."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/jpolo1224/ARMFlash",
+    "version": "ARMFlash 1.6",
+    "tag": "1.6",
+    "date": "2026-11-27",
+    "assets": [
+     "ARMFlash-1.6.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/jpolo1224/ARMFlash",
+    "https://github.com/jpolo1224/ARMFlash/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.armsx.flasharm"
+   ],
+   "notes": "Android port of Flashpoint Archive (first released Nov 23, 2026): Flash and HTML5 run in-app; Shockwave, Java and PopCap titles run through Wine plus Box64. Package from android/app/build.gradle.kts. Not on Play, F-Droid or IzzyOnDroid.",
+   "blurb": "Brings the Flashpoint archive of Flash and other web games to Android."
+  },
+  {
+   "id": "reicast",
+   "name": "Reicast",
+   "packages": [
+    "com.reicast.emulator"
+   ],
+   "systems": [
+    "dreamcast"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/skmp/reicast-emulator/releases/latest",
+     "note": "/releases/latest (reicast/reicast-emulator redirects here) is \"Reicast r20.04\" (2020-04-02) with Reicast.r20.04.apk"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Reicast",
+     "package": "com.reicast.emulator",
+     "file": "Reicast.r<ver>.apk",
+     "pick": "Historical interest only; use Flycast instead."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/skmp/reicast-emulator",
+    "version": "Reicast r20.04",
+    "tag": "r20.04",
+    "date": "2020-04-02",
+    "assets": [
+     "Reicast.r20.04.apk"
+    ]
+   },
+   "license": "not re-checked",
+   "verified": [
+    "https://github.com/reicast/reicast-emulator/releases/latest",
+    "https://github.com/skmp/reicast-emulator/releases/tag/r20.04",
+    "https://play.google.com/store/apps/details?id=com.reicast.emulator",
+    "https://f-droid.org/packages/com.reicast.emulator/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.reicast.emulator",
+    "https://reicast.com/"
+   ],
+   "notes": "Discontinued Dreamcast emulator; Play listing gone (404), reicast.com returns 403. Flycast (already covered) is its maintained descendant.",
+   "blurb": "The original Android Dreamcast emulator, now abandoned in favour of Flycast."
+  },
+  {
+   "id": "usp",
+   "name": "USP (Unreal Speccy Portable)",
+   "packages": [
+    "app.usp"
+   ],
+   "systems": [
+    "zx"
+   ],
+   "sources": [
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/app.usp/",
+     "note": "F-Droid main repo; version 0.0.86.29 (added 2026-08-03)"
+    },
+    {
+     "kind": "other",
+     "url": "https://bitbucket.org/djdron/unrealspeccyp/src",
+     "note": "Upstream source on Bitbucket, as listed by F-Droid"
+    }
+   ],
+   "builds": [
+    {
+     "name": "USP",
+     "package": "app.usp",
+     "file": "F-Droid install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "0.0.86.29",
+    "date": "2026-08-03",
+    "note": "F-Droid"
+   },
+   "license": "GPL-3.0-or-later",
+   "verified": [
+    "https://f-droid.org/packages/app.usp/",
+    "https://bitbucket.org/djdron/unrealspeccyp/src",
+    "https://play.google.com/store/apps/details?id=app.usp",
+    "https://apt.izzysoft.de/fdroid/index/apk/app.usp"
+   ],
+   "notes": "Open-source ZX Spectrum emulator. Play listing for app.usp is 404. Not on IzzyOnDroid.",
+   "blurb": "A free, open-source ZX Spectrum emulator available on F-Droid."
+  },
+  {
+   "id": "eightbitwonders",
+   "name": "8-Bit Wonders",
+   "packages": [
+    "de.rainerhock.eightbitwonders"
+   ],
+   "systems": [
+    "c64",
+    "c128",
+    "vic20",
+    "plus4",
+    "pet"
+   ],
+   "sources": [
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/de.rainerhock.eightbitwonders/",
+     "note": "F-Droid main repo; version 0.8.11 (added 2026-09-22)"
+    },
+    {
+     "kind": "gitlab",
+     "url": "https://gitlab.com/eightbitwonders/app",
+     "note": "Source repository, as listed by F-Droid"
+    }
+   ],
+   "builds": [
+    {
+     "name": "8-Bit Wonders",
+     "package": "de.rainerhock.eightbitwonders",
+     "file": "F-Droid install",
+     "pick": "Only build."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "0.8.11",
+    "date": "2026-09-22",
+    "note": "F-Droid"
+   },
+   "license": "GPL-2.0-or-later",
+   "verified": [
+    "https://f-droid.org/packages/de.rainerhock.eightbitwonders/",
+    "https://gitlab.com/eightbitwonders/app",
+    "https://play.google.com/store/apps/details?id=de.rainerhock.eightbitwonders",
+    "https://apt.izzysoft.de/fdroid/index/apk/de.rainerhock.eightbitwonders"
+   ],
+   "notes": "VICE-based Commodore 8-bit emulator with bundled free games. Not on Play or IzzyOnDroid.",
+   "blurb": "An easy, open-source Commodore 64 / VIC-20 / Plus/4 emulator built on VICE, with free games included."
+  },
+  {
+   "id": "wonderdroid",
+   "name": "WonderDroid",
+   "packages": [
+    "com.atelieryl.wonderdroid"
+   ],
+   "systems": [
+    "ws",
+    "wsc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.atelieryl.wonderdroid",
+     "note": "Play listing \"WonderDroid Ultra\" by Yearbook Labs; updated Jan 14, 2024; version 5.5; 100K+ installs"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/williehwc/wonderdroid-x/releases/latest",
+     "note": "/releases/latest is \"Version 5.5\" (2024-01-14) with asset 70.apk"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/com.atelieryl.wonderdroid/",
+     "note": "F-Droid main repo as \"WonderDroid X\", version 3.1 (2019) - much older"
+    }
+   ],
+   "builds": [
+    {
+     "name": "WonderDroid (GitHub)",
+     "package": "com.atelieryl.wonderdroid",
+     "file": "<versioncode>.apk (e.g. 70.apk)",
+     "pick": "Same version as Play (5.5); asset is named after the version code."
+    },
+    {
+     "name": "WonderDroid (Play / F-Droid)",
+     "package": "com.atelieryl.wonderdroid",
+     "file": "store install",
+     "pick": "Play has 5.5; F-Droid is still on 3.1."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/williehwc/wonderdroid-x",
+    "version": "Version 5.5",
+    "tag": "v5.5",
+    "date": "2024-01-14",
+    "assets": [
+     "70.apk"
+    ]
+   },
+   "license": "GPL-2.0-only",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.atelieryl.wonderdroid",
+    "https://github.com/williehwc/wonderdroid-x",
+    "https://github.com/williehwc/wonderdroid-x/releases/latest",
+    "https://f-droid.org/packages/com.atelieryl.wonderdroid/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.atelieryl.wonderdroid"
+   ],
+   "notes": "WonderSwan emulator; no updates since Jan 2024. Not on IzzyOnDroid.",
+   "blurb": "An open-source Bandai WonderSwan and WonderSwan Color emulator."
+  },
+  {
+   "id": "bkemu",
+   "name": "BkEmu",
+   "packages": [
+    "su.comp.bk"
+   ],
+   "systems": [
+    "bk"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=su.comp.bk",
+     "note": "Play listing \"BkEmu - BK-0010/11M emulator\" by 3cky; updated Oct 8, 2026; version 1.2.3; 10K+ installs"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://apt.izzysoft.de/fdroid/index/apk/su.comp.bk",
+     "note": "IzzyOnDroid repo; version 1.2.3 (2026-10-08)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/3cky/bkemu-android/releases/latest",
+     "note": "/releases/latest is \"BkEmu v1.2.3\" (tag bkemu-1.2.3, 2026-10-08)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "BkEmu",
+     "package": "su.comp.bk",
+     "file": "bkemu-android-<ver>.apk",
+     "pick": "Same version on all three sources; ignore the -mapping.txt asset."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/3cky/bkemu-android",
+    "version": "BkEmu v1.2.3",
+    "tag": "bkemu-1.2.3",
+    "date": "2026-10-08",
+    "assets": [
+     "bkemu-android-1.2.3-mapping.txt",
+     "bkemu-android-1.2.3.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=su.comp.bk",
+    "https://apt.izzysoft.de/fdroid/index/apk/su.comp.bk",
+    "https://github.com/3cky/bkemu-android",
+    "https://github.com/3cky/bkemu-android/releases/latest",
+    "https://f-droid.org/packages/su.comp.bk/"
+   ],
+   "notes": "Emulates the Soviet Elektronika BK-0010/BK-0011M home computers. Not in the F-Droid main repo.",
+   "blurb": "An open-source emulator for the Soviet Elektronika BK home computers."
+  }
+ ],
+ "unverified": [
+  {
+   "name": "Citron",
+   "packages": [
+    "org.citron.citron_emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://git.citron-emu.org/Citron/Emulator/releases (host no longer resolves)",
+    "https://play.google.com/store/apps/details?id=org.citron.citron_emu (404)",
+    "F-Droid / IzzyOnDroid (absent)",
+    "https://github.com/citron-neo/emulator (404)"
+   ],
+   "finding": "Official Forgejo is offline; press reports 2026 Nintendo takedowns of Switch emulator projects including Citron. Only APK aggregators remain (excluded). A fork, Citron Neo, exists but its official repo could not be confirmed."
+  },
+  {
+   "name": "Sudachi",
+   "packages": [
+    "org.sudachi.sudachi_emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/sudachi-emu/sudachi (404)",
+    "https://github.com/emuplace/sudachi.emuplace.app (404)",
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "Developer ended development (moved to the paid Folium project); no official download remains."
+  },
+  {
+   "name": "yuzu",
+   "packages": [
+    "org.yuzu.yuzu_emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/yuzu-emu/yuzu (404)",
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "Shut down March 2024 (Nintendo settlement). Eden (covered) is the main Android successor."
+  },
+  {
+   "name": "suyu",
+   "packages": [
+    "dev.suyu.suyu_emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/suyu-emu/suyu (HTTP 451, unavailable for legal reasons)",
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "GitHub repo blocked; no official Android download found."
+  },
+  {
+   "name": "Torzu",
+   "packages": [],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/torzu-emu/torzu (404)",
+    "GitHub repository search (only unofficial mirrors / AppImage repackages)"
+   ],
+   "finding": "No official Android build found."
+  },
+  {
+   "name": "uzuy",
+   "packages": [
+    "org.uzuy.uzuy_emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/uzuy-emu/uzuy (404)",
+    "Play / IzzyOnDroid (404)"
+   ],
+   "finding": "Project repo gone; no official source."
+  },
+  {
+   "name": "Strato",
+   "packages": [
+    "org.stratoemu.strato"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "tried": [
+    "https://github.com/strato-emu/strato/releases (no releases)",
+    "https://strato-emu.github.io/ (last post Feb 2024, no downloads)",
+    "Play / IzzyOnDroid (404)"
+   ],
+   "finding": "Skyline successor; source only, no published APK, no commits since Sep 2024."
+  },
+  {
+   "name": "MiceWine",
+   "packages": [
+    "com.micewine.emu"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10"
+   ],
+   "tried": [
+    "https://github.com/KreitinnSoftware/MiceWine-Application (404)",
+    "https://github.com/KreitinnSoftware/MiceWine/releases (no releases; README says a new release is upcoming)",
+    "Play / IzzyOnDroid (404)"
+   ],
+   "finding": "No current official APK; only a third-party copy of the old application repo exists."
+  },
+  {
+   "name": "Winlator Frost (Winlator@Frost)",
+   "packages": [
+    "com.winlator"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10"
+   ],
+   "tried": [
+    "https://github.com/MrPhryaNikFrosty/Winlator-Frost (404)"
+   ],
+   "finding": "Original GitHub repo deleted; only reposts by other accounts remain (excluded)."
+  },
+  {
+   "name": "Winlator Bionic (Pipetto-crypto)",
+   "packages": [
+    "com.winlator"
+   ],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10"
+   ],
+   "tried": [
+    "https://github.com/Pipetto-crypto/winlator/releases (no releases)"
+   ],
+   "finding": "Source only; its Bionic work lives on in Winlator Cmod / Ludashi (covered)."
+  },
+  {
+   "name": "Mobox",
+   "packages": [],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10"
+   ],
+   "tried": [
+    "https://github.com/olegos2/mobox (archived, no releases)"
+   ],
+   "finding": "Termux install script rather than an app; archived."
+  },
+  {
+   "name": "Box64Droid",
+   "packages": [],
+   "systems": [
+    "winxp",
+    "win7",
+    "win10"
+   ],
+   "tried": [
+    "https://github.com/Ilya114/Box64Droid/releases/latest (\"Native version\", tag alpha, 2023-10-24: Wine/glibc tarballs only, no APK)"
+   ],
+   "finding": "Termux-based setup with no installable APK; inactive since 2023."
+  },
+  {
+   "name": "ExaGear",
+   "packages": [
+    "com.eltechs.ed",
+    "com.eltechs.es"
+   ],
+   "systems": [
+    "win95",
+    "win98",
+    "winxp"
+   ],
+   "tried": [
+    "Play (404 for both packages)",
+    "F-Droid / IzzyOnDroid (absent)"
+   ],
+   "finding": "Discontinued by Eltechs in 2019; only unofficial mods remain."
+  },
+  {
+   "name": "DOSBox Turbo",
+   "packages": [
+    "com.fishstix.dosbox",
+    "com.fishstix.dosboxfree"
+   ],
+   "systems": [
+    "dos"
+   ],
+   "tried": [
+    "Play (404 for both packages)",
+    "F-Droid / IzzyOnDroid (absent)"
+   ],
+   "finding": "Removed from Play; no official download."
+  },
+  {
+   "name": "aFreeBox",
+   "packages": [
+    "org.hystudio.android.dosbox"
+   ],
+   "systems": [
+    "dos"
+   ],
+   "tried": [
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "Gone; no official source."
+  },
+  {
+   "name": "Bochs for Android",
+   "packages": [
+    "net.sourceforge.bochs"
+   ],
+   "systems": [
+    "dos",
+    "win95"
+   ],
+   "tried": [
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "No official Android build listed."
+  },
+  {
+   "name": "nds4droid",
+   "packages": [
+    "com.opendoorstudios.ds4droid"
+   ],
+   "systems": [
+    "nds"
+   ],
+   "tried": [
+    "Play / F-Droid / IzzyOnDroid (404/absent)",
+    "https://github.com/opendoorstudios/nds4droid and https://github.com/jeffq/nds4droid (404)"
+   ],
+   "finding": "Abandoned DeSmuME port; no official download."
+  },
+  {
+   "name": "mGBA (Android)",
+   "packages": [
+    "io.mgba.mGBA"
+   ],
+   "systems": [
+    "gba",
+    "gb",
+    "gbc"
+   ],
+   "tried": [
+    "https://mgba.io/downloads.html (no Android build)",
+    "https://github.com/mgba-emu/mgba/releases/latest (0.10.5: 3DS, Switch, Vita, Wii and desktop only)",
+    "Play / F-Droid / IzzyOnDroid (404/absent)"
+   ],
+   "finding": "mGBA has no official Android app; \"mGBA\" apps on Play are third-party (e.g. ca.halsafar.mgbadroid). Available as a core in RetroArch / Lemuroid."
+  },
+  {
+   "name": "Beebdroid",
+   "packages": [
+    "com.littlefluffytoys.beebdroid"
+   ],
+   "systems": [
+    "bbcmicro"
+   ],
+   "tried": [
+    "Play (404)",
+    "https://github.com/littlefluffytoys/Beebdroid (source only, last push 2015, no releases)"
+   ],
+   "finding": "BBC Micro emulator, abandoned; no installable official build."
+  },
+  {
+   "name": "Solarus (Android)",
+   "packages": [
+    "org.solarus_games.solarus"
+   ],
+   "systems": [
+    "solarus"
+   ],
+   "tried": [
+    "Play / F-Droid / IzzyOnDroid (404/absent)",
+    "https://www.solarus-games.org/en/solarus/download (404)"
+   ],
+   "finding": "No official Android release found."
+  },
+  {
+   "name": "Matsu Player",
+   "packages": [],
+   "systems": [
+    "psx"
+   ],
+   "tried": [
+    "Play search \"Matsu Player PSX\" (no Neutron Emulation result)"
+   ],
+   "finding": "No official listing found; package unknown."
+  },
+  {
+   "name": "SuperRetro16",
+   "packages": [
+    "com.neutronemulation.super_retro_16"
+   ],
+   "systems": [
+    "snes"
+   ],
+   "tried": [
+    "Play (404)"
+   ],
+   "finding": "Neutron Emulation SNES emulator no longer on US Play; search only returns look-alike apps."
+  },
+  {
+   "name": "Citra Enhanced",
+   "packages": [],
+   "systems": [
+    "3ds"
+   ],
+   "tried": [
+    "https://github.com/Gamer64ytb/Citra-Enhanced (404)"
+   ],
+   "finding": "Repo gone."
+  }
+ ]
+}
