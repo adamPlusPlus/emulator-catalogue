@@ -1,0 +1,8237 @@
+{
+ "format": 1,
+ "kind": "systems",
+ "version": 1,
+ "updatedAt": "2026-12-11",
+ "records": [
+  {
+   "id": "32x",
+   "name": "Sega 32X",
+   "short": "32X",
+   "maker": "Sega",
+   "year": 1994,
+   "kind": "home",
+   "colors": {
+    "body": "#1a1a1c",
+    "trim": "#c8a018",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Knuckles' Chaotix",
+    "Virtua Racing Deluxe",
+    "Star Wars Arcade",
+    "Kolibri",
+    "Shadow Squadron",
+    "Space Harrier"
+   ],
+   "fact": "A mushroom-shaped add-on that made the Genesis 32-bit for one year before the Saturn came.",
+   "price": 159,
+   "sales": 0.665,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 270,
+    "h": 370,
+    "d": 60,
+    "band": "#c8a018",
+    "media": "cart-32x"
+   },
+   "art": {
+    "frontAspect": 0.73
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "3do",
+   "name": "3DO",
+   "short": "3DO",
+   "maker": "Panasonic",
+   "year": 1993,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#4a4a52",
+    "accent": "#c8a018"
+   },
+   "examples": [
+    "Gex",
+    "Road Rash",
+    "Star Control II",
+    "Return Fire",
+    "The Need for Speed",
+    "Space Hulk"
+   ],
+   "fact": "A design licensed to manufacturers; Panasonic's sold for $699.",
+   "price": 699,
+   "sales": 2,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 330,
+    "h": 330,
+    "d": 30,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "3ds",
+   "name": "Nintendo 3DS",
+   "short": "3DS",
+   "maker": "Nintendo",
+   "year": 2011,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c22",
+    "trim": "#3a3a44",
+    "accent": "#d82828"
+   },
+   "examples": [
+    "A Link Between Worlds",
+    "Fire Emblem Awakening",
+    "Super Mario 3D Land",
+    "Kid Icarus: Uprising",
+    "Monster Hunter 4",
+    "Animal Crossing: New Leaf"
+   ],
+   "fact": "Its top screen shows 3D without glasses, through a parallax barrier.",
+   "price": 249,
+   "sales": 75.94,
+   "model": {
+    "form": "clam",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "case",
+    "w": 250,
+    "h": 290,
+    "d": 26,
+    "band": "#f2f2f0",
+    "media": "card-3ds"
+   },
+   "art": {
+    "frontAspect": 0.862
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "adam",
+   "name": "Coleco Adam",
+   "short": "Adam",
+   "maker": "Coleco",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#8a8478",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Buck Rogers: Planet of Zoom",
+    "Donkey Kong",
+    "Dragon's Lair",
+    "Zaxxon",
+    "Super Action Football",
+    "Jeopardy!"
+   ],
+   "fact": "A ColecoVision grown into a computer with a daisy-wheel printer that powered the whole system.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#8a8478",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put adam.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ags",
+   "name": "Adventure Game Studio",
+   "short": "AGS",
+   "maker": "Open source",
+   "year": 1997,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#2a8a50"
+   },
+   "examples": [
+    "Gemini Rue",
+    "Resonance",
+    "The Blackwell Legacy",
+    "Primordia",
+    "Kathy Rain",
+    "Unavowed"
+   ],
+   "fact": "The engine behind Wadjet Eye's adventures and thousands of free ones.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "none",
+    "why": "Only the AGS app plays these on Android, and Shelf can't start it yet. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "amiga",
+   "name": "Commodore Amiga",
+   "short": "Amiga",
+   "maker": "Commodore",
+   "year": 1985,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2dccc",
+    "trim": "#8a8270",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Lemmings",
+    "Turrican II",
+    "Speedball 2",
+    "Shadow of the Beast",
+    "Sensible Soccer",
+    "Another World"
+   ],
+   "fact": "Its custom chips, Agnus, Denise and Paula, did graphics and sound PCs couldn't match for years.",
+   "price": 1295,
+   "sales": 4.85,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 70,
+    "band": "#e2dccc",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "amigacd32",
+   "name": "Amiga CD32",
+   "short": "CD32",
+   "maker": "Commodore",
+   "year": 1993,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#4a4a52",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Banshee",
+    "Super Stardust",
+    "Liberation",
+    "Microcosm",
+    "The Chaos Engine",
+    "Alien Breed: Tower Assault"
+   ],
+   "fact": "The first 32-bit CD console in Europe; Commodore went bankrupt months after it launched.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "android",
+   "name": "Android",
+   "short": "Android",
+   "maker": "Google",
+   "year": 2008,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3ddc84"
+   },
+   "examples": [
+    "Shadowgun",
+    "Asphalt 8",
+    "Minecraft",
+    "Monument Valley",
+    "Genshin Impact",
+    "Stardew Valley"
+   ],
+   "fact": "The T-Mobile G1 came with a slide-out keyboard and a trackball.",
+   "price": 179,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "androidapps",
+    "androidgames"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "apple2",
+   "name": "Apple II",
+   "short": "Apple II",
+   "maker": "Apple",
+   "year": 1977,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#3a8a2a"
+   },
+   "examples": [
+    "Lode Runner",
+    "Karateka",
+    "Oregon Trail",
+    "Ultima",
+    "Choplifter",
+    "Prince of Persia"
+   ],
+   "fact": "Prince of Persia's running animation was traced from video of Jordan Mechner's brother on an Apple II.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 40,
+    "band": "#8a8270",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "apple2gs",
+   "name": "Apple IIGS",
+   "short": "IIGS",
+   "maker": "Apple",
+   "year": 1986,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Zany Golf",
+    "Task Force",
+    "Dungeon Master",
+    "Xenocide",
+    "Rastan",
+    "The Immortal"
+   ],
+   "fact": "Steve Wozniak's initials are on its case: the GS stood for graphics and sound.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 60,
+    "band": "#8a8270",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put apple2gs.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "arcadia",
+   "name": "Emerson Arcadia 2001",
+   "short": "Arcadia",
+   "maker": "Emerson",
+   "year": 1982,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Alien Invaders",
+    "Cat Trax",
+    "Space Squadron",
+    "Jungler",
+    "Escape",
+    "Robot Killer"
+   ],
+   "fact": "Some 35 clones were sold under other names around the world, from Leisure Vision to the Tele-Fever.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8c8cc",
+    "media": "cart-2600"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "archimedes",
+   "name": "Acorn Archimedes",
+   "short": "Arc",
+   "maker": "Acorn",
+   "year": 1987,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#8a8478",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Zarch",
+    "Chocks Away",
+    "Lander",
+    "Cannon Fodder",
+    "Star Fighter 3000",
+    "Elite"
+   ],
+   "fact": "The first computer with an ARM chip: the same family runs nearly every phone today.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 60,
+    "band": "#8a8478",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put aa4401.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "arduboy",
+   "name": "Arduboy",
+   "short": "Arduboy",
+   "maker": "Arduboy",
+   "year": 2016,
+   "kind": "handheld",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#2a2a30",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Arduventure",
+    "Mystic Balloon",
+    "Circuit Dude",
+    "Shadow Runner",
+    "Dark & Under",
+    "Lasers"
+   ],
+   "fact": "A credit-card-sized open game system on an Arduino chip, with a 128 by 64 screen.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 120,
+    "h": 150,
+    "d": 25,
+    "band": "#2a2a30",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "astrocade",
+   "name": "Bally Astrocade",
+   "short": "Astro",
+   "maker": "Bally",
+   "year": 1978,
+   "kind": "home",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#7a4a20",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Space Fortress",
+    "Galactic Invasion",
+    "Bally Pin",
+    "Seawolf",
+    "Clowns",
+    "Incredible Wizard"
+   ],
+   "fact": "Its arcade-quality graphics chip came from Midway's own machines.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#7a4a20",
+    "media": "cart-2600"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put astrocde.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atari2600",
+   "name": "Atari 2600",
+   "short": "2600",
+   "maker": "Atari",
+   "year": 1977,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1a18",
+    "trim": "#7a4a20",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Pitfall!",
+    "Adventure",
+    "River Raid",
+    "Yars' Revenge",
+    "Space Invaders",
+    "H.E.R.O."
+   ],
+   "fact": "Its games fit in 4 KB and drew the picture one line at a time as the TV's beam passed.",
+   "price": 199,
+   "sales": 30,
+   "model": {
+    "form": "woodgrain",
+    "era": "atari"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#1c1a18",
+    "media": "cart-2600"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atari5200",
+   "name": "Atari 5200",
+   "short": "5200",
+   "maker": "Atari",
+   "year": 1982,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c1e",
+    "trim": "#a8a8b0",
+    "accent": "#c8a018"
+   },
+   "examples": [
+    "Star Raiders",
+    "Pac-Man",
+    "Berzerk",
+    "Defender",
+    "Ballblazer",
+    "Missile Command"
+   ],
+   "fact": "Its analogue joysticks didn't spring back to the middle.",
+   "price": 269,
+   "sales": 1,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 260,
+    "h": 330,
+    "d": 55,
+    "band": "#a8a8b0",
+    "media": "cart-5200"
+   },
+   "art": {
+    "frontAspect": 0.788
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atari7800",
+   "name": "Atari 7800",
+   "short": "7800",
+   "maker": "Atari",
+   "year": 1986,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c1e",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Ninja Golf",
+    "Food Fight",
+    "Joust",
+    "Dig Dug",
+    "Ms. Pac-Man",
+    "Commando"
+   ],
+   "fact": "It plays nearly every Atari 2600 cartridge as well.",
+   "price": 140,
+   "sales": 3.77,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8c8cc",
+    "media": "cart-7800"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atari800",
+   "name": "Atari 800",
+   "short": "800",
+   "maker": "Atari",
+   "year": 1979,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8ccb4",
+    "trim": "#5a4630",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Star Raiders",
+    "M.U.L.E.",
+    "Rescue on Fractalus!",
+    "Boulder Dash",
+    "Archon",
+    "Jumpman"
+   ],
+   "fact": "Designed by the team that went on to make the Amiga.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#d8ccb4",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atarist",
+   "name": "Atari ST",
+   "short": "ST",
+   "maker": "Atari",
+   "year": 1985,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#7a7a80",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Dungeon Master",
+    "Xenon 2",
+    "Oids",
+    "Starglider",
+    "Carrier Command",
+    "Populous"
+   ],
+   "fact": "MIDI ports built in made it a studio standard for musicians.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 70,
+    "band": "#d8d4cc",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "atomiswave",
+   "name": "Atomiswave",
+   "short": "AW",
+   "maker": "Sammy",
+   "year": 2003,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#d82020",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "The King of Fighters XI",
+    "Metal Slug 6",
+    "Samurai Shodown VI",
+    "Dolphin Blue",
+    "Guilty Gear Isuka",
+    "Knights of Valour"
+   ],
+   "fact": "Built from Dreamcast parts with swappable game cartridges; SNK moved its arcade games here after the Neo Geo.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#d82020",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "bbcmicro",
+   "name": "BBC Micro",
+   "short": "BBC",
+   "maker": "Acorn",
+   "year": 1981,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8ccb4",
+    "trim": "#2a2a30",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Elite",
+    "Repton",
+    "Chuckie Egg",
+    "Citadel",
+    "Exile",
+    "Granny's Garden"
+   ],
+   "fact": "Built for the BBC's computer literacy series; Elite's 3D space was written on it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#2a2a30",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "bk",
+   "name": "Elektronika BK",
+   "short": "BK",
+   "maker": "Elektronika",
+   "year": 1985,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Tetris",
+    "Bolderdash",
+    "Lode Runner",
+    "Prince of Persia",
+    "Klad",
+    "Jungle"
+   ],
+   "fact": "A Soviet home computer on a PDP-11-compatible chip; early Tetris copies spread on it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#5a5a64",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "c128",
+   "name": "Commodore 128",
+   "short": "C128",
+   "maker": "Commodore",
+   "year": 1985,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2dccc",
+    "trim": "#8a7a64",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Ultima V",
+    "Kikstart 128",
+    "Bard's Tale III",
+    "Infocom 128 adventures",
+    "Gateway to Apshai",
+    "Kwazy Kwaks"
+   ],
+   "fact": "Three machines in one: a C128, a C64 and a CP/M computer on a Z80.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#8a7a64",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "c64",
+   "name": "Commodore 64",
+   "short": "C64",
+   "maker": "Commodore",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#8a7a64",
+    "trim": "#4a3c2c",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Impossible Mission",
+    "Boulder Dash",
+    "The Last Ninja",
+    "Paradroid",
+    "Maniac Mansion",
+    "Bubble Bobble"
+   ],
+   "fact": "The best-selling single computer model of all time.",
+   "price": 595,
+   "sales": 12.5,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#8a7a64",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cassettevision",
+   "name": "Epoch Cassette Vision",
+   "short": "CV",
+   "maker": "Epoch",
+   "year": 1981,
+   "kind": "home",
+   "colors": {
+    "body": "#e8e4d8",
+    "trim": "#c81818",
+    "accent": "#2a2a30"
+   },
+   "examples": [
+    "Kikori no Yosaku",
+    "Big Sports 12",
+    "Battle Vader",
+    "Monster Mansion",
+    "Elevator Panic",
+    "PakPak Monster"
+   ],
+   "fact": "Japan's best-selling console before the Famicom; each cartridge carried its own processor.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c81818",
+    "media": "cart-2600"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cdi",
+   "name": "Philips CD-i",
+   "short": "CD-i",
+   "maker": "Philips",
+   "year": 1991,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Hotel Mario",
+    "Burn:Cycle",
+    "The Apprentice",
+    "Link: The Faces of Evil",
+    "Mutant Rampage",
+    "Space Ace"
+   ],
+   "fact": "Nintendo's broken CD deal with Philips left Philips the rights to make Zelda and Mario games.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cdtv",
+   "name": "Commodore CDTV",
+   "short": "CDTV",
+   "maker": "Commodore",
+   "year": 1991,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Psycho Killer",
+    "Lemmings",
+    "Sim City",
+    "Defender of the Crown",
+    "Xenon 2",
+    "Wrath of the Demon"
+   ],
+   "fact": "An Amiga 500 in a hi-fi case with a CD drive, sold as a living-room multimedia box.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "chailove",
+   "name": "ChaiLove",
+   "short": "Chai",
+   "maker": "Open source",
+   "year": 2017,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Floppy Bird",
+    "Snake",
+    "Pong",
+    "Noita-like",
+    "Platformer Demo",
+    "Breakout"
+   ],
+   "fact": "A small game framework in the ChaiScript language that runs inside RetroArch.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "channelf",
+   "name": "Fairchild Channel F",
+   "short": "CHF",
+   "maker": "Fairchild",
+   "year": 1976,
+   "kind": "home",
+   "colors": {
+    "body": "#2a2420",
+    "trim": "#7a4a20",
+    "accent": "#c8c8cc"
+   },
+   "examples": [
+    "Videocart-1: Tic-Tac-Toe",
+    "Videocart-2: Desert Fox",
+    "Videocart-10: Maze",
+    "Videocart-16: Dodge-It",
+    "Videocart-21: Bowling",
+    "Videocart-26: Alien Invasion"
+   ],
+   "fact": "The first console with programmable ROM cartridges, in 1976.",
+   "price": 170,
+   "sales": 0.25,
+   "model": {
+    "form": "woodgrain",
+    "era": "atari"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 60,
+    "band": "#e2bc1c",
+    "media": "cart-chf"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "chip8",
+   "name": "CHIP-8",
+   "short": "CHIP-8",
+   "maker": "Joseph Weisbecker",
+   "year": 1977,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3ab050"
+   },
+   "examples": [
+    "Pong",
+    "Space Invaders",
+    "Tetris",
+    "Brix",
+    "Blinky",
+    "Tank"
+   ],
+   "fact": "A tiny language for 1970s kit computers that became the first emulator most programmers write.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "coco",
+   "name": "Tandy Color Computer",
+   "short": "CoCo",
+   "maker": "Tandy",
+   "year": 1980,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Dungeons of Daggorath",
+    "Downland",
+    "Polaris",
+    "Mega-Bug",
+    "Pac-Droids",
+    "Sailor Man"
+   ],
+   "fact": "Sold in RadioShack stores; Dungeons of Daggorath's heartbeat sped up as you tired.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 40,
+    "band": "#5a5a64",
+    "media": "cart-msx"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put coco.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "coleco",
+   "name": "ColecoVision",
+   "short": "CV",
+   "maker": "Coleco",
+   "year": 1982,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c1e",
+    "trim": "#5a5a60",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Donkey Kong",
+    "Zaxxon",
+    "Venture",
+    "Mr. Do!",
+    "Lady Bug",
+    "Pepper II"
+   ],
+   "fact": "It came with an arcade-faithful Donkey Kong, and an adapter played Atari 2600 games.",
+   "price": 175,
+   "sales": 2,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 250,
+    "h": 300,
+    "d": 50,
+    "band": "#1c1c1e",
+    "media": "cart-coleco"
+   },
+   "art": {
+    "frontAspect": 0.833
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cpc",
+   "name": "Amstrad CPC",
+   "short": "CPC",
+   "maker": "Amstrad",
+   "year": 1984,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Gryzor",
+    "Rick Dangerous",
+    "Sorcery",
+    "Prince of Persia",
+    "Head Over Heels",
+    "Bomb Jack"
+   ],
+   "fact": "It came with its own monitor, which powered the computer too.",
+   "price": null,
+   "sales": 3,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#2a2a30",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cps1",
+   "name": "Capcom CPS-1",
+   "short": "CPS1",
+   "maker": "Capcom",
+   "year": 1988,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#f2c400",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Street Fighter II",
+    "Final Fight",
+    "Strider",
+    "Ghouls'n Ghosts",
+    "Captain Commando",
+    "Knights of the Round"
+   ],
+   "fact": "Street Fighter II, on CPS-1, started the fighting-game boom of the 1990s.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#f2c400",
+    "media": "pcb-cps1"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cps2",
+   "name": "Capcom CPS-2",
+   "short": "CPS2",
+   "maker": "Capcom",
+   "year": 1993,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a64c8",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Street Fighter Alpha 3",
+    "Darkstalkers 3",
+    "Marvel vs. Capcom",
+    "Armored Warriors",
+    "Alien vs. Predator",
+    "Progear"
+   ],
+   "fact": "CPS-2 boards were encrypted with a battery-kept key; when the battery died, so did the board.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#3a64c8",
+    "media": "pcb-cps2"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "cps3",
+   "name": "Capcom CPS-3",
+   "short": "CPS3",
+   "maker": "Capcom",
+   "year": 1996,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#d82020",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Street Fighter III: 3rd Strike",
+    "JoJo's Bizarre Adventure",
+    "Red Earth",
+    "Street Fighter III: 2nd Impact",
+    "Warzard",
+    "JoJo's Venture"
+   ],
+   "fact": "Games arrived on CD and were flashed onto a cartridge holding the decryption key.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#d82020",
+    "media": "pcb-cps2"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "crvision",
+   "name": "VTech CreatiVision",
+   "short": "CV",
+   "maker": "VTech",
+   "year": 1981,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8c8cc",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Crazy Pucker",
+    "Planet Defender",
+    "Police Jump",
+    "Sonic Invader",
+    "Tennis",
+    "Chopper Rescue"
+   ],
+   "fact": "A console with a rubber keyboard and two joysticks that tuck away into the case.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8c8cc",
+    "media": "cart-coleco"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "doom",
+   "name": "Doom engine",
+   "short": "DOOM",
+   "maker": "id Software",
+   "year": 1993,
+   "kind": "computer",
+   "colors": {
+    "body": "#3a2a20",
+    "trim": "#8a2a20",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "DOOM",
+    "DOOM II",
+    "Final DOOM",
+    "Freedoom",
+    "Heretic",
+    "Sigil"
+   ],
+   "fact": "id gave away the first episode as shareware; it ran on more PCs than Windows 95 did at the time.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#8a2a20",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "dos",
+   "name": "DOS",
+   "short": "DOS",
+   "maker": "PC",
+   "year": 1981,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "DOOM",
+    "Commander Keen",
+    "Monkey Island",
+    "Prince of Persia",
+    "X-COM: UFO Defense",
+    "Wolfenstein 3D"
+   ],
+   "fact": "Games had 640 KB to fit in: tuning CONFIG.SYS was half the game.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#3a64c8",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "dragon32",
+   "name": "Dragon 32/64",
+   "short": "Dragon",
+   "maker": "Dragon Data",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#d82020",
+    "accent": "#2a2a30"
+   },
+   "examples": [
+    "Chuckie Egg",
+    "Manic Miner",
+    "Speed Racer",
+    "Cuthbert in Space",
+    "Shenanigans",
+    "Dungeon Raid"
+   ],
+   "fact": "Made in Wales and close kin to Tandy's Color Computer; most CoCo programs run on it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#d82020",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put dragon32.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "dreamcast",
+   "name": "Dreamcast",
+   "short": "DC",
+   "maker": "Sega",
+   "year": 1999,
+   "kind": "home",
+   "colors": {
+    "body": "#ececec",
+    "trim": "#c8c8cc",
+    "accent": "#f07818"
+   },
+   "examples": [
+    "Jet Set Radio",
+    "Shenmue",
+    "Soulcalibur",
+    "Skies of Arcadia",
+    "Crazy Taxi",
+    "Power Stone 2"
+   ],
+   "fact": "The first console with a modem built in; its VMU memory card had a screen of its own.",
+   "price": 199,
+   "sales": 9.13,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 330,
+    "h": 330,
+    "d": 30,
+    "band": "#e8e8e8",
+    "media": "disc-gd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "dc"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "easyrpg",
+   "name": "EasyRPG (RPG Maker)",
+   "short": "RPG",
+   "maker": "Open source",
+   "year": 2007,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Yume Nikki",
+    "Ib",
+    "Corpse Party (2001)",
+    "The Witch's House",
+    "Hero's Realm",
+    "Dreaming Mary"
+   ],
+   "fact": "Plays games made with RPG Maker 2000 and 2003, where Yume Nikki and The Witch's House began.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "electron",
+   "name": "Acorn Electron",
+   "short": "Electron",
+   "maker": "Acorn",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8ccb4",
+    "trim": "#4a4a52",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Elite",
+    "Repton 2",
+    "Citadel",
+    "Thrust",
+    "Chuckie Egg",
+    "Frak!"
+   ],
+   "fact": "A cheaper BBC Micro squeezed onto one custom chip; most BBC games were ported to it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#4a4a52",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put electron64.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ep128",
+   "name": "Enterprise 128",
+   "short": "EP128",
+   "maker": "Enterprise",
+   "year": 1985,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Boulder Dash",
+    "Chuckie Egg",
+    "Fire Ant",
+    "Mutant Monty",
+    "Gremlins",
+    "Sorcery"
+   ],
+   "fact": "Delayed so long it was first called the Elan, then the Flan, before it reached shops.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "fbneo",
+   "name": "Arcade (FBNeo)",
+   "short": "FBNeo",
+   "maker": "Arcade",
+   "year": 1990,
+   "kind": "arcade",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a64c8",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Metal Slug 3",
+    "Strikers 1945",
+    "DoDonPachi",
+    "Darkstalkers",
+    "Cadillacs and Dinosaurs",
+    "The Punisher"
+   ],
+   "fact": "FinalBurn Neo carries on FinalBurn Alpha, built for arcade boards Capcom, SNK and others made.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#3a64c8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "fds",
+   "name": "Famicom Disk System",
+   "short": "FDS",
+   "maker": "Nintendo",
+   "year": 1986,
+   "kind": "home",
+   "colors": {
+    "body": "#c8282c",
+    "trim": "#2a2a2c",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "The Legend of Zelda",
+    "Metroid",
+    "Kid Icarus",
+    "Doki Doki Panic",
+    "Akumajō Dracula",
+    "Super Mario Bros. 2 (JP)"
+   ],
+   "fact": "Its yellow Disk Cards could be rewritten at kiosks in shops for 500 yen a game.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 150,
+    "h": 190,
+    "d": 22,
+    "band": "#2a2a2c",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "flash",
+   "name": "Adobe Flash",
+   "short": "Flash",
+   "maker": "Adobe",
+   "year": 1996,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Alien Hominid",
+    "Super Meat Boy (prototype)",
+    "Line Rider",
+    "Bloons Tower Defense",
+    "Fancy Pants Adventure",
+    "Club Penguin"
+   ],
+   "fact": "Browsers stopped playing Flash at the end of 2020; projects like Flashpoint keep 100,000+ games playable.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#2a2a30",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Ruffle plays most older Flash games; newer ActionScript 3 games may not work yet."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "fm7",
+   "name": "Fujitsu FM-7",
+   "short": "FM-7",
+   "maker": "Fujitsu",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#8a8a90",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Xanadu",
+    "Thexder",
+    "The Black Onyx",
+    "Hydlide",
+    "Ys",
+    "Gradius"
+   ],
+   "fact": "Two 6809 processors, one just for graphics, made it a match for NEC's PC-88 at half the price.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 60,
+    "band": "#8a8a90",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put fm7.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "fmtowns",
+   "name": "FM Towns",
+   "short": "Towns",
+   "maker": "Fujitsu",
+   "year": 1989,
+   "kind": "computer",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#a8acb4",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Zak McKracken",
+    "Splatterhouse",
+    "Raiden Densetsu",
+    "Viewpoint",
+    "Rance III",
+    "Hyper Wars"
+   ],
+   "fact": "Among the first PCs with a CD-ROM drive built in, a year ahead of the PC Engine CD's rivals.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "tower",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put fmtownshr.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "fpinball",
+   "name": "Future Pinball",
+   "short": "FP",
+   "maker": "Chris Leathley",
+   "year": 2008,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Terminator 2",
+    "Star Trek",
+    "Pinbot",
+    "Funhouse",
+    "Attack from Mars",
+    "Medieval Madness"
+   ],
+   "fact": "A Windows pinball builder whose tables are recreations of real machines by fans.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "none",
+    "why": "Future Pinball is Windows-only; Shelf can't start it on Android. These tables stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "galaksija",
+   "name": "Galaksija",
+   "short": "GAL",
+   "maker": "Voja Antonić",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#d8d4cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Galaksija Chess",
+    "Tetris",
+    "Ratovi Zvezda",
+    "Lunar Lander",
+    "Snake",
+    "Maze"
+   ],
+   "fact": "A do-it-yourself computer from Yugoslavia: its plans ran in a magazine and thousands built their own.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#d8d4cc",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gamate",
+   "name": "Gamate",
+   "short": "Gamate",
+   "maker": "Bit Corporation",
+   "year": 1990,
+   "kind": "handheld",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#2a2a30",
+    "accent": "#c81818"
+   },
+   "examples": [
+    "Tornado",
+    "Famous 7",
+    "Cave Wonders",
+    "Mighty Tank",
+    "Galaxy Invaders",
+    "Kong Man"
+   ],
+   "fact": "Taiwan's Game Boy rival; it sold mostly in Asia and Europe.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#2a2a30",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put gamate.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gameandwatch",
+   "name": "Game & Watch",
+   "short": "G&W",
+   "maker": "Nintendo",
+   "year": 1980,
+   "kind": "handheld",
+   "colors": {
+    "body": "#c8b88a",
+    "trim": "#3a3a3c",
+    "accent": "#c81818"
+   },
+   "examples": [
+    "Donkey Kong",
+    "Octopus",
+    "Fire",
+    "Ball",
+    "Mario's Cement Factory",
+    "Oil Panic"
+   ],
+   "fact": "Gunpei Yokoi's pocket LCD games put the first D-pad on Donkey Kong's multi-screen model in 1982.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 34,
+    "band": "#3a3a3c",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gamecom",
+   "name": "Tiger game.com",
+   "short": "game.com",
+   "maker": "Tiger",
+   "year": 1997,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Resident Evil 2",
+    "Sonic Jam",
+    "Duke Nukem 3D",
+    "Mortal Kombat Trilogy",
+    "Lights Out",
+    "Fighters Megamix"
+   ],
+   "fact": "A touchscreen handheld with a modem for email, years before the Nintendo DS.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#5a5a64",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put gamecom.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gamegear",
+   "name": "Sega Game Gear",
+   "short": "GG",
+   "maker": "Sega",
+   "year": 1991,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Sonic Triple Trouble",
+    "Shinobi II",
+    "Columns",
+    "Defenders of Oasis",
+    "Dragon Crystal",
+    "GG Aleste"
+   ],
+   "fact": "A backlit colour handheld that drained six AA batteries in a few hours.",
+   "price": 149,
+   "sales": 10.62,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 200,
+    "h": 260,
+    "d": 48,
+    "band": "#1c1c20",
+    "media": "cart-gg"
+   },
+   "art": {
+    "frontAspect": 0.769
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gb",
+   "name": "Game Boy",
+   "short": "GB",
+   "maker": "Nintendo",
+   "year": 1989,
+   "kind": "handheld",
+   "colors": {
+    "body": "#c8c4bc",
+    "trim": "#4a4a8a",
+    "accent": "#9a2257"
+   },
+   "examples": [
+    "Tetris",
+    "Pokémon Red",
+    "Link's Awakening",
+    "Super Mario Land 2",
+    "Kirby's Dream Land",
+    "Metroid II"
+   ],
+   "fact": "One Game Boy survived a bombing in the Gulf War and still played Tetris in Nintendo's New York store.",
+   "price": 89,
+   "sales": 118.69,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 240,
+    "h": 262,
+    "d": 56,
+    "band": "#8a9a2b",
+    "media": "cart-gb"
+   },
+   "art": {
+    "frontAspect": 0.916
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gba",
+   "name": "Game Boy Advance",
+   "short": "GBA",
+   "maker": "Nintendo",
+   "year": 2001,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3b2f80",
+    "trim": "#24205a",
+    "accent": "#8a86c8"
+   },
+   "examples": [
+    "Metroid Fusion",
+    "Minish Cap",
+    "Advance Wars",
+    "Golden Sun",
+    "Castlevania: Aria of Sorrow",
+    "Pokémon Emerald"
+   ],
+   "fact": "A Game Boy Color's processor sits inside it as well, so the old cartridges run natively.",
+   "price": 99,
+   "sales": 81.51,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 262,
+    "h": 262,
+    "d": 56,
+    "band": "#3b2f80",
+    "media": "cart-gba"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gbc",
+   "name": "Game Boy Color",
+   "short": "GBC",
+   "maker": "Nintendo",
+   "year": 1998,
+   "kind": "handheld",
+   "colors": {
+    "body": "#6a3fb0",
+    "trim": "#3a2070",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Pokémon Crystal",
+    "Oracle of Seasons",
+    "Wario Land 3",
+    "Shantae",
+    "Dragon Warrior Monsters",
+    "Mario Tennis"
+   ],
+   "fact": "It plays original Game Boy cartridges too, tinting them with a palette you pick at start-up.",
+   "price": 79,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 240,
+    "h": 262,
+    "d": 56,
+    "band": "#5a3aa0",
+    "media": "cart-gbc"
+   },
+   "art": {
+    "frontAspect": 0.916
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "genesis",
+   "name": "Sega Genesis",
+   "short": "MD",
+   "maker": "Sega",
+   "year": 1989,
+   "kind": "home",
+   "colors": {
+    "body": "#1a1a1c",
+    "trim": "#3a3a3e",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Sonic the Hedgehog 2",
+    "Streets of Rage 2",
+    "Gunstar Heroes",
+    "Phantasy Star IV",
+    "Shinobi III",
+    "Ecco the Dolphin"
+   ],
+   "fact": "\"Genesis does what Nintendon't\": its Motorola 68000 was the same chip in Sega's arcade boards.",
+   "price": 189,
+   "sales": 30.75,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "case",
+    "w": 300,
+    "h": 420,
+    "d": 40,
+    "band": "#0e0e0e",
+    "media": "cart-md"
+   },
+   "art": {
+    "frontAspect": 0.714
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "md"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gmaster",
+   "name": "Game Master",
+   "short": "GM",
+   "maker": "Hartung",
+   "year": 1990,
+   "kind": "handheld",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#3a3a40",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Continental Galaxy",
+    "Car Racing",
+    "Soccer",
+    "Tennis",
+    "Space Castle",
+    "Bubble Boy"
+   ],
+   "fact": "Sold under many names across Europe; its screen holds just 64 by 64 dots.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#3a3a40",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put gmaster.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "gx4000",
+   "name": "Amstrad GX4000",
+   "short": "GX4000",
+   "maker": "Amstrad",
+   "year": 1990,
+   "kind": "home",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Burnin' Rubber",
+    "Pang",
+    "Switchblade",
+    "Robocop 2",
+    "Navy Seals",
+    "Klax"
+   ],
+   "fact": "A cartridge console built from the CPC Plus; it lasted less than a year in shops.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 40,
+    "band": "#c8c8cc",
+    "media": "cart-msx"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "intv",
+   "name": "Intellivision",
+   "short": "INTV",
+   "maker": "Mattel",
+   "year": 1979,
+   "kind": "home",
+   "colors": {
+    "body": "#2a2420",
+    "trim": "#c8a060",
+    "accent": "#c8a018"
+   },
+   "examples": [
+    "Astrosmash",
+    "Burgertime",
+    "Night Stalker",
+    "Utopia",
+    "Thunder Castle",
+    "Advanced Dungeons & Dragons"
+   ],
+   "fact": "The first 16-bit console, with a keypad pad and a plastic overlay for every game.",
+   "price": 299,
+   "sales": 3,
+   "model": {
+    "form": "woodgrain",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 260,
+    "h": 200,
+    "d": 50,
+    "band": "#2a2420",
+    "media": "cart-intv"
+   },
+   "art": {
+    "frontAspect": 1.3
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ios",
+   "name": "iPhone and iPad",
+   "short": "iOS",
+   "maker": "Apple",
+   "year": 2007,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Super Monkey Ball",
+    "Doodle Jump",
+    "Angry Birds",
+    "Cut the Rope",
+    "Infinity Blade",
+    "Monument Valley"
+   ],
+   "fact": "The App Store opened in July 2008 with 500 apps; Super Monkey Ball was one of its first hits.",
+   "price": 499,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "experimental",
+    "why": "touchHLE runs some iPhone OS 2.x-era games (decrypted .ipa); nothing runs later iOS games on Android."
+   },
+   "aliases": [
+    "ipad",
+    "iphone"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ipod",
+   "name": "iPod games",
+   "short": "iPod",
+   "maker": "Apple",
+   "year": 2001,
+   "kind": "handheld",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#c8ccd2",
+    "accent": "#8a8a90"
+   },
+   "examples": [
+    "Brick",
+    "Parachute",
+    "Music Quiz",
+    "Vortex",
+    "Texas Hold'em",
+    "Pac-Man"
+   ],
+   "fact": "The iPod games of 2006 are tied to the iPod they were bought on: nothing emulates them yet.",
+   "price": 399,
+   "sales": 450,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "none",
+    "why": "No emulator plays iPod Click Wheel games (or Brick and Parachute) on Android; they need a real iPod. They stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "j2me",
+   "name": "Java ME phones",
+   "short": "J2ME",
+   "maker": "Java ME",
+   "year": 2002,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#1c1c20",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Snake III",
+    "Asphalt 3",
+    "Gravity Defied",
+    "Prince of Persia: Harem Adventures",
+    "Bounce Tales",
+    "Doom RPG"
+   ],
+   "fact": "Before smartphones, Java games like Snake and Gravity Defied ran on billions of phones.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "jaguar",
+   "name": "Atari Jaguar",
+   "short": "Jag",
+   "maker": "Atari",
+   "year": 1993,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a30",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Tempest 2000",
+    "Alien vs Predator",
+    "Rayman",
+    "Iron Soldier",
+    "Wolfenstein 3D",
+    "Doom"
+   ],
+   "fact": "Sold as the first 64-bit console: \"Do the math.\"",
+   "price": 249,
+   "sales": 0.15,
+   "model": {
+    "form": "curvy",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "card",
+    "w": 260,
+    "h": 330,
+    "d": 60,
+    "band": "#d82020",
+    "media": "cart-jag"
+   },
+   "art": {
+    "frontAspect": 0.788
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "jaguarcd",
+   "name": "Atari Jaguar CD",
+   "short": "Jag CD",
+   "maker": "Atari",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a30",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Myst",
+    "Battlemorph",
+    "Highlander",
+    "Blue Lightning",
+    "Primal Rage",
+    "Baldies"
+   ],
+   "fact": "Shaped so like a toilet once mounted on the Jaguar that fans still call it that.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "toploader",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#16161a",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "none",
+    "why": "No Android emulator plays Jaguar CD games (Virtual Jaguar only plays cartridges). These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "laserdisc",
+   "name": "LaserDisc arcade",
+   "short": "LD",
+   "maker": "Arcade",
+   "year": 1983,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8a018",
+    "accent": "#e8e8e8"
+   },
+   "examples": [
+    "Dragon's Lair",
+    "Space Ace",
+    "Dragon's Lair II",
+    "Cliff Hanger",
+    "Badlands",
+    "Thayer's Quest"
+   ],
+   "fact": "Dragon's Lair played Don Bluth's hand-drawn film from a LaserDisc and cost 50 cents a go, twice the usual price.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 330,
+    "h": 330,
+    "d": 30,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "lcdgames",
+   "name": "LCD handhelds",
+   "short": "LCD",
+   "maker": "Various",
+   "year": 1980,
+   "kind": "handheld",
+   "colors": {
+    "body": "#c8b88a",
+    "trim": "#3a3a3c",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Tiger Electronics' Mortal Kombat",
+    "Konami Frogger",
+    "Bandai Pac-Man",
+    "Coleco Donkey Kong Jr.",
+    "Tandy Pac Man",
+    "Epoch Astro Command"
+   ],
+   "fact": "Before cartridges, a pocket game was its screen: each LCD had only the drawings that one game needed.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 34,
+    "band": "#3a3a3c",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Each game is a MAME set; its artwork goes in an artwork folder beside the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "lowresnx",
+   "name": "LowRes NX",
+   "short": "NX",
+   "maker": "Inutilis",
+   "year": 2017,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Star Scroller",
+    "Jump 'n' Run",
+    "Stardust",
+    "Space Shooter",
+    "Pixel Editor",
+    "Lunar Lander"
+   ],
+   "fact": "A fantasy console you program in BASIC, made to feel like a 1990s handheld.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 30,
+    "band": "#5a5a64",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "lutro",
+   "name": "Lutro",
+   "short": "Lutro",
+   "maker": "Open source",
+   "year": 2015,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Sienna",
+    "Platformer",
+    "Pong",
+    "Spaceship",
+    "Iyfct",
+    "Game of Life"
+   ],
+   "fact": "A Lua game framework modelled on LÖVE, made to run its games inside RetroArch.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "lynx",
+   "name": "Atari Lynx",
+   "short": "Lynx",
+   "maker": "Atari",
+   "year": 1989,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "California Games",
+    "Chip's Challenge",
+    "Todd's Adventures in Slime World",
+    "Blue Lightning",
+    "Gates of Zendocon",
+    "Electrocop"
+   ],
+   "fact": "The first colour handheld with hardware scaling; flip it over to play left-handed.",
+   "price": 179,
+   "sales": 3,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 200,
+    "h": 260,
+    "d": 50,
+    "band": "#1c1c20",
+    "media": "card-lynx"
+   },
+   "art": {
+    "frontAspect": 0.769
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "mac",
+   "name": "Macintosh (System 1–7)",
+   "short": "Mac",
+   "maker": "Apple",
+   "year": 1984,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Dark Castle",
+    "Shufflepuzzle",
+    "Lode Runner",
+    "The Fool's Errand",
+    "Glider",
+    "Shadowgate"
+   ],
+   "fact": "The first popular computer with a mouse and windows, on 128 KB of memory, sold with a Super Bowl advert.",
+   "price": 2495,
+   "sales": null,
+   "model": {
+    "form": "vectrex",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 60,
+    "band": "#8a8270",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "macintosh"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "macos",
+   "name": "macOS (Intel and Apple silicon)",
+   "short": "macOS",
+   "maker": "Apple",
+   "year": 2006,
+   "kind": "computer",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#a8acb4",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Portal 2",
+    "Disco Elysium",
+    "Hades",
+    "Stardew Valley",
+    "Civilization VI",
+    "Baldur's Gate 3"
+   ],
+   "fact": "Apple's own M1 chips (2020) let Macs run iPhone and iPad apps.",
+   "price": 1099,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "computer"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "none",
+    "why": "Intel and Apple-silicon macOS can't be emulated on Android. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "macos9",
+   "name": "Mac OS 8–9",
+   "short": "OS 9",
+   "maker": "Apple",
+   "year": 1998,
+   "kind": "computer",
+   "colors": {
+    "body": "#1aa0b4",
+    "trim": "#e8ecec",
+    "accent": "#1a6ad8"
+   },
+   "examples": [
+    "Marathon Infinity",
+    "Myst",
+    "Bugdom",
+    "Nanosaur",
+    "Escape Velocity Nova",
+    "Cro-Mag Rally"
+   ],
+   "fact": "The iMac G3 dropped the floppy drive, came in Bondi Blue then five fruit colours, and saved Apple.",
+   "price": 1299,
+   "sales": null,
+   "model": {
+    "form": "vectrex",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1aa0b4",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "none",
+    "why": "No maintained Mac OS 8/9 emulator runs on Android (SheepShaver and Basilisk II have no current Android builds; Limbo's QEMU PowerPC is far too slow to play). These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "macosx",
+   "name": "Mac OS X (PowerPC)",
+   "short": "OS X",
+   "maker": "Apple",
+   "year": 2001,
+   "kind": "computer",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#c8ccd2",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Halo: Combat Evolved",
+    "Otto Matic",
+    "World of Warcraft",
+    "Ambrosia's Mars Rising",
+    "Billy Frontier",
+    "Myst V"
+   ],
+   "fact": "Halo was first shown at Macworld 1999 as a Mac game, before Microsoft bought Bungie.",
+   "price": 1299,
+   "sales": null,
+   "model": {
+    "form": "vectrex",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#3a8ad8",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "none",
+    "why": "Nothing runs PowerPC Mac OS X games on Android at a playable speed. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "mame",
+   "name": "Arcade (MAME)",
+   "short": "MAME",
+   "maker": "Arcade",
+   "year": 1980,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#d82020",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Pac-Man",
+    "Galaga",
+    "Donkey Kong",
+    "Street Fighter II",
+    "Final Fight",
+    "Robotron: 2084"
+   ],
+   "fact": "MAME has documented tens of thousands of arcade machines since 1997.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#d82020",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "megaduck",
+   "name": "Mega Duck",
+   "short": "Duck",
+   "maker": "Creatronic",
+   "year": 1993,
+   "kind": "handheld",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#2a2a30",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Puppet Knight",
+    "Suleiman's Treasure",
+    "Black Forest Tale",
+    "Pile Wonder",
+    "Trap & Turn",
+    "Magical Tower"
+   ],
+   "fact": "Inside it is nearly a Game Boy, with two of the hardware addresses swapped.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#2a2a30",
+    "media": "cart-gb"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "model2",
+   "name": "Sega Model 2",
+   "short": "Model 2",
+   "maker": "Sega",
+   "year": 1993,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#2a6ad8",
+    "accent": "#e8e8e8"
+   },
+   "examples": [
+    "Daytona USA",
+    "Virtua Fighter 2",
+    "Virtua Cop",
+    "Sega Rally Championship",
+    "The House of the Dead",
+    "Dead or Alive"
+   ],
+   "fact": "Texture mapping made by Lockheed Martin's flight-simulator team gave Daytona USA its look.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#2a6ad8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Current MAME (the MAME core) plays Model 2 games, slowly on most phones; the Windows-only Model 2 Emulator is the usual choice."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "model3",
+   "name": "Sega Model 3",
+   "short": "Model 3",
+   "maker": "Sega",
+   "year": 1996,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a64c8",
+    "accent": "#f07818"
+   },
+   "examples": [
+    "Virtua Fighter 3",
+    "Scud Race",
+    "Daytona USA 2",
+    "Sega Rally 2",
+    "The Ocean Hunter",
+    "Star Wars Trilogy Arcade"
+   ],
+   "fact": "Virtua Fighter 3 on Model 3 was the most detailed 3D in any arcade in 1996.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#3a64c8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "SUPER3 (a Supermodel port) and MAME4droid play some Model 3 games; many run below full speed."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "moto",
+   "name": "Thomson MO/TO",
+   "short": "MO/TO",
+   "maker": "Thomson",
+   "year": 1984,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#3a3a40",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Mach 3",
+    "L'Aigle d'Or",
+    "Sapiens",
+    "Bob Winner",
+    "Space Racer",
+    "Dieux de la Glisse"
+   ],
+   "fact": "France's 'Computing for All' plan put Thomson computers in tens of thousands of schools.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "msx",
+   "name": "MSX",
+   "short": "MSX",
+   "maker": "MSX",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#5a5a64",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Metal Gear",
+    "Nemesis",
+    "Knightmare",
+    "Penguin Adventure",
+    "Aleste",
+    "Space Manbow"
+   ],
+   "fact": "A shared standard: Sony, Panasonic, Philips and others all made MSX computers. Metal Gear began here.",
+   "price": null,
+   "sales": 5,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 40,
+    "band": "#2a2a30",
+    "media": "cart-msx"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "mugen",
+   "name": "M.U.G.E.N",
+   "short": "MUGEN",
+   "maker": "Elecbyte",
+   "year": 1999,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Mortal Kombat Project",
+    "Street Fighter: Eternal Challenge",
+    "Marvel vs Capcom Mugen",
+    "Dragon Ball Z Mugen",
+    "Big Bang Mugen",
+    "Kung Fu Man"
+   ],
+   "fact": "A fighting-game engine where fans made characters from every series you can name.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "none",
+    "why": "M.U.G.E.N is Windows-only; Shelf can't start it on Android. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "n64",
+   "name": "Nintendo 64",
+   "short": "N64",
+   "maker": "Nintendo",
+   "year": 1996,
+   "kind": "home",
+   "colors": {
+    "body": "#2b2b30",
+    "trim": "#18181c",
+    "accent": "#e2b818"
+   },
+   "examples": [
+    "Super Mario 64",
+    "Ocarina of Time",
+    "GoldenEye 007",
+    "Mario Kart 64",
+    "Banjo-Kazooie",
+    "Paper Mario"
+   ],
+   "fact": "The first console with an analogue stick as standard; the pad grew a third grip in the middle to hold it.",
+   "price": 199,
+   "sales": 32.93,
+   "model": {
+    "form": "toploader",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "card",
+    "w": 430,
+    "h": 300,
+    "d": 86,
+    "band": "#26262c",
+    "media": "cart-n64"
+   },
+   "art": {
+    "frontAspect": 1.433
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "n64dd",
+   "name": "Nintendo 64DD",
+   "short": "64DD",
+   "maker": "Nintendo",
+   "year": 1999,
+   "kind": "home",
+   "colors": {
+    "body": "#2b2b30",
+    "trim": "#18181c",
+    "accent": "#e2b818"
+   },
+   "examples": [
+    "Mario Artist: Paint Studio",
+    "F-Zero X Expansion Kit",
+    "Sim City 64",
+    "Doshin the Giant",
+    "Japan Pro Golf Tour 64",
+    "Mario Artist: Talent Studio"
+   ],
+   "fact": "A magnetic disk drive that sat under the N64; it sold about 15,000 units, by subscription, in Japan only.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "toploader",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "card",
+    "w": 270,
+    "h": 340,
+    "d": 50,
+    "band": "#18181c",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.794
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "naomi",
+   "name": "Sega NAOMI",
+   "short": "NAOMI",
+   "maker": "Sega",
+   "year": 1998,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a64c8",
+    "accent": "#f07818"
+   },
+   "examples": [
+    "Marvel vs. Capcom 2",
+    "Ikaruga",
+    "Virtua Tennis",
+    "Capcom vs. SNK 2",
+    "Guilty Gear XX",
+    "Crazy Taxi"
+   ],
+   "fact": "Sega's arcade board built from Dreamcast parts, so many of its games came home nearly unchanged.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#f07818",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "naomi2",
+   "name": "Sega NAOMI 2",
+   "short": "NAOMI 2",
+   "maker": "Sega",
+   "year": 2000,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a64c8",
+    "accent": "#f07818"
+   },
+   "examples": [
+    "Virtua Fighter 4",
+    "Virtua Striker 3",
+    "Initial D Arcade Stage",
+    "Beach Spikers",
+    "Wild Riders",
+    "Club Kart"
+   ],
+   "fact": "Two of the PowerVR chips in the original NAOMI and a T&L chip let Virtua Fighter 4 outdo the PS2 version.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#3a64c8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "nds",
+   "name": "Nintendo DS",
+   "short": "DS",
+   "maker": "Nintendo",
+   "year": 2004,
+   "kind": "handheld",
+   "colors": {
+    "body": "#d8dce2",
+    "trim": "#7a8088",
+    "accent": "#3a7ad8"
+   },
+   "examples": [
+    "New Super Mario Bros.",
+    "Mario Kart DS",
+    "Phoenix Wright",
+    "The World Ends with You",
+    "Professor Layton",
+    "Pokémon HeartGold"
+   ],
+   "fact": "Two screens, the lower one touch, and a microphone you could blow into.",
+   "price": 149,
+   "sales": 154.02,
+   "model": {
+    "form": "clam",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "case",
+    "w": 250,
+    "h": 290,
+    "d": 26,
+    "band": "#d8dce2",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.862
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "neogeo",
+   "name": "Neo Geo",
+   "short": "AES",
+   "maker": "SNK",
+   "year": 1990,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#c8a018",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Metal Slug",
+    "The King of Fighters '98",
+    "Garou: Mark of the Wolves",
+    "Samurai Shodown II",
+    "Blazing Star",
+    "Shock Troopers"
+   ],
+   "fact": "The arcade board at home: the cartridges are the arcade games, at up to $200 each.",
+   "price": 649,
+   "sales": null,
+   "model": {
+    "form": "curvy",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 310,
+    "h": 410,
+    "d": 110,
+    "band": "#c8a018",
+    "media": "cart-neogeo"
+   },
+   "art": {
+    "frontAspect": 0.756
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "neogeocd",
+   "name": "Neo Geo CD",
+   "short": "NGCD",
+   "maker": "SNK",
+   "year": 1994,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#c8a018",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Samurai Shodown RPG",
+    "The Last Blade",
+    "Metal Slug",
+    "Pulstar",
+    "Art of Fighting 3",
+    "Top Hunter"
+   ],
+   "fact": "The cheaper CD version of the Neo Geo, with long waits while it loads.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#16161a",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "nes",
+   "name": "Nintendo Entertainment System",
+   "short": "NES",
+   "maker": "Nintendo",
+   "year": 1985,
+   "kind": "home",
+   "colors": {
+    "body": "#cfccc4",
+    "trim": "#3a3a3c",
+    "accent": "#c8102e"
+   },
+   "examples": [
+    "Super Mario Bros. 3",
+    "The Legend of Zelda",
+    "Metroid",
+    "Mega Man 2",
+    "Castlevania",
+    "Punch-Out!!"
+   ],
+   "fact": "Its front-loading deck and the name \"Entertainment System\" were picked to look like a VCR, not a toy, after the 1983 crash.",
+   "price": 179,
+   "sales": 61.91,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 410,
+    "d": 64,
+    "band": "#1c1c1c",
+    "media": "cart-nes"
+   },
+   "art": {
+    "frontAspect": 0.732
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ngage",
+   "name": "Nokia N-Gage",
+   "short": "N-Gage",
+   "maker": "Nokia",
+   "year": 2003,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#e8a018"
+   },
+   "examples": [
+    "Pathway to Glory",
+    "Tony Hawk's Pro Skater",
+    "Rayman 3",
+    "Pocket Kingdom",
+    "Asphalt: Urban GT",
+    "Tomb Raider"
+   ],
+   "fact": "To change games you took the battery out, and you talked into the side of it (\"sidetalking\").",
+   "price": 299,
+   "sales": 3,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "case",
+    "w": 200,
+    "h": 340,
+    "d": 26,
+    "band": "#e8a018",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.588
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ngc",
+   "name": "GameCube",
+   "short": "GC",
+   "maker": "Nintendo",
+   "year": 2001,
+   "kind": "home",
+   "colors": {
+    "body": "#5b4b9a",
+    "trim": "#2c2250",
+    "accent": "#9a8ad8"
+   },
+   "examples": [
+    "Metroid Prime",
+    "The Wind Waker",
+    "Super Smash Bros. Melee",
+    "Pikmin",
+    "Resident Evil 4",
+    "F-Zero GX"
+   ],
+   "fact": "Its discs are 8 cm mini-DVDs holding about 1.5 GB: too small for a film, on purpose.",
+   "price": 199,
+   "sales": 21.74,
+   "model": {
+    "form": "cube",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 280,
+    "h": 380,
+    "d": 30,
+    "band": "#101012",
+    "media": "disc-gc"
+   },
+   "art": {
+    "frontAspect": 0.737
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "gc"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ngp",
+   "name": "Neo Geo Pocket",
+   "short": "NGP",
+   "maker": "SNK",
+   "year": 1998,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "King of Fighters R-1",
+    "Samurai Shodown!",
+    "Melon-chan's Growth Diary",
+    "Neo Geo Cup '98",
+    "Pocket Tennis",
+    "Master of Syougi"
+   ],
+   "fact": "Its clicky micro-switched stick is still loved by fighting-game players.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#2a2a30",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ngpc",
+   "name": "Neo Geo Pocket Color",
+   "short": "NGPC",
+   "maker": "SNK",
+   "year": 1999,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3a64c8",
+    "trim": "#1c2c60",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "SNK vs. Capcom: Card Fighters' Clash",
+    "Sonic the Hedgehog Pocket Adventure",
+    "Metal Slug: 2nd Mission",
+    "Biomotor Unitron",
+    "Dark Arms",
+    "Faselei!"
+   ],
+   "fact": "SNK vs. Capcom: Card Fighters' Clash talked to the Dreamcast through a link cable.",
+   "price": 69,
+   "sales": 2,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#3a64c8",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "odyssey2",
+   "name": "Magnavox Odyssey²",
+   "short": "O²",
+   "maker": "Magnavox",
+   "year": 1978,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c1e",
+    "trim": "#c8a060",
+    "accent": "#e8e0c8"
+   },
+   "examples": [
+    "K.C. Munchkin!",
+    "Quest for the Rings",
+    "Pick Axe Pete!",
+    "UFO!",
+    "Attack of the Timelord!",
+    "Killer Bees!"
+   ],
+   "fact": "A full membrane keyboard on the console itself.",
+   "price": 179,
+   "sales": 2,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8a060",
+    "media": "cart-o2"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "openbor",
+   "name": "OpenBOR",
+   "short": "BOR",
+   "maker": "Open source",
+   "year": 2004,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Streets of Rage Remake",
+    "Double Dragon Reloaded",
+    "TMNT Rescue-Palooza",
+    "Final Fight LNS",
+    "Avengers United Battle Force",
+    "Beats of Rage"
+   ],
+   "fact": "Grew from Senile Team's Beats of Rage into the engine behind most fan-made beat 'em ups.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Shelf opens the OpenBOR app, which shows its own list of installed games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "oric",
+   "name": "Oric",
+   "short": "Oric",
+   "maker": "Tangerine",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#c81818",
+    "accent": "#2a2a30"
+   },
+   "examples": [
+    "Xenon 1",
+    "Zorgon's Revenge",
+    "Hunchback",
+    "Harrier Attack",
+    "Defence Force",
+    "Don't Press the Letter Q"
+   ],
+   "fact": "Hugely popular in France, where it outsold the ZX Spectrum for a time.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#c81818",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put oric1.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "p2000",
+   "name": "Philips P2000T",
+   "short": "P2000",
+   "maker": "Philips",
+   "year": 1980,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#3a3a40",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Ghost Hunt",
+    "Cosmic Crusader",
+    "Kaartje Leggen",
+    "Fruitmachine",
+    "Ruimtegevecht",
+    "Space Invaders"
+   ],
+   "fact": "Its built-in mini-cassette drive was common in Dutch schools in the early 1980s.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "palm",
+   "name": "Palm OS",
+   "short": "Palm",
+   "maker": "Palm",
+   "year": 1996,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#a8acb4",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Bejeweled",
+    "Space Trader",
+    "Vexed",
+    "Kyle's Quest",
+    "Galax",
+    "Zap!2000"
+   ],
+   "fact": "Bejeweled was a Palm hit long before phones; Graffiti handwriting took one stroke per letter.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 220,
+    "d": 30,
+    "band": "#a8acb4",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.773
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pc88",
+   "name": "NEC PC-8801",
+   "short": "PC-88",
+   "maker": "NEC",
+   "year": 1981,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#8a8478",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Ys",
+    "Snatcher",
+    "Thexder",
+    "Hydlide",
+    "Sorcerian",
+    "Dragon Slayer"
+   ],
+   "fact": "Japan's favourite games computer of the 1980s: Ys, Snatcher and Thexder came out on it first.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 60,
+    "band": "#8a8478",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pc98",
+   "name": "NEC PC-98",
+   "short": "PC-98",
+   "maker": "NEC",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#8a8478",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Touhou: Lotus Land Story",
+    "Ys",
+    "Policenauts",
+    "Rusty",
+    "Sorcerian",
+    "Brandish"
+   ],
+   "fact": "Japan's PC standard for fifteen years; Touhou began on it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 70,
+    "band": "#e2ddd0",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pce",
+   "name": "PC Engine / TurboGrafx-16",
+   "short": "PCE",
+   "maker": "NEC",
+   "year": 1987,
+   "kind": "home",
+   "colors": {
+    "body": "#ecebe6",
+    "trim": "#4a4a50",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Bonk's Adventure",
+    "Blazing Lazers",
+    "R-Type",
+    "Splatterhouse",
+    "Neutopia",
+    "Military Madness"
+   ],
+   "fact": "In Japan it outsold the Famicom for a while; its HuCard games are the size of a credit card.",
+   "price": 199,
+   "sales": 5.8,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#e8e6e0",
+    "media": "card-hu"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pcecd",
+   "name": "PC Engine CD",
+   "short": "PCE-CD",
+   "maker": "NEC",
+   "year": 1988,
+   "kind": "home",
+   "colors": {
+    "body": "#ecebe6",
+    "trim": "#4a4a50",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Rondo of Blood",
+    "Ys Book I & II",
+    "Lords of Thunder",
+    "Gate of Thunder",
+    "Cosmic Fantasy 2",
+    "Dungeon Explorer II"
+   ],
+   "fact": "The first CD-ROM add-on for a home console, in 1988.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#e8e6e0",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pcfx",
+   "name": "PC-FX",
+   "short": "PC-FX",
+   "maker": "NEC",
+   "year": 1994,
+   "kind": "home",
+   "colors": {
+    "body": "#e8e6e0",
+    "trim": "#8a8a90",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Battle Heat",
+    "Zenki FX",
+    "Chip-chan Kick!",
+    "Kishin Douji Zenki",
+    "Team Innocent",
+    "Last Imperial Prince"
+   ],
+   "fact": "NEC's last console, built for animated video rather than 3D.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "tower",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#e8e6e0",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pet",
+   "name": "Commodore PET",
+   "short": "PET",
+   "maker": "Commodore",
+   "year": 1977,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#2a2a30",
+    "accent": "#3ab050"
+   },
+   "examples": [
+    "Space Invaders",
+    "Dungeon of Death",
+    "Night Driver",
+    "Breakout",
+    "Lunar Lander",
+    "Microchess"
+   ],
+   "fact": "One of the '1977 trinity' with the Apple II and TRS-80; its screen, keyboard and tape deck were one case.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#2a2a30",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pico8",
+   "name": "PICO-8",
+   "short": "PICO-8",
+   "maker": "Lexaloffle",
+   "year": 2015,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1d2b53",
+    "trim": "#7e2553",
+    "accent": "#ff004d"
+   },
+   "examples": [
+    "Celeste Classic",
+    "Poom",
+    "Just One Boss",
+    "Porklike",
+    "Dank Tomb",
+    "Combo Pool"
+   ],
+   "fact": "A console that only exists as software, with a 128 by 128 screen; Celeste began as a PICO-8 game.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 30,
+    "band": "#7e2553",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Retro8 plays most PICO-8 carts; a few newer ones need the official PICO-8 app."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "plus4",
+   "name": "Commodore 16 / Plus/4",
+   "short": "Plus/4",
+   "maker": "Commodore",
+   "year": 1984,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#8a8a90",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Kikstart",
+    "Tutti Frutti",
+    "Bandits at Zero",
+    "Monty on the Run",
+    "Treasure Island",
+    "Ace"
+   ],
+   "fact": "Built-in office software and 121 colours, but no C64 compatibility, so it never caught on.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#8a8a90",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pokemini",
+   "name": "Pokémon Mini",
+   "short": "Mini",
+   "maker": "Nintendo",
+   "year": 2001,
+   "kind": "handheld",
+   "colors": {
+    "body": "#4aa6e0",
+    "trim": "#20507a",
+    "accent": "#f2d23a"
+   },
+   "examples": [
+    "Pokémon Party Mini",
+    "Pokémon Pinball Mini",
+    "Pokémon Puzzle Collection",
+    "Pokémon Zany Cards",
+    "Pichu Bros. Mini",
+    "Togepi's Great Adventure"
+   ],
+   "fact": "The smallest cartridge console ever sold, with a shake sensor and an infrared port.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 170,
+    "d": 30,
+    "band": "#4aa6e0",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.824
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ps2",
+   "name": "PlayStation 2",
+   "short": "PS2",
+   "maker": "Sony",
+   "year": 2000,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a32",
+    "accent": "#2a4ad8"
+   },
+   "examples": [
+    "Shadow of the Colossus",
+    "Final Fantasy X",
+    "Metal Gear Solid 3",
+    "Okami",
+    "Kingdom Hearts",
+    "Persona 4"
+   ],
+   "fact": "The best-selling console ever; at launch it was also one of the cheapest DVD players you could buy.",
+   "price": 299,
+   "sales": 160,
+   "model": {
+    "form": "tower",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 280,
+    "h": 398,
+    "d": 30,
+    "band": "#121216",
+    "media": "disc-ps2"
+   },
+   "art": {
+    "frontAspect": 0.704
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ps3",
+   "name": "PlayStation 3",
+   "short": "PS3",
+   "maker": "Sony",
+   "year": 2006,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a3a42",
+    "accent": "#2a4ad8"
+   },
+   "examples": [
+    "Demon's Souls",
+    "Uncharted 2",
+    "Metal Gear Solid 4",
+    "Persona 5",
+    "Valkyria Chronicles",
+    "Ni no Kuni"
+   ],
+   "fact": "Its Cell processor drew the US Air Force, which clustered 1,760 PS3s into a supercomputer.",
+   "price": 499,
+   "sales": 87.4,
+   "model": {
+    "form": "curvy",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 343,
+    "d": 26,
+    "band": "#16161a",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.787
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "aPS3e and RPCSX are early RPCS3 ports: many PS3 games boot, few at full speed."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ps4",
+   "name": "PlayStation 4",
+   "short": "PS4",
+   "maker": "Sony",
+   "year": 2013,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a32",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Bloodborne",
+    "Uncharted 4",
+    "Marvel's Spider-Man",
+    "God of War",
+    "The Last Guardian",
+    "Ghost of Tsushima"
+   ],
+   "fact": "After the Cell, Sony built it from PC-like AMD parts, and it was far easier to make games for.",
+   "price": 399,
+   "sales": 117.2,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 343,
+    "d": 26,
+    "band": "#2a6ad8",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.787
+   },
+   "emulation": {
+    "status": "none",
+    "why": "BachataS4 is an early PlayStation 4 app for Android, but it starts games by the id inside each file, which Shelf can't read yet. PS4 games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "psp",
+   "name": "PlayStation Portable",
+   "short": "PSP",
+   "maker": "Sony",
+   "year": 2004,
+   "kind": "handheld",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a32",
+    "accent": "#4a6ad8"
+   },
+   "examples": [
+    "Crisis Core",
+    "Patapon",
+    "Lumines",
+    "Monster Hunter Freedom Unite",
+    "Daxter",
+    "Peace Walker"
+   ],
+   "fact": "Its UMD discs carried films as well as games.",
+   "price": 249,
+   "sales": 80,
+   "model": {
+    "form": "wide",
+    "era": "xmb"
+   },
+   "box": {
+    "kind": "case",
+    "w": 220,
+    "h": 380,
+    "d": 26,
+    "band": "#16161a",
+    "media": "umd"
+   },
+   "art": {
+    "frontAspect": 0.579
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "psvita",
+   "name": "PlayStation Vita",
+   "short": "Vita",
+   "maker": "Sony",
+   "year": 2011,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a42",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Persona 4 Golden",
+    "Gravity Rush",
+    "Tearaway",
+    "Uncharted: Golden Abyss",
+    "Danganronpa",
+    "Killzone Mercenary"
+   ],
+   "fact": "An OLED touchscreen on the front and a touchpad on the back.",
+   "price": 249,
+   "sales": 15,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 210,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "card-3ds"
+   },
+   "art": {
+    "frontAspect": 1.286
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "vita"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "psx",
+   "name": "PlayStation",
+   "short": "PS1",
+   "maker": "Sony",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#c8c8c4",
+    "trim": "#7a7a80",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Final Fantasy VII",
+    "Castlevania: SOTN",
+    "Metal Gear Solid",
+    "Crash Bandicoot",
+    "Gran Turismo",
+    "Spyro the Dragon"
+   ],
+   "fact": "It began as a CD drive for the Super Nintendo, until Nintendo walked away from the deal.",
+   "price": 299,
+   "sales": 102.49,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 340,
+    "h": 300,
+    "d": 22,
+    "band": "#0c0c0e",
+    "media": "disc-psx"
+   },
+   "art": {
+    "frontAspect": 1.133
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "ps1",
+    "psx-hw"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "pv1000",
+   "name": "Casio PV-1000",
+   "short": "PV-1000",
+   "maker": "Casio",
+   "year": 1983,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Super Cobra",
+    "Pachinko UFO",
+    "Turpin",
+    "Amidar",
+    "Dig Dug",
+    "Warp & Warp"
+   ],
+   "fact": "Casio's only console, gone within a year of the Famicom's launch.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8c8cc",
+    "media": "cart-sg"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put pv1000.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "quake",
+   "name": "Quake engine",
+   "short": "Quake",
+   "maker": "id Software",
+   "year": 1996,
+   "kind": "computer",
+   "colors": {
+    "body": "#3a3020",
+    "trim": "#6a5030",
+    "accent": "#c8a018"
+   },
+   "examples": [
+    "Quake",
+    "Scourge of Armagon",
+    "Dissolution of Eternity",
+    "Arcane Dimensions",
+    "Quake II",
+    "Copper"
+   ],
+   "fact": "Its QuakeC language and online play started modding and clan culture.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#3a3020",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "samcoupe",
+   "name": "SAM Coupé",
+   "short": "SAM",
+   "maker": "MGT",
+   "year": 1989,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2ddd0",
+    "trim": "#3a3a40",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Prince of Persia",
+    "Lemmings",
+    "Defenders of the Earth",
+    "Batz 'n Balls",
+    "Manic Miner",
+    "Splat!"
+   ],
+   "fact": "A ZX Spectrum-compatible successor from Wales that arrived just as 16-bit machines took over.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 290,
+    "h": 360,
+    "d": 60,
+    "band": "#3a3a40",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.806
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Speccy plays SAM Coupé disks; Shelf starts it the way ES-DE does."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "satellaview",
+   "name": "Satellaview",
+   "short": "BS-X",
+   "maker": "Nintendo",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#3a3a44",
+    "trim": "#d4d2d8",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "BS Zelda no Densetsu",
+    "Radical Dreamers",
+    "BS F-Zero Grand Prix",
+    "Satella Q",
+    "BS Super Mario USA",
+    "Treasure Conflix"
+   ],
+   "fact": "Games were broadcast by satellite at set hours; some, like Radical Dreamers, only ever aired that way.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 200,
+    "h": 250,
+    "d": 30,
+    "band": "#d4d2d8",
+    "media": "cart-snes-jp"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "saturn",
+   "name": "Sega Saturn",
+   "short": "SAT",
+   "maker": "Sega",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#26262c",
+    "trim": "#4a4a52",
+    "accent": "#5a8ad8"
+   },
+   "examples": [
+    "Panzer Dragoon Saga",
+    "NiGHTS into Dreams",
+    "Radiant Silvergun",
+    "Guardian Heroes",
+    "Virtua Fighter 2",
+    "Dragon Force"
+   ],
+   "fact": "Two Hitachi SH-2 processors in tandem made it powerful and famously hard to program.",
+   "price": 399,
+   "sales": 9.26,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 330,
+    "h": 330,
+    "d": 30,
+    "band": "#1a1a22",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "saturn-yabause"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "scummvm",
+   "name": "ScummVM",
+   "short": "SCUMM",
+   "maker": "Adventures",
+   "year": 1987,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#2a8a50"
+   },
+   "examples": [
+    "The Secret of Monkey Island",
+    "Day of the Tentacle",
+    "Beneath a Steel Sky",
+    "Grim Fandango",
+    "Sam & Max Hit the Road",
+    "Full Throttle"
+   ],
+   "fact": "Not a machine but an engine: it runs LucasArts' SCUMM adventures, and many more, anywhere.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#2a8a50",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "scv",
+   "name": "Epoch Super Cassette Vision",
+   "short": "SCV",
+   "maker": "Epoch",
+   "year": 1984,
+   "kind": "home",
+   "colors": {
+    "body": "#e8e4d8",
+    "trim": "#c81818",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Lupin III",
+    "Nekketsu Kung-Fu Road",
+    "Elevator Fight",
+    "Pop & Chips",
+    "Star Speeder",
+    "Doraemon"
+   ],
+   "fact": "Epoch's answer to the Famicom; it was sold in France too, as the Yeno.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c81818",
+    "media": "cart-sg"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put scv.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "segacd",
+   "name": "Sega CD",
+   "short": "MCD",
+   "maker": "Sega",
+   "year": 1992,
+   "kind": "home",
+   "colors": {
+    "body": "#1a1a1c",
+    "trim": "#3a3a3e",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "Sonic CD",
+    "Lunar: The Silver Star",
+    "Snatcher",
+    "Popful Mail",
+    "Robo Aleste",
+    "Night Trap"
+   ],
+   "fact": "Its full-motion video games, Night Trap among them, led to the US age ratings for games.",
+   "price": 299,
+   "sales": 2.24,
+   "model": {
+    "form": "disc",
+    "era": "cdboot"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 330,
+    "h": 330,
+    "d": 30,
+    "band": "#101014",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "segapico",
+   "name": "Sega Pico",
+   "short": "Pico",
+   "maker": "Sega",
+   "year": 1993,
+   "kind": "home",
+   "colors": {
+    "body": "#f2c400",
+    "trim": "#2a6ad8",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Sonic Gameworld",
+    "Ecco Jr.",
+    "Tails and the Music Maker",
+    "Disney's The Lion King",
+    "Crayola Crayons",
+    "Richard Scarry's Busytown"
+   ],
+   "fact": "A learning console shaped like a laptop, its storyware books turned pages on screen as children turned them.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "clam",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 240,
+    "h": 300,
+    "d": 50,
+    "band": "#2a6ad8",
+    "media": "cart-32x"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "sg1000",
+   "name": "Sega SG-1000",
+   "short": "SG",
+   "maker": "Sega",
+   "year": 1983,
+   "kind": "home",
+   "colors": {
+    "body": "#d8d4cc",
+    "trim": "#c81818",
+    "accent": "#1a1a1a"
+   },
+   "examples": [
+    "Flicky",
+    "Girl's Garden",
+    "Congo Bongo",
+    "Zaxxon",
+    "Pacar",
+    "Champion Boxing"
+   ],
+   "fact": "Sega's first console went on sale in Japan on the same day as the Famicom, in July 1983.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 240,
+    "h": 300,
+    "d": 50,
+    "band": "#c81818",
+    "media": "cart-sg"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "sgfx",
+   "name": "SuperGrafx",
+   "short": "SGX",
+   "maker": "NEC",
+   "year": 1989,
+   "kind": "home",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#4a4a52",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Daimakaimura",
+    "Aldynes",
+    "Battle Ace",
+    "Madō King Granzort",
+    "1941: Counter Attack",
+    "Darius Plus"
+   ],
+   "fact": "An upgraded PC Engine with only a handful of games of its own.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 260,
+    "h": 300,
+    "d": 40,
+    "band": "#2a2a30",
+    "media": "card-hu"
+   },
+   "art": {
+    "frontAspect": 0.867
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "sms",
+   "name": "Sega Master System",
+   "short": "SMS",
+   "maker": "Sega",
+   "year": 1986,
+   "kind": "home",
+   "colors": {
+    "body": "#1a1a1c",
+    "trim": "#c81818",
+    "accent": "#e6e6e6"
+   },
+   "examples": [
+    "Phantasy Star",
+    "Alex Kidd in Miracle World",
+    "Wonder Boy III",
+    "Sonic the Hedgehog",
+    "Shinobi",
+    "R-Type"
+   ],
+   "fact": "In Brazil it never went away: Tectoy kept making new Master Systems for decades.",
+   "price": 199,
+   "sales": 13,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 28,
+    "band": "#e8e8e8",
+    "media": "cart-sms"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "snes",
+   "name": "Super Nintendo",
+   "short": "SNES",
+   "maker": "Nintendo",
+   "year": 1991,
+   "kind": "home",
+   "colors": {
+    "body": "#d4d2d8",
+    "trim": "#6b5f98",
+    "accent": "#8a7cc8"
+   },
+   "examples": [
+    "Super Metroid",
+    "Chrono Trigger",
+    "Super Mario World",
+    "A Link to the Past",
+    "Donkey Kong Country",
+    "EarthBound"
+   ],
+   "fact": "Mode 7 let it rotate and scale a whole background layer: F-Zero and Super Mario Kart are built on it.",
+   "price": 199,
+   "sales": 49.1,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 430,
+    "h": 300,
+    "d": 74,
+    "band": "#6b5f98",
+    "media": "cart-snes"
+   },
+   "art": {
+    "frontAspect": 1.433
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "solarus",
+   "name": "Solarus",
+   "short": "Solarus",
+   "maker": "Open source",
+   "year": 2006,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#3ab050"
+   },
+   "examples": [
+    "Mercuris Chest",
+    "Zelda: Mystery of Solarus DX",
+    "The Legend of Zelda: Return of the Hylian",
+    "Ocean's Heart",
+    "Tunics!",
+    "Yarntown"
+   ],
+   "fact": "An open-source engine for top-down action RPGs in the 16-bit style.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "none",
+    "why": "Only the Solarus app plays these on Android, and Shelf can't start it yet. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "spectravideo",
+   "name": "Spectravideo SV-318/328",
+   "short": "SVI",
+   "maker": "Spectravideo",
+   "year": 1983,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Armoured Assault",
+    "Frogger",
+    "Super Cross Force",
+    "Burkensoft Ninja",
+    "Flipper Slipper",
+    "Sector Alpha"
+   ],
+   "fact": "Its design led straight to the MSX standard, which is why blueMSX plays it too.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "stv",
+   "name": "Sega Titan Video",
+   "short": "ST-V",
+   "maker": "Sega",
+   "year": 1994,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#5a8ad8",
+    "accent": "#e8e8e8"
+   },
+   "examples": [
+    "Radiant Silvergun",
+    "Die Hard Arcade",
+    "Cotton 2",
+    "Shienryu",
+    "Puyo Puyo Sun",
+    "Final Fight Revenge"
+   ],
+   "fact": "Saturn hardware on an arcade board, so most of its games came home to the Saturn nearly unchanged.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#5a8ad8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Current MAME (the MAME core) plays ST-V games; it is heavy, so expect slowdown on budget phones."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "sufami",
+   "name": "SuFami Turbo",
+   "short": "ST",
+   "maker": "Bandai",
+   "year": 1996,
+   "kind": "home",
+   "colors": {
+    "body": "#e8e4d8",
+    "trim": "#c81818",
+    "accent": "#2a6ad8"
+   },
+   "examples": [
+    "SD Ultra Battle",
+    "Poi Poi Ninja World",
+    "Gegege no Kitarō",
+    "SD Gundam Generation",
+    "Crayon Shin-chan",
+    "Sailor Moon Fuwa Fuwa Panic 2"
+   ],
+   "fact": "A Super Famicom adapter with two slots: linked cartridges shared characters and saves.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 210,
+    "d": 28,
+    "band": "#c81818",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.81
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "supervision",
+   "name": "Watara Supervision",
+   "short": "SV",
+   "maker": "Watara",
+   "year": 1992,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#1c1c20",
+    "accent": "#3ab0a0"
+   },
+   "examples": [
+    "Crystball",
+    "Pacboy & Mouse",
+    "Super Kong",
+    "Galactic Crusader",
+    "Alien",
+    "Hero Hawk"
+   ],
+   "fact": "A cheap Game Boy rival whose neck bent so the screen could tilt toward you.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 170,
+    "h": 200,
+    "d": 30,
+    "band": "#1c1c20",
+    "media": "card-ngp"
+   },
+   "art": {
+    "frontAspect": 0.85
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "supracan",
+   "name": "Super A'Can",
+   "short": "A'Can",
+   "maker": "Funtech",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#5a5a64",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "Sango Fighter",
+    "Super Taiwanese Baseball League",
+    "Boom Zoo",
+    "Speedy Dragon",
+    "Magical Pool",
+    "C.U.G."
+   ],
+   "fact": "A Taiwanese 16-bit console that lost so much its maker closed; only 12 games were made.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 260,
+    "h": 330,
+    "d": 50,
+    "band": "#5a5a64",
+    "media": "cart-md"
+   },
+   "art": {
+    "frontAspect": 0.788
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put supracan.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "switch",
+   "name": "Nintendo Switch",
+   "short": "Switch",
+   "maker": "Nintendo",
+   "year": 2017,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#e60012",
+    "accent": "#00c3e3"
+   },
+   "examples": [
+    "Breath of the Wild",
+    "Super Mario Odyssey",
+    "Metroid Dread",
+    "Xenoblade Chronicles 3",
+    "Astral Chain",
+    "Fire Emblem: Three Houses"
+   ],
+   "fact": "It docks to a TV and lifts out as a handheld; the Joy-Con slide off to become two controllers.",
+   "price": 299,
+   "sales": 152,
+   "model": {
+    "form": "wide",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 208,
+    "h": 340,
+    "d": 20,
+    "band": "#e60012",
+    "media": "card-3ds"
+   },
+   "art": {
+    "frontAspect": 0.612
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Eden needs your prod.keys and firmware; speed depends on the GPU driver."
+   },
+   "aliases": [
+    "nsw"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "symbian",
+   "name": "Symbian phones",
+   "short": "Symbian",
+   "maker": "Nokia",
+   "year": 2001,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Snakes",
+    "Asphalt 4",
+    "Angry Birds",
+    "Need for Speed: Shift",
+    "Assassin's Creed",
+    "Rayman 3"
+   ],
+   "fact": "Symbian ran on most smartphones in the world until 2010, mostly Nokia's.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "case",
+    "w": 200,
+    "h": 340,
+    "d": 26,
+    "band": "#5a5a64",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.588
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "tamagotchi",
+   "name": "Tamagotchi",
+   "short": "Tama",
+   "maker": "Bandai",
+   "year": 1996,
+   "kind": "handheld",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#e07818",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Tamagotchi P1",
+    "Tamagotchi P2",
+    "Mothra Tamagotchi",
+    "Angel Tamagotchi",
+    "Ocean Tamagotchi",
+    "Tamagotchi Osutchi"
+   ],
+   "fact": "More than 80 million were sold; schools banned them because pets died during lessons.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 120,
+    "h": 160,
+    "d": 40,
+    "band": "#e07818",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ti99",
+   "name": "TI-99/4A",
+   "short": "TI-99",
+   "maker": "Texas Instruments",
+   "year": 1981,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8c8cc",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Parsec",
+    "Hunt the Wumpus",
+    "TI Invaders",
+    "Munch Man",
+    "Alpiner",
+    "Tombstone City"
+   ],
+   "fact": "TI sold it at a loss in a price war with Commodore that ended with TI leaving home computers.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 40,
+    "band": "#c8c8cc",
+    "media": "cart-msx"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put ti99_4a.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "tic80",
+   "name": "TIC-80",
+   "short": "TIC-80",
+   "maker": "Nesbox",
+   "year": 2017,
+   "kind": "handheld",
+   "colors": {
+    "body": "#1a1c2c",
+    "trim": "#5d275d",
+    "accent": "#41a6f6"
+   },
+   "examples": [
+    "8-bit Panzer",
+    "Secret Agent",
+    "Tiny Cross",
+    "Cauliflower Power",
+    "Into the Dark",
+    "Bone Knight"
+   ],
+   "fact": "An open-source fantasy computer: every cartridge carries its own code you can open and edit.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 30,
+    "band": "#5d275d",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "triforce",
+   "name": "Triforce",
+   "short": "TRI",
+   "maker": "Namco · Sega · Nintendo",
+   "year": 2002,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#5b4b9a",
+    "accent": "#e2b818"
+   },
+   "examples": [
+    "Mario Kart Arcade GP",
+    "F-Zero AX",
+    "Virtua Striker 2002",
+    "The Key of Avalon",
+    "Gekitou Pro Yakyuu",
+    "Mario Kart Arcade GP 2"
+   ],
+   "fact": "A GameCube inside an arcade board, made by three companies together; F-Zero AX could save to a GameCube memory card.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#5b4b9a",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Dolphin starts Triforce games the way ES-DE does; only some boot, and they need the right dumps."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "trs80",
+   "name": "TRS-80",
+   "short": "TRS-80",
+   "maker": "Tandy",
+   "year": 1977,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#a8a8b0",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Adventureland",
+    "Zork",
+    "Dancing Demon",
+    "Android Nim",
+    "Temple of Apshai",
+    "Scarfman"
+   ],
+   "fact": "Scott Adams sold the first home text adventures, Adventureland among them, for this machine.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#a8a8b0",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "none",
+    "why": "No TRS-80 emulator that Shelf can start runs on Android yet. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "typex",
+   "name": "Taito Type X",
+   "short": "Type X",
+   "maker": "Taito",
+   "year": 2004,
+   "kind": "arcade",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#2a6ad8",
+    "accent": "#f2c400"
+   },
+   "examples": [
+    "The King of Fighters XII",
+    "BlazBlue: Calamity Trigger",
+    "Raiden III",
+    "Street Fighter IV",
+    "Chaos Breaker",
+    "Trouble Witches AC"
+   ],
+   "fact": "A Windows PC in an arcade cabinet, which is why so many of its games later came to Steam.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "cabinet",
+    "era": "arcade"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 400,
+    "d": 14,
+    "band": "#2a6ad8",
+    "media": "pcb-jamma"
+   },
+   "art": {
+    "frontAspect": 0.75
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Type X games are Windows programs: Winlator (or WinNative) runs some, from a shortcut you make in it once."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "uzebox",
+   "name": "Uzebox",
+   "short": "Uze",
+   "maker": "Open hardware",
+   "year": 2008,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3ab050"
+   },
+   "examples": [
+    "Megatris",
+    "Alter Ego",
+    "Bugz",
+    "Frogger",
+    "Arkanoid",
+    "Lolo"
+   ],
+   "fact": "An open-source console built on one 8-bit AVR chip that draws the TV picture in software.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 200,
+    "h": 260,
+    "d": 40,
+    "band": "#3a3a40",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.769
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vb",
+   "name": "Virtual Boy",
+   "short": "VB",
+   "maker": "Nintendo",
+   "year": 1995,
+   "kind": "home",
+   "colors": {
+    "body": "#8a1218",
+    "trim": "#2a2a2c",
+    "accent": "#e01818"
+   },
+   "examples": [
+    "Mario's Tennis",
+    "Wario Land",
+    "Red Alarm",
+    "Teleroboxer",
+    "Galactic Pinball",
+    "Jack Bros."
+   ],
+   "fact": "Its red LEDs scan a vibrating mirror to draw each 3D frame; it was gone within a year.",
+   "price": 179,
+   "sales": 0.77,
+   "model": {
+    "form": "visor",
+    "era": "vb"
+   },
+   "box": {
+    "kind": "card",
+    "w": 270,
+    "h": 210,
+    "d": 60,
+    "band": "#8a1218",
+    "media": "cart-vb"
+   },
+   "art": {
+    "frontAspect": 1.286
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vectrex",
+   "name": "Vectrex",
+   "short": "VEC",
+   "maker": "GCE",
+   "year": 1982,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c1e",
+    "trim": "#3a3a40",
+    "accent": "#e8e8e8"
+   },
+   "examples": [
+    "Mine Storm",
+    "Scramble",
+    "Spike",
+    "Star Trek",
+    "Web Wars",
+    "Armor Attack"
+   ],
+   "fact": "It brings its own vector screen; colour came from plastic overlays.",
+   "price": 199,
+   "sales": null,
+   "model": {
+    "form": "vectrex",
+    "era": "vector"
+   },
+   "box": {
+    "kind": "card",
+    "w": 250,
+    "h": 330,
+    "d": 50,
+    "band": "#1c1c1e",
+    "media": "cart-vectrex"
+   },
+   "art": {
+    "frontAspect": 0.758
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vic20",
+   "name": "Commodore VIC-20",
+   "short": "VIC-20",
+   "maker": "Commodore",
+   "year": 1980,
+   "kind": "computer",
+   "colors": {
+    "body": "#e2dccc",
+    "trim": "#4a3c2c",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Gridrunner",
+    "Jetpac",
+    "Omega Race",
+    "Sword of Fargoal",
+    "Choplifter",
+    "Pirate Cove"
+   ],
+   "fact": "The first computer to sell a million units, pitched by William Shatner as 'the wonder computer of the 1980s'.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#4a3c2c",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "videopacplus",
+   "name": "Videopac+ G7400",
+   "short": "G7400",
+   "maker": "Philips",
+   "year": 1983,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#c8a060",
+    "accent": "#e8e0c8"
+   },
+   "examples": [
+    "Flipper Game",
+    "Norseman",
+    "Air Battle",
+    "Trans American Rally",
+    "Videopac Chess",
+    "Le Tresor Englouti"
+   ],
+   "fact": "The Odyssey²'s European successor, with sprites on a new graphics layer; its US launch was cancelled.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "cart8"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 300,
+    "d": 50,
+    "band": "#c8a060",
+    "media": "cart-o2"
+   },
+   "art": {
+    "frontAspect": 0.767
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vircon32",
+   "name": "Vircon32",
+   "short": "V32",
+   "maker": "Open hardware",
+   "year": 2022,
+   "kind": "home",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Kraken Fight",
+    "Trapped",
+    "Astro Bunny",
+    "Mini Racing",
+    "Vircon32 Pong",
+    "Tetrominoes"
+   ],
+   "fact": "A 32-bit console that was never built: it exists only as a specification to make games for.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#2a2a30",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vmu",
+   "name": "Visual Memory Unit",
+   "short": "VMU",
+   "maker": "Sega",
+   "year": 1998,
+   "kind": "handheld",
+   "colors": {
+    "body": "#ececec",
+    "trim": "#c8c8cc",
+    "accent": "#f07818"
+   },
+   "examples": [
+    "Chao Adventure",
+    "Godzilla Generations Mini",
+    "Power Stone Mini",
+    "Tamagotchi-style pets",
+    "Pen Pen Mini",
+    "Soulcalibur Mini"
+   ],
+   "fact": "The Dreamcast's memory card had its own screen, D-pad and games you could carry away from the console.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 170,
+    "d": 30,
+    "band": "#c8c8cc",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.824
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vpinball",
+   "name": "Visual Pinball",
+   "short": "VPX",
+   "maker": "Open source",
+   "year": 2000,
+   "kind": "computer",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#3a3a40",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Twilight Zone",
+    "Addams Family",
+    "Theatre of Magic",
+    "Monster Bash",
+    "Scared Stiff",
+    "Cirqus Voltaire"
+   ],
+   "fact": "Open-source pinball tables with real machines' ROMs, now with an Android build.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#1c1c20",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Visual Pinball for Android is new: tables run, some need their ROMs and settings tuned."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "vsmile",
+   "name": "VTech V.Smile",
+   "short": "V.Smile",
+   "maker": "VTech",
+   "year": 2004,
+   "kind": "home",
+   "colors": {
+    "body": "#2a8ad8",
+    "trim": "#f2c400",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Scooby-Doo! Funland Frenzy",
+    "Thomas & Friends",
+    "Cars",
+    "Spider-Man & Friends",
+    "Winnie the Pooh",
+    "Shrek the Third"
+   ],
+   "fact": "A learning console for young children; its 'Smartridges' slotted in like toys.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "curvy",
+    "era": "cart16"
+   },
+   "box": {
+    "kind": "card",
+    "w": 230,
+    "h": 280,
+    "d": 50,
+    "band": "#f2c400",
+    "media": "cart-md"
+   },
+   "art": {
+    "frontAspect": 0.821
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Plays through MAME4droid (the 2024 build). Put vsmile.zip, the machine's own ROMs, in the same folder as the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "wasm4",
+   "name": "WASM-4",
+   "short": "WASM-4",
+   "maker": "Open source",
+   "year": 2021,
+   "kind": "handheld",
+   "colors": {
+    "body": "#e0f8cf",
+    "trim": "#306850",
+    "accent": "#86c06c"
+   },
+   "examples": [
+    "Raycaster",
+    "Into the Wild",
+    "Wasm Kart",
+    "Snake",
+    "Climber",
+    "Minesweeper"
+   ],
+   "fact": "A fantasy console for WebAssembly: four colours and 64 KB, so a game fits in a link.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "portrait",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 140,
+    "h": 180,
+    "d": 30,
+    "band": "#306850",
+    "media": "cart-mini"
+   },
+   "art": {
+    "frontAspect": 0.778
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "wii",
+   "name": "Nintendo Wii",
+   "short": "Wii",
+   "maker": "Nintendo",
+   "year": 2006,
+   "kind": "home",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#c8ccd2",
+    "accent": "#3cb4e6"
+   },
+   "examples": [
+    "Super Mario Galaxy",
+    "Wii Sports",
+    "Xenoblade Chronicles",
+    "Metroid Prime 3",
+    "Mario Kart Wii",
+    "Punch-Out!!"
+   ],
+   "fact": "Wii Sports, packed in outside Japan, is one of the best-selling games ever made.",
+   "price": 249,
+   "sales": 101.63,
+   "model": {
+    "form": "slim",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 26,
+    "band": "#f6f6f6",
+    "media": "disc-wii"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "wiiu",
+   "name": "Nintendo Wii U",
+   "short": "Wii U",
+   "maker": "Nintendo",
+   "year": 2012,
+   "kind": "home",
+   "colors": {
+    "body": "#f2f2f2",
+    "trim": "#2a2a30",
+    "accent": "#2aa8e0"
+   },
+   "examples": [
+    "Super Mario 3D World",
+    "Xenoblade Chronicles X",
+    "Bayonetta 2",
+    "Splatoon",
+    "Pikmin 3",
+    "The Wind Waker HD"
+   ],
+   "fact": "Its GamePad put a 6.2-inch touchscreen in your hands: the idea the Switch grew from.",
+   "price": 299,
+   "sales": 13.56,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 28,
+    "band": "#2aa8e0",
+    "media": "disc-wii"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win10",
+   "name": "Windows 10",
+   "short": "Win10",
+   "maker": "PC",
+   "year": 2015,
+   "kind": "handheld",
+   "colors": {
+    "body": "#a8acb4",
+    "trim": "#3a3a40",
+    "accent": "#0a78d8"
+   },
+   "examples": [
+    "The Witcher 3",
+    "Hollow Knight",
+    "Celeste",
+    "Doom (2016)",
+    "Undertale",
+    "Hades"
+   ],
+   "fact": "Microsoft once called it \"the last version of Windows\".",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "computer"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win11",
+   "name": "Windows 11",
+   "short": "Win11",
+   "maker": "PC",
+   "year": 2021,
+   "kind": "handheld",
+   "colors": {
+    "body": "#ecebe6",
+    "trim": "#2a2a30",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Elden Ring",
+    "Hades II",
+    "Balatro",
+    "Vampire Survivors",
+    "Hi-Fi Rush",
+    "Pentiment"
+   ],
+   "fact": "A centred Start menu, and on some PCs it runs Android apps.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "computer"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "experimental",
+    "why": "Winlator runs DirectX 9–11 games well; DirectX 12 games need a strong GPU driver and many won't run."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win2000",
+   "name": "Windows 2000",
+   "short": "Win2000",
+   "maker": "PC",
+   "year": 2000,
+   "kind": "computer",
+   "colors": {
+    "body": "#3a3a40",
+    "trim": "#a8acb4",
+    "accent": "#0a246a"
+   },
+   "examples": [
+    "Counter-Strike",
+    "Unreal Tournament",
+    "Homeworld",
+    "Baldur's Gate II",
+    "System Shock 2",
+    "Thief II"
+   ],
+   "fact": "The NT-based Windows that businesses ran; XP was built from it.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "tower",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#0a246a",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win31",
+   "name": "Windows 3.x",
+   "short": "Win3.1",
+   "maker": "PC",
+   "year": 1990,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#000080"
+   },
+   "examples": [
+    "SkiFree",
+    "Chip's Challenge",
+    "Rodent's Revenge",
+    "Myst",
+    "The Incredible Machine",
+    "Microsoft Entertainment Pack"
+   ],
+   "fact": "Solitaire was shipped to teach people to drag with a mouse.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#8a8270",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "DOSBox Pure runs Windows 3.x games from a zip that has Windows 3.1 installed in it."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win7",
+   "name": "Windows 7",
+   "short": "Win7",
+   "maker": "PC",
+   "year": 2009,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#3a8ad8"
+   },
+   "examples": [
+    "Skyrim",
+    "Portal 2",
+    "Batman: Arkham City",
+    "Minecraft",
+    "Terraria",
+    "Dark Souls"
+   ],
+   "fact": "Sold as the fix for Vista, it stayed loved long after it was replaced.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#3a8ad8",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win8",
+   "name": "Windows 8",
+   "short": "Win8",
+   "maker": "PC",
+   "year": 2012,
+   "kind": "handheld",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#2a7ad8"
+   },
+   "examples": [
+    "Hotline Miami",
+    "FTL: Faster Than Light",
+    "XCOM: Enemy Unknown",
+    "Dishonored",
+    "Spelunky",
+    "Rayman Legends"
+   ],
+   "fact": "Made for touch: a Start screen of tiles in place of the Start menu.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "computer"
+   },
+   "box": null,
+   "art": null,
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win95",
+   "name": "Windows 95",
+   "short": "Win95",
+   "maker": "PC",
+   "year": 1995,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d0bc",
+    "trim": "#8a8270",
+    "accent": "#008080"
+   },
+   "examples": [
+    "Age of Empires",
+    "Diablo",
+    "Command & Conquer: Red Alert",
+    "Quake",
+    "Theme Hospital",
+    "Myst"
+   ],
+   "fact": "The Start button launched to the Rolling Stones' \"Start Me Up\".",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#008080",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "win98",
+   "name": "Windows 98",
+   "short": "Win98",
+   "maker": "PC",
+   "year": 1998,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d2c2",
+    "trim": "#8a8478",
+    "accent": "#0a246a"
+   },
+   "examples": [
+    "Half-Life",
+    "StarCraft",
+    "Baldur's Gate",
+    "Thief: The Dark Project",
+    "RollerCoaster Tycoon",
+    "Unreal"
+   ],
+   "fact": "Plugging in a scanner crashed it live on stage, during Bill Gates's own launch demo.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#0a246a",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "windows9x"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "winme",
+   "name": "Windows Me",
+   "short": "WinMe",
+   "maker": "PC",
+   "year": 2000,
+   "kind": "computer",
+   "colors": {
+    "body": "#d8d2c2",
+    "trim": "#8a8478",
+    "accent": "#0a5ac8"
+   },
+   "examples": [
+    "The Sims",
+    "Deus Ex",
+    "Diablo II",
+    "Rune",
+    "American McGee's Alice",
+    "Black & White"
+   ],
+   "fact": "The last Windows built on MS-DOS.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "jewel",
+    "w": 300,
+    "h": 300,
+    "d": 24,
+    "band": "#0a5ac8",
+    "media": "disc-cd"
+   },
+   "art": {
+    "frontAspect": 1
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "winvista",
+   "name": "Windows Vista",
+   "short": "Vista",
+   "maker": "PC",
+   "year": 2007,
+   "kind": "computer",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a3a42",
+    "accent": "#3ab0e8"
+   },
+   "examples": [
+    "BioShock",
+    "Crysis",
+    "The Orange Box",
+    "S.T.A.L.K.E.R.",
+    "Supreme Commander",
+    "Mass Effect"
+   ],
+   "fact": "It brought DirectX 10 and the Aero glass look.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "tower",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#3ab0e8",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "winxp",
+   "name": "Windows XP",
+   "short": "WinXP",
+   "maker": "PC",
+   "year": 2001,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#a8acb4",
+    "accent": "#3a8a2a"
+   },
+   "examples": [
+    "Half-Life 2",
+    "Max Payne 2",
+    "Star Wars: KOTOR II",
+    "Warcraft III",
+    "Vampire: Bloodlines",
+    "Psychonauts"
+   ],
+   "fact": "Its \"Bliss\" wallpaper is a real photograph of a hill in Sonoma County, California.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "tower",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#3a8a2a",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [
+    "windows"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "ws",
+   "name": "WonderSwan",
+   "short": "WS",
+   "maker": "Bandai",
+   "year": 1999,
+   "kind": "handheld",
+   "colors": {
+    "body": "#e0dccf",
+    "trim": "#6a6a70",
+    "accent": "#3a64c8"
+   },
+   "examples": [
+    "Gunpey",
+    "Klonoa: Moonlight Museum",
+    "Makaimura",
+    "Final Lap 2000",
+    "Rainbow Islands",
+    "Chocobo no Fushigi na Dungeon"
+   ],
+   "fact": "Made by Gunpei Yokoi's company after he left Nintendo; it plays upright or sideways.",
+   "price": 49,
+   "sales": 3.5,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 160,
+    "h": 200,
+    "d": 30,
+    "band": "#d8d4c8",
+    "media": "card-ws"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "wsc",
+   "name": "WonderSwan Color",
+   "short": "WSC",
+   "maker": "Bandai",
+   "year": 2000,
+   "kind": "handheld",
+   "colors": {
+    "body": "#3ab0a0",
+    "trim": "#1a5a52",
+    "accent": "#f2f2f2"
+   },
+   "examples": [
+    "Final Fantasy",
+    "Judgement Silversword",
+    "Riviera",
+    "Final Fantasy IV",
+    "Romancing SaGa",
+    "Guilty Gear Petit"
+   ],
+   "fact": "Square brought its Final Fantasy remakes here first.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "wide",
+    "era": "lcd"
+   },
+   "box": {
+    "kind": "card",
+    "w": 160,
+    "h": 200,
+    "d": 30,
+    "band": "#3ab0a0",
+    "media": "card-ws"
+   },
+   "art": {
+    "frontAspect": 0.8
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "x1",
+   "name": "Sharp X1",
+   "short": "X1",
+   "maker": "Sharp",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#c81818",
+    "trim": "#2a2a30",
+    "accent": "#e8e8e8"
+   },
+   "examples": [
+    "Thunder Force",
+    "Hydlide II",
+    "Xevious",
+    "Ys II",
+    "Romancia",
+    "Super Mario Bros. Special"
+   ],
+   "fact": "Sold in red, white and silver, it could lay its picture over live TV.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 60,
+    "band": "#2a2a30",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "x68000",
+   "name": "Sharp X68000",
+   "short": "X68k",
+   "maker": "Sharp",
+   "year": 1987,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Akumajō Dracula",
+    "Gradius II",
+    "Genocide",
+    "Cho Ren Sha 68K",
+    "Final Fight",
+    "Star Wars"
+   ],
+   "fact": "So close to Capcom's CPS arcade hardware that its ports were nearly arcade-perfect.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 70,
+    "band": "#2a2a30",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "xbox",
+   "name": "Xbox",
+   "short": "Xbox",
+   "maker": "Microsoft",
+   "year": 2001,
+   "kind": "home",
+   "colors": {
+    "body": "#1c1c20",
+    "trim": "#2a2a30",
+    "accent": "#5ac818"
+   },
+   "examples": [
+    "Halo: Combat Evolved",
+    "Fable",
+    "Jet Set Radio Future",
+    "Star Wars: KOTOR",
+    "Ninja Gaiden Black",
+    "Halo 2"
+   ],
+   "fact": "Microsoft's first console was built from PC parts, with a hard drive inside as standard.",
+   "price": 299,
+   "sales": 24,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#5ac818",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "X1 BOX (an xemu port) needs your MCPX boot ROM, BIOS and HDD image; games are XISO."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "xbox360",
+   "name": "Xbox 360",
+   "short": "360",
+   "maker": "Microsoft",
+   "year": 2005,
+   "kind": "home",
+   "colors": {
+    "body": "#ecebe6",
+    "trim": "#a8a8b0",
+    "accent": "#6ac818"
+   },
+   "examples": [
+    "Halo 3",
+    "Gears of War",
+    "Mass Effect 2",
+    "Red Dead Redemption",
+    "Forza Horizon",
+    "Lost Odyssey"
+   ],
+   "fact": "The \"red ring of death\" cost Microsoft over a billion dollars in extended warranties.",
+   "price": 299,
+   "sales": 84.7,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#6ac818",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "aX360e and XenDroid (Xenia ports) are early betas: few Xbox 360 games boot, most below full speed."
+   },
+   "aliases": [
+    "x360"
+   ],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "xboxone",
+   "name": "Xbox One",
+   "short": "XB1",
+   "maker": "Microsoft",
+   "year": 2013,
+   "kind": "home",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#2a2a30",
+    "accent": "#5ac818"
+   },
+   "examples": [
+    "Halo 5: Guardians",
+    "Forza Horizon 4",
+    "Gears 5",
+    "Sunset Overdrive",
+    "Ori and the Blind Forest",
+    "Quantum Break"
+   ],
+   "fact": "Its first reveal centred on TV and the Kinect camera; it was sold without Kinect within a year.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "slab",
+    "era": "cd3d"
+   },
+   "box": {
+    "kind": "case",
+    "w": 270,
+    "h": 380,
+    "d": 30,
+    "band": "#2a2a30",
+    "media": "disc-dvd"
+   },
+   "art": {
+    "frontAspect": 0.711
+   },
+   "emulation": {
+    "status": "none",
+    "why": "No Xbox One emulator runs anywhere yet. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "zmachine",
+   "name": "Infocom Z-machine",
+   "short": "Z-machine",
+   "maker": "Infocom",
+   "year": 1979,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#c8a060",
+    "accent": "#e8e0c8"
+   },
+   "examples": [
+    "Zork I",
+    "The Hitchhiker's Guide to the Galaxy",
+    "Planetfall",
+    "Enchanter",
+    "Trinity",
+    "A Mind Forever Voyaging"
+   ],
+   "fact": "Infocom wrote its games once for this virtual machine, then shipped them on every computer of the day.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 60,
+    "band": "#c8a060",
+    "media": "floppy525"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "MojoZork plays version 3 story files (most Infocom classics); later versions need another interpreter."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "zx",
+   "name": "ZX Spectrum",
+   "short": "ZX",
+   "maker": "Sinclair",
+   "year": 1982,
+   "kind": "computer",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a3a40",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "Manic Miner",
+    "Jet Set Willy",
+    "Knight Lore",
+    "Head Over Heels",
+    "Elite",
+    "Skool Daze"
+   ],
+   "fact": "Its rubber keys typed whole BASIC words at once.",
+   "price": null,
+   "sales": 5,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#16161a",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "zx81",
+   "name": "Sinclair ZX81",
+   "short": "ZX81",
+   "maker": "Sinclair",
+   "year": 1981,
+   "kind": "computer",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a3a40",
+    "accent": "#d82020"
+   },
+   "examples": [
+    "3D Monster Maze",
+    "Mazogs",
+    "Flight Simulation",
+    "Football Manager",
+    "QS Defenda",
+    "Space Raiders"
+   ],
+   "fact": "Sold as a kit for £49.95; 3D Monster Maze ran in 16 KB with a T. rex hunting you.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "cassette"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "ok",
+    "why": ""
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "zxnext",
+   "name": "ZX Spectrum Next",
+   "short": "Next",
+   "maker": "SpecNext",
+   "year": 2020,
+   "kind": "computer",
+   "colors": {
+    "body": "#16161a",
+    "trim": "#3a3a40",
+    "accent": "#e07818"
+   },
+   "examples": [
+    "Warhawk",
+    "Baggers in Space",
+    "Dungeon Raiders",
+    "Nextoid",
+    "Head over Heels",
+    "Manic Miner"
+   ],
+   "fact": "A Kickstarter-funded Spectrum for today, its case by Rick Dickinson, who drew the original.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "keyboard",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "case",
+    "w": 160,
+    "h": 220,
+    "d": 24,
+    "band": "#3a3a40",
+    "media": "card-ds"
+   },
+   "art": {
+    "frontAspect": 0.727
+   },
+   "emulation": {
+    "status": "none",
+    "why": "No ZX Spectrum Next emulator runs on Android yet. These games stay on the shelf to browse."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  }
+ ]
+}
