@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 2,
+ "version": 3,
  "updatedAt": "2026-12-11",
  "records": [
   {
@@ -1257,7 +1257,8 @@
    ],
    "latest": {
     "version": "Azahar 2127.1",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "tag": "2127.1"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -1343,7 +1344,10 @@
    "esdeDesktop": [
     "AZAHAR"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "azahar"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -1786,7 +1790,15 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "since": "2024",
+    "why": "core_citra",
+    "instead": [
+     "azahar"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -1859,7 +1871,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_dolphin",
+    "instead": [
+     "dolphin"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2889,7 +2908,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "superseded",
+    "why": "core_melonds",
+    "instead": [
+     "core:melondsds",
+     "melonds-android"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3251,7 +3278,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "superseded",
+    "why": "core_parallel_n64",
+    "instead": [
+     "core:mupen64plus_next_gles3"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3703,7 +3737,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "frozen",
+    "why": "core_frozen",
+    "instead": [
+     "core:snes9x"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3751,7 +3792,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "frozen",
+    "why": "core_frozen",
+    "instead": [
+     "core:stella"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3777,7 +3825,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_swanstation",
+    "instead": [
+     "duckstation",
+     "core:pcsx_rearmed"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3923,7 +3979,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_vba_next",
+    "instead": [
+     "core:mgba"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4239,7 +4302,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_yabause",
+    "instead": [
+     "core:mednafen_saturn",
+     "yabasanshiro"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4496,7 +4567,10 @@
    "esdeDesktop": [
     "DOLPHIN"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "dolphin"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4823,7 +4897,7 @@
      "template": "-n dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n-a android.nfc.action.TECH_DISCOVERED\n-d {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.eden-emu.dev/eden-emu/eden/releases",
    "open": true,
    "esde": [
     "EDEN"
@@ -4927,7 +5001,11 @@
    "esdeDesktop": [
     "EDEN"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "eden",
+    "fetcher": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5000,7 +5078,8 @@
    ],
    "latest": {
     "version": "Automatic CI builds",
-    "date": "2024-04-10"
+    "date": "2024-04-10",
+    "tag": "continous"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -5172,7 +5251,7 @@
     "EKA2L1",
     "EKA2L1-WINDOWS"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5357,7 +5436,8 @@
    ],
    "latest": {
     "version": "2.44",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "tag": "2.44"
    },
    "license": "not stated (no licence file detected)",
    "downloads": [
@@ -5376,7 +5456,10 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "generic"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5433,7 +5516,8 @@
    ],
    "latest": {
     "version": "ARMSX1 0.7.0",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "tag": "0.7.0"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -5446,7 +5530,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5531,7 +5615,8 @@
    ],
    "latest": {
     "version": "ARMSX2 3.0.3",
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "tag": "3.0.3"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -5581,7 +5666,11 @@
    "esdeDesktop": [
     "ARMSX2"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "armsx2",
+    "mali": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5656,7 +5745,8 @@
    ],
    "latest": {
     "version": "ARMSX3 1.8.2",
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "tag": "1.8.2"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -5687,7 +5777,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5831,7 +5921,8 @@
    ],
    "latest": {
     "version": "AzaharPlus 2127.1-A",
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "tag": "AZAHAR_PLUS_2127_1_A"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -5881,7 +5972,7 @@
    "esdeDesktop": [
     "AZAHARPLUS"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5946,7 +6037,8 @@
    ],
    "latest": {
     "version": "Bachata S4 v0.2.7",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "tag": "v0.2.7"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -5959,7 +6051,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6106,7 +6198,8 @@
    ],
    "latest": {
     "version": "Cemu 0.5",
-    "date": "2026-04-25"
+    "date": "2026-04-25",
+    "tag": "0.5"
    },
    "license": "MPL-2.0",
    "downloads": [
@@ -6119,7 +6212,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6349,7 +6442,8 @@
    ],
    "latest": {
     "version": "Citra for Android",
-    "date": "2025-11-12"
+    "date": "2025-11-12",
+    "tag": "20251112"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6374,7 +6468,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6736,7 +6830,8 @@
    ],
    "latest": {
     "version": "D.Smile v0.4.4",
-    "date": "2026-07-10"
+    "date": "2026-07-10",
+    "tag": "v0.4.4"
    },
    "license": "not stated",
    "downloads": [
@@ -6749,7 +6844,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6815,7 +6910,7 @@
      "template": "-n dev.eden.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n-a android.nfc.action.TECH_DISCOVERED\n-d {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.eden-emu.dev/eden-emu/eden/releases",
    "open": true,
    "esde": [
     "EDEN-NIGHTLY"
@@ -6859,7 +6954,11 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "eden",
+    "fetcher": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6920,7 +7019,8 @@
    ],
    "latest": {
     "version": "v0.0.6",
-    "date": "2026-09-26"
+    "date": "2026-09-26",
+    "tag": "v0.0.6"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6939,7 +7039,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7000,7 +7100,8 @@
    ],
    "latest": {
     "version": "v0.3.3",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "tag": "v0.3.3"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -7019,7 +7120,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7080,7 +7181,8 @@
    ],
    "latest": {
     "version": "v0.6.4",
-    "date": "2026-12-05"
+    "date": "2026-12-05",
+    "tag": "v0.6.4"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7099,7 +7201,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7501,7 +7603,8 @@
    ],
    "latest": {
     "version": "GameHub Lite v5.1.8",
-    "date": "2026-07-02"
+    "date": "2026-07-02",
+    "tag": "v5.1.8"
    },
    "license": "not stated",
    "downloads": [
@@ -7520,7 +7623,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7622,7 +7725,8 @@
    ],
    "latest": {
     "version": "v1.4.2",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "tag": "v1.4.2"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7641,7 +7745,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7871,7 +7975,8 @@
    ],
    "latest": {
     "version": "hakuX 1.3.0",
-    "date": "2026-10-31"
+    "date": "2026-10-31",
+    "tag": "v1.3.0"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -7884,7 +7989,10 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "generic"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7958,7 +8066,8 @@
    ],
    "latest": {
     "version": "v73: ETQW support",
-    "date": "2026-09-30"
+    "date": "2026-09-30",
+    "tag": "v1.1.0harmattan73"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7983,7 +8092,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8250,7 +8359,8 @@
    ],
    "latest": {
     "version": "1.9.1",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "tag": "1.9.1"
    },
    "license": "Apache-2.0",
    "downloads": [
@@ -8263,7 +8373,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8320,7 +8430,8 @@
    ],
    "latest": {
     "version": "0.87.1",
-    "date": "2024-07-06"
+    "date": "2024-07-06",
+    "tag": "0.87.1"
    },
    "license": "Apache-2.0",
    "downloads": [
@@ -8339,7 +8450,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8387,7 +8498,7 @@
      "template": "-n org.kenjinx.android/org.kenjinx.android.MainActivity\n-a org.kenjinx.android.LAUNCH_GAME\n-e bootPath {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.ryujinx.app/Kenji-NX/android/releases",
    "open": true,
    "esde": [
     "KENJI-NX"
@@ -8425,7 +8536,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9083,7 +9194,8 @@
    ],
    "latest": {
     "version": "2.0.1",
-    "date": "2026-05-06"
+    "date": "2026-05-06",
+    "tag": "2.0.1"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -9102,7 +9214,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9690,7 +9802,8 @@
    ],
    "latest": {
     "version": "2.5-4",
-    "date": "2025-01-23"
+    "date": "2025-01-23",
+    "tag": "2.5-4"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -9703,7 +9816,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9760,7 +9873,8 @@
    ],
    "latest": {
     "version": "NetherSX2-Turnip v0.7",
-    "date": "2026-06-06"
+    "date": "2026-06-06",
+    "tag": "v0.7"
    },
    "license": "not stated",
    "downloads": [
@@ -9779,7 +9893,11 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "builtin",
+    "builtIn": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9836,7 +9954,8 @@
    ],
    "latest": {
     "version": "NetherSX2-Turnip v0.7",
-    "date": "2026-06-06"
+    "date": "2026-06-06",
+    "tag": "v0.7"
    },
    "license": "not stated",
    "downloads": [
@@ -9855,7 +9974,11 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "builtin",
+    "builtIn": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10013,7 +10136,8 @@
    ],
    "latest": {
     "version": "Rolling Release",
-    "date": "2026-08-09"
+    "date": "2026-08-09",
+    "tag": "release"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -10071,7 +10195,7 @@
    "esdeDesktop": [
     "NOODS"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10127,7 +10251,8 @@
    ],
    "latest": {
     "version": "OpenBOR 4.0 Build 7533",
-    "date": "2024-01-01"
+    "date": "2024-01-01",
+    "tag": "v7533"
    },
    "license": "BSD-3-Clause",
    "downloads": [
@@ -10159,7 +10284,7 @@
    "esdeDesktop": [
     "OPENBOR"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10221,7 +10346,8 @@
    ],
    "latest": {
     "version": "Panda3DS Christmas 2024 edition",
-    "date": "2024-12-25"
+    "date": "2024-12-25",
+    "tag": "v0.9"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -10280,7 +10406,7 @@
    "esdeDesktop": [
     "PANDA3DS"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10447,7 +10573,8 @@
    ],
    "latest": {
     "version": "1.6.6",
-    "date": "2026-08-26"
+    "date": "2026-08-26",
+    "tag": "1.6.6"
    },
    "license": "MIT",
    "downloads": [
@@ -10524,7 +10651,7 @@
    "esdeDesktop": [
     "PICO-8"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -11250,7 +11377,8 @@
    ],
    "latest": {
     "version": "0.261207",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "tag": "0.261207"
    },
    "license": "MIT OR Apache-2.0 (per project; GitHub shows NOASSERTION)",
    "downloads": [
@@ -11327,7 +11455,7 @@
    "esdeDesktop": [
     "RUFFLE"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -11473,7 +11601,8 @@
    ],
    "latest": {
     "version": "SeedlessDS 1.0.3 Is Out! Local Multiplayer, Graphics Fixes, and Foldable Support",
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "tag": "1.0.3"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -11486,7 +11615,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -11564,7 +11693,8 @@
    ],
    "latest": {
     "version": "SkyEmu v5",
-    "date": "2026-02-12"
+    "date": "2026-02-12",
+    "tag": "v5"
    },
    "license": "MIT",
    "downloads": [
@@ -11683,7 +11813,7 @@
    "esdeDesktop": [
     "SKYEMU"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12003,7 +12133,8 @@
    ],
    "latest": {
     "version": "v0.60.0",
-    "date": "2026-11-15"
+    "date": "2026-11-15",
+    "tag": "v0.60.0"
    },
    "license": "not stated",
    "downloads": [
@@ -12016,7 +12147,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12094,7 +12225,8 @@
    ],
    "latest": {
     "version": "SUPER3 1.2.2",
-    "date": "2026-10-09"
+    "date": "2026-10-09",
+    "tag": "1.2.2"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -12113,7 +12245,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12349,7 +12481,8 @@
    ],
    "latest": {
     "version": "1.18.2",
-    "date": "2025-03-28"
+    "date": "2025-03-28",
+    "tag": "v1.18.2"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -12362,7 +12495,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12557,7 +12690,8 @@
    ],
    "latest": {
     "version": "WatermelonDS 0.8.0 Is Finally Here! Local Multiplayer, Graphics Fixes, and Foldable Support",
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "tag": "0.8.0"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -12570,7 +12704,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12690,7 +12824,11 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "winlator",
+    "builtIn": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12891,7 +13029,8 @@
    ],
    "latest": {
     "version": "v0.8.0-beta",
-    "date": "2026-10-12"
+    "date": "2026-10-12",
+    "tag": "v0.8.0-beta"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -12910,7 +13049,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -12969,7 +13108,8 @@
    ],
    "latest": {
     "version": "X1 BOX 1.3.4",
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "tag": "1.3.4"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -12982,7 +13122,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -13039,7 +13179,8 @@
    ],
    "latest": {
     "version": "XenDroid 0b11201",
-    "date": "2026-08-14"
+    "date": "2026-08-14",
+    "tag": "XenDroid-0b11201"
    },
    "license": "not stated",
    "downloads": [
@@ -13052,7 +13193,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -13122,7 +13263,8 @@
    ],
    "latest": {
     "version": "Xenra v0.5.0",
-    "date": "2026-11-11"
+    "date": "2026-11-11",
+    "tag": "v0.5.0"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -13135,7 +13277,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -13851,7 +13993,8 @@
    ],
    "latest": {
     "version": "v2.7: Localization, Naomi multiscreen",
-    "date": "2026-08-19"
+    "date": "2026-08-19",
+    "tag": "v2.7"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -14071,7 +14214,7 @@
    "esdeDesktop": [
     "FLYCAST"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -16083,7 +16226,8 @@
    ],
    "latest": {
     "version": "MAME4droid 1.16.8",
-    "date": "2023-09-06"
+    "date": "2023-09-06",
+    "tag": "1.16.8"
    },
    "license": "MAME-derived; no licence detected by GitHub",
    "downloads": [
@@ -16096,7 +16240,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -16683,7 +16827,8 @@
    ],
    "latest": {
     "version": "MAME4droid 2026(0.289) 1.41.2",
-    "date": "2026-09-16"
+    "date": "2026-09-16",
+    "tag": "v1.41.2"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -16696,7 +16841,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -16768,7 +16913,8 @@
    ],
    "latest": {
     "version": "2.0.1",
-    "date": "2026-05-06"
+    "date": "2026-05-06",
+    "tag": "2.0.1"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -16848,7 +16994,7 @@
    "esdeDesktop": [
     "MELONDS"
    ],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -27360,7 +27506,11 @@
    "esdeDesktop": [
     "PPSSPP"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "ppsspp",
+    "note": "ppsspp"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -28396,7 +28546,10 @@
    "esdeDesktop": [
     "VITA3K"
    ],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "vita3k"
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
@@ -28509,7 +28662,11 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
+   "gpuDrivers": {
+    "where": "winlator",
+    "builtIn": true
+   },
+   "rev": 3,
    "updatedAt": "2026-12-11"
   },
   {
