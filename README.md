@@ -14,6 +14,8 @@ Served by GitHub Pages at `https://adamplusplus.github.io/emulator-catalogue/v1/
 Every record has `rev` and `updatedAt`; a removed record stays with `retired: true`. Shelf checks once a day, downloads
 only files whose sha256 changed, verifies them, and falls back to its built-in copy when offline.
 
+PC emulators come from ES-DE's Windows, Linux and macOS lists; frontends sit beside RetroArch.
+
 Each emulator record also carries what Shelf's emulator manager needs: `latest` (newest release: version, tag, date),
 `downloads` (which file to pick), `license`, `flag` (an outdated, superseded or frozen core, with what to use instead),
 `gpuDrivers` (the app loads a custom GPU driver such as Turnip) and, for cores, `freshness.pushedAt` (when its code

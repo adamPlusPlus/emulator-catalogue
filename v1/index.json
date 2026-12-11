@@ -13,9 +13,9 @@
   "emulators": {
    "path": "emulators.json",
    "version": 2,
-   "sha256": "f4e982dfbde5d927cf45d14f326475bd301c5e3ddcf2b94e498bcd54f9d16fb3",
-   "bytes": 328833,
-   "count": 225
+   "sha256": "ccf58f34a7a89a44c312897da9c8aac2d8cfce4a109ec43dcba0b3c2470a71aa",
+   "bytes": 710480,
+   "count": 344
   }
  }
 }
