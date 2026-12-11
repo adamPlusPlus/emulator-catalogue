@@ -1,0 +1,5299 @@
+{
+ "fetched": "2026-12-11",
+ "sources_of_truth": {
+  "package_names": "https://gitlab.com/es-de/emulationstation-de/-/raw/master/resources/systems/android/es_find_rules.xml",
+  "labels_and_systems": "https://gitlab.com/es-de/emulationstation-de/-/raw/master/resources/systems/android/es_systems.xml (via esde.json)",
+  "esde_download_guide": "https://gitlab.com/es-de/emulationstation-de/-/raw/master/ANDROID.md"
+ },
+ "conventions": "sources[].kind: playStore|fdroid|github|gitlab|codeberg|site|discord|patreon|other (\"other\" here = Samsung Galaxy Store or a project-run Forgejo). fdroid entries on apt.izzysoft.de are the IzzyOnDroid repo. Play listings checked with hl=en_US&gl=US (absent = HTTP 404); F-Droid at f-droid.org/packages/PKG; IzzyOnDroid at apt.izzysoft.de/fdroid/index/apk/PKG - every ES-DE package was checked in all three. GitHub \"latest\" comes from the /releases/latest redirect; asset names are exact filenames from that release (file patterns in builds use <ver> placeholders). Play \"version\" values were scraped from listing HTML and may be missing. Benchmark/game-spoof packages (com.antutu.*, com.ludashi.*, com.tencent.ig, com.miHoYo.Yuanshen*) are left out of packages lists.",
+ "apps": [
+  {
+   "id": "retroarch",
+   "name": "RetroArch",
+   "esde_labels": [],
+   "packages": [
+    "com.retroarch.aarch64",
+    "com.retroarch",
+    "com.retroarch.ra32"
+   ],
+   "systems": [
+    "3do",
+    "amiga",
+    "amiga1200",
+    "amiga600",
+    "amigacd32",
+    "amstradcpc",
+    "androidapps",
+    "androidgames",
+    "apple2",
+    "arcade",
+    "arcadia",
+    "arduboy",
+    "atari2600",
+    "atari5200",
+    "atari7800",
+    "atari800",
+    "atarijaguar",
+    "atarijaguarcd",
+    "atarilynx",
+    "atarist",
+    "atarixe",
+    "atomiswave",
+    "bbcmicro",
+    "c64",
+    "cdimono1",
+    "cdtv",
+    "chailove",
+    "channelf",
+    "colecovision",
+    "consolearcade",
+    "cps",
+    "cps1",
+    "cps2",
+    "cps3",
+    "crvision",
+    "daphne",
+    "doom",
+    "dos",
+    "dreamcast",
+    "easyrpg",
+    "emulators",
+    "epic",
+    "famicom",
+    "fba",
+    "fbneo",
+    "fds",
+    "gameandwatch",
+    "gamegear",
+    "gb",
+    "gba",
+    "gbc",
+    "gc",
+    "genesis",
+    "gx4000",
+    "intellivision",
+    "j2me",
+    "laserdisc",
+    "lcdgames",
+    "lowresnx",
+    "lutro",
+    "macintosh",
+    "mame",
+    "mark3",
+    "mastersystem",
+    "megacd",
+    "megacdjp",
+    "megadrive",
+    "megadrivejp",
+    "megaduck",
+    "mess",
+    "model2",
+    "model3",
+    "moto",
+    "msx",
+    "msx1",
+    "msx2",
+    "msxturbor",
+    "multivision",
+    "n3ds",
+    "n64",
+    "n64dd",
+    "naomi",
+    "naomi2",
+    "naomigd",
+    "nds",
+    "neogeo",
+    "neogeocd",
+    "neogeocdjp",
+    "nes",
+    "ngp",
+    "ngpc",
+    "odyssey2",
+    "palm",
+    "pc",
+    "pc88",
+    "pc98",
+    "pcengine",
+    "pcenginecd",
+    "pcfx",
+    "pico8",
+    "plus4",
+    "pokemini",
+    "ports",
+    "ps2",
+    "psp",
+    "psx",
+    "quake",
+    "satellaview",
+    "saturn",
+    "saturnjp",
+    "scummvm",
+    "sega32x",
+    "sega32xjp",
+    "sega32xna",
+    "segacd",
+    "sfc",
+    "sg-1000",
+    "sgb",
+    "snes",
+    "snesna",
+    "spectravideo",
+    "stv",
+    "sufami",
+    "supergrafx",
+    "supervision",
+    "tg-cd",
+    "tg16",
+    "tic80",
+    "to8",
+    "triforce",
+    "uzebox",
+    "vectrex",
+    "vic20",
+    "videopac",
+    "vircon32",
+    "virtualboy",
+    "wasm4",
+    "wii",
+    "wiiu",
+    "windows3x",
+    "windows9x",
+    "wonderswan",
+    "wonderswancolor",
+    "x1",
+    "x68000",
+    "zmachine",
+    "zx81",
+    "zxspectrum"
+   ],
+   "systems_note": "RetroArch runs libretro cores; listed systems are every ES-DE system with at least one non-standalone (core) entry.",
+   "sources": [
+    {
+     "kind": "site",
+     "url": "https://www.retroarch.com/?page=platforms",
+     "note": "Official download page. Android links point to buildbot.libretro.com/stable/1.22.2/android/: RetroArch_aarch64.apk (64-bit), RetroArch.apk, RetroArch_ra32.apk (32-bit). ES-DE recommends the 64-bit APK."
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/com.retroarch/",
+     "note": "F-Droid main repo; version 1.22.2. ES-DE recommends this or the website 64-bit build over Play"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.retroarch",
+     "note": "Play listing \"RetroArch\" by Libretro; updated Dec 9, 2026; version 1.22.2 (2026-12-09). \"RetroArch\" free listing; ES-DE warns the Play build lacks some cores and can fail to launch games from frontends"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.retroarch.aarch64",
+     "note": "Play listing \"RetroArch Plus\" by Libretro; updated Dec 9, 2026; version 1.22.2 (2026-12-09). \"RetroArch Plus\" - 64-bit Play listing (same package as the website 64-bit APK)"
+    },
+    {
+     "kind": "other",
+     "url": "https://galaxystore.samsung.com/detail/com.retroarch",
+     "note": "Samsung Galaxy Store listing (recommended by ES-DE)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/libretro/RetroArch",
+     "note": "Source only; GitHub release v1.22.2 has just a source tarball. APKs come from the website/buildbot."
+    }
+   ],
+   "builds": [
+    {
+     "name": "RetroArch (64-bit) / RetroArch Plus",
+     "package": "com.retroarch.aarch64",
+     "file": "RetroArch_aarch64.apk",
+     "pick": "Best choice for a modern 64-bit phone or handheld."
+    },
+    {
+     "name": "RetroArch (standard)",
+     "package": "com.retroarch",
+     "file": "RetroArch.apk",
+     "pick": "Same package as Play/F-Droid \"RetroArch\"; installs as a separate app from the 64-bit one."
+    },
+    {
+     "name": "RetroArch 32-bit",
+     "package": "com.retroarch.ra32",
+     "file": "RetroArch_ra32.apk",
+     "pick": "Only for old 32-bit-only devices."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.22.2",
+    "note": "website/buildbot stable folder 1.22.2; Play shows 1.22.2 (2026-12-09); F-Droid 1.22.2"
+   },
+   "license": "GPL-3.0 (per project; not re-checked)",
+   "verified": [
+    "https://www.retroarch.com/?page=platforms",
+    "https://buildbot.libretro.com/stable/",
+    "https://f-droid.org/packages/com.retroarch/",
+    "https://play.google.com/store/apps/details?id=com.retroarch",
+    "https://play.google.com/store/apps/details?id=com.retroarch.aarch64",
+    "https://galaxystore.samsung.com/detail/com.retroarch",
+    "https://github.com/libretro/RetroArch/releases/latest"
+   ]
+  },
+  {
+   "id": "obtainium",
+   "name": "Obtainium",
+   "esde_labels": [],
+   "packages": [
+    "dev.imranr.obtainium",
+    "dev.imranr.obtainium.fdroid"
+   ],
+   "systems": [],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/ImranR98/Obtainium/releases/latest",
+     "note": "APK releases"
+    },
+    {
+     "kind": "site",
+     "url": "https://obtainium.imranr.dev/",
+     "note": "Official site; links to GitHub releases/latest"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/dev.imranr.obtainium.fdroid/",
+     "note": "F-Droid main repo, package dev.imranr.obtainium.fdroid (separate package from the GitHub build); version 1.7.4 added Nov 04, 2026"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://apt.izzysoft.de/fdroid/index/apk/dev.imranr.obtainium",
+     "note": "IzzyOnDroid repo (package dev.imranr.obtainium)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub standard",
+     "file": "app-arm64-v8a-release.apk",
+     "pick": "Typical modern phone/handheld."
+    },
+    {
+     "name": "GitHub F-Droid flavour",
+     "file": "app-arm64-v8a-fdroid-release.apk",
+     "pick": "Package dev.imranr.obtainium.fdroid; pick only to update an F-Droid install."
+    },
+    {
+     "name": "Other ABIs",
+     "file": "app-armeabi-v7a-release.apk / app-x86_64-release.apk",
+     "pick": "Old 32-bit or x86 devices."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/ImranR98/Obtainium",
+    "version": "v1.7.5",
+    "tag": "v1.7.5",
+    "date": "2026-11-23",
+    "assets": [
+     "app-arm64-v8a-fdroid-release.apk",
+     "app-arm64-v8a-release.apk",
+     "app-armeabi-v7a-fdroid-release.apk",
+     "app-armeabi-v7a-release.apk",
+     "app-fdroid-release.apk",
+     "app-release.apk",
+     "app-x86_64-fdroid-release.apk",
+     "app-x86_64-release.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Not on Google Play. Not an emulator: the updater app that tracks GitHub/F-Droid etc. sources.",
+   "verified": [
+    "https://apt.izzysoft.de/fdroid/index/apk/dev.imranr.obtainium",
+    "https://f-droid.org/packages/dev.imranr.obtainium.fdroid/",
+    "https://github.com/ImranR98/Obtainium",
+    "https://github.com/ImranR98/Obtainium/releases/latest",
+    "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.5",
+    "https://obtainium.imranr.dev/"
+   ]
+  },
+  {
+   "id": "real3doplayer",
+   "name": "Real3DOPlayer",
+   "esde_labels": [
+    "Real3DOPlayer"
+   ],
+   "packages": [
+    "ru.vastness.altmer.real3doplayer"
+   ],
+   "systems": [
+    "3do"
+   ],
+   "sources": [
+    {
+     "kind": "site",
+     "url": "http://www.arts-union.ru/node/23",
+     "note": "Author (Altmer, \"Phoenix\" project) page, in Russian. Android build offered as real3DOPlayer_free_1.0.32.zip (APK inside zip). Not on Play."
+    }
+   ],
+   "builds": [
+    {
+     "name": "free 1.0.32",
+     "file": "real3DOPlayer_free_1.0.32.zip",
+     "pick": "Only build offered."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "version": "1.0.32 (free)"
+   },
+   "license": "proprietary (freeware)",
+   "notes": "ES-DE: very old, not updated for modern Android; may not work.",
+   "verified": [
+    "http://www.arts-union.ru/node/23"
+   ]
+  },
+  {
+   "id": "iratajaguar",
+   "name": "IrataJaguar",
+   "esde_labels": [
+    "IrataJaguar"
+   ],
+   "packages": [
+    "ru.vastness.altmer.iratajaguar"
+   ],
+   "systems": [
+    "atarijaguar"
+   ],
+   "sources": [
+    {
+     "kind": "site",
+     "url": "http://www.arts-union.ru/node/23",
+     "note": "Same author page as Real3DOPlayer; Android build IrataJaguar_free_1.0.7.zip. Not on Play."
+    }
+   ],
+   "builds": [
+    {
+     "name": "free 1.0.7",
+     "file": "IrataJaguar_free_1.0.7.zip",
+     "pick": "Only build offered."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "version": "1.0.7 (free)"
+   },
+   "license": "proprietary (freeware)",
+   "notes": "ES-DE: very old; may not work on modern Android.",
+   "verified": [
+    "http://www.arts-union.ru/node/23"
+   ]
+  },
+  {
+   "id": "mame4droid-current",
+   "name": "MAME4droid Current",
+   "esde_labels": [
+    "MAME4droid Current",
+    "MAME4droid Current Dragon 32",
+    "MAME4droid Current Dragon 64",
+    "MAME4droid Current Local Artwork",
+    "MAME4droid Current Mac SE Bootable",
+    "MAME4droid Current Mac SE Boot Disk",
+    "MAME4droid Current Mac Plus Bootable",
+    "MAME4droid Current Mac Plus Boot Disk"
+   ],
+   "packages": [
+    "com.seleuco.mame4d2024"
+   ],
+   "systems": [
+    "adam",
+    "amstradcpc",
+    "apple2",
+    "apple2gs",
+    "arcade",
+    "arcadia",
+    "archimedes",
+    "astrocde",
+    "atari7800",
+    "atarijaguar",
+    "bbcmicro",
+    "cdimono1",
+    "channelf",
+    "coco",
+    "consolearcade",
+    "cps",
+    "cps1",
+    "cps2",
+    "cps3",
+    "crvision",
+    "daphne",
+    "dragon32",
+    "electron",
+    "fm7",
+    "fmtowns",
+    "gamate",
+    "gameandwatch",
+    "gamecom",
+    "gmaster",
+    "gx4000",
+    "intellivision",
+    "laserdisc",
+    "lcdgames",
+    "macintosh",
+    "mame",
+    "megaduck",
+    "model2",
+    "model3",
+    "neogeo",
+    "neogeocd",
+    "neogeocdjp",
+    "odyssey2",
+    "oric",
+    "pv1000",
+    "scv",
+    "stv",
+    "supervision",
+    "supracan",
+    "tanodragon",
+    "ti99",
+    "vectrex",
+    "videopac",
+    "vsmile",
+    "x1",
+    "x68000"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024",
+     "note": "Play listing \"MAME4droid Current (0.289)\" by Seleuco; updated Sep 20, 2026; version 1.41.2"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/seleuco/MAME4droid-Current/releases/latest",
+     "note": "Repo renamed from MAME4droid-2024 to MAME4droid-Current (old URL redirects)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single APK",
+     "file": "MAME4droid.2026-<ver>-release.apk",
+     "pick": "Only one APK per release."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/seleuco/MAME4droid-Current",
+    "version": "MAME4droid 2026(0.289) 1.41.2",
+    "tag": "v1.41.2",
+    "date": "2026-09-16",
+    "assets": [
+     "MAME4droid.2026-1.41.2-release.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "Formerly \"MAME4droid 2024\". Play title currently \"MAME4droid Current (0.289)\".",
+   "verified": [
+    "https://github.com/seleuco/MAME4droid-Current",
+    "https://github.com/seleuco/MAME4droid-Current/releases/latest",
+    "https://github.com/seleuco/MAME4droid-Current/releases/tag/v1.41.2",
+    "https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024"
+   ]
+  },
+  {
+   "id": "mame4droid",
+   "name": "MAME4droid (0.139u1)",
+   "esde_labels": [
+    "MAME4droid"
+   ],
+   "packages": [
+    "com.seleuco.mame4droid"
+   ],
+   "systems": [
+    "arcade",
+    "cps",
+    "cps1",
+    "cps2",
+    "cps3",
+    "mame",
+    "neogeo",
+    "stv"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.seleuco.mame4droid",
+     "note": "Play listing \"MAME4droid (0.139u1)\" by Seleuco; updated Dec 19, 2023; version 1.16.9"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/seleuco/MAME4droid-0.139u1-/releases/latest",
+     "note": "Note trailing hyphen in repo name"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single APK",
+     "file": "MAME4droid.0.139u1-<ver>-release.apk",
+     "pick": "Only one APK."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/seleuco/MAME4droid-0.139u1-",
+    "version": "MAME4droid 1.16.8",
+    "tag": "1.16.8",
+    "date": "2023-09-06",
+    "assets": [
+     "MAME4droid.0.139u1-1.16.8-release.apk"
+    ]
+   },
+   "license": "MAME-derived; no licence detected by GitHub",
+   "notes": "Legacy MAME 0.139 build; last release 2023, Play updated Dec 2023. ES-DE recommends MAME4droid Current instead.",
+   "verified": [
+    "https://github.com/seleuco/MAME4droid-0.139u1-",
+    "https://github.com/seleuco/MAME4droid-0.139u1-/releases/latest",
+    "https://github.com/seleuco/MAME4droid-0.139u1-/releases/tag/1.16.8",
+    "https://play.google.com/store/apps/details?id=com.seleuco.mame4droid"
+   ]
+  },
+  {
+   "id": "colem",
+   "name": "ColEm",
+   "esde_labels": [
+    "ColEm"
+   ],
+   "packages": [
+    "com.fms.colem",
+    "com.fms.colem.deluxe"
+   ],
+   "systems": [
+    "adam",
+    "colecovision"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.colem",
+     "note": "Play listing \"ColEm - ColecoVision Emulator\" by Garage Research Emulators; updated Dec 3, 2026; version 5.6.15. free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.colem.deluxe",
+     "note": "Play listing \"ColEm+ ColecoVision Emulator\" by Garage Research Emulators; updated Dec 3, 2026; version 5.6.15. \"Deluxe\" paid version"
+    },
+    {
+     "kind": "site",
+     "url": "https://fms.komkon.org/",
+     "note": "Garage Research Emulators (Marat Fayzullin). Author site (fetched OK)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "ColEm (free)",
+     "package": "com.fms.colem"
+    },
+    {
+     "name": "ColEm+ / Deluxe (paid)",
+     "package": "com.fms.colem.deluxe"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "5.6.15",
+    "date": "Dec 3, 2026"
+   },
+   "license": "proprietary",
+   "notes": "Play only (no APK channel verified).",
+   "verified": [
+    "https://fms.komkon.org/",
+    "https://play.google.com/store/apps/details?id=com.fms.colem",
+    "https://play.google.com/store/apps/details?id=com.fms.colem.deluxe"
+   ]
+  },
+  {
+   "id": "fmsx",
+   "name": "fMSX",
+   "esde_labels": [
+    "fMSX"
+   ],
+   "packages": [
+    "com.fms.fmsx",
+    "com.fms.fmsx.deluxe"
+   ],
+   "systems": [
+    "msx",
+    "msx1",
+    "msx2"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.fmsx",
+     "note": "Play listing \"fMSX - MSX/MSX2 Emulator\" by Garage Research Emulators; updated Nov 12, 2026; version 6.0.17. free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.fmsx.deluxe",
+     "note": "Play listing \"fMSX+ MSX/MSX2 Emulator\" by Garage Research Emulators; updated Nov 12, 2026; version 6.0.17. \"Deluxe\" paid version"
+    },
+    {
+     "kind": "site",
+     "url": "https://fms.komkon.org/",
+     "note": "Garage Research Emulators (Marat Fayzullin). Author site (fetched OK)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "fMSX (free)",
+     "package": "com.fms.fmsx"
+    },
+    {
+     "name": "fMSX+ / Deluxe (paid)",
+     "package": "com.fms.fmsx.deluxe"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "6.0.17",
+    "date": "Nov 12, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://fms.komkon.org/",
+    "https://play.google.com/store/apps/details?id=com.fms.fmsx",
+    "https://play.google.com/store/apps/details?id=com.fms.fmsx.deluxe"
+   ]
+  },
+  {
+   "id": "ines",
+   "name": "iNES",
+   "esde_labels": [
+    "iNES"
+   ],
+   "packages": [
+    "com.fms.ines.free"
+   ],
+   "systems": [
+    "famicom",
+    "fds",
+    "nes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.ines.free",
+     "note": "Play listing \"iNES - NES / Famicom Emulator\" by Garage Research Emulators; updated Nov 17, 2026; version 6.1.13"
+    },
+    {
+     "kind": "site",
+     "url": "https://fms.komkon.org/",
+     "note": "Garage Research Emulators (Marat Fayzullin). Author site (fetched OK)."
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "6.1.13",
+    "date": "Nov 17, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://fms.komkon.org/",
+    "https://play.google.com/store/apps/details?id=com.fms.ines.free"
+   ]
+  },
+  {
+   "id": "mastergear",
+   "name": "MasterGear",
+   "esde_labels": [
+    "MasterGear"
+   ],
+   "packages": [
+    "com.fms.mg"
+   ],
+   "systems": [
+    "gamegear",
+    "mark3",
+    "mastersystem",
+    "multivision",
+    "sg-1000"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.mg",
+     "note": "Play listing \"MasterGear - SMS/GG Emulator\" by Garage Research Emulators; updated Nov 27, 2026; version 4.9.14. paid app per ES-DE"
+    },
+    {
+     "kind": "site",
+     "url": "https://fms.komkon.org/",
+     "note": "Garage Research Emulators (Marat Fayzullin). Author site (fetched OK)."
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "4.9.14",
+    "date": "Nov 27, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://fms.komkon.org/",
+    "https://play.google.com/store/apps/details?id=com.fms.mg"
+   ]
+  },
+  {
+   "id": "speccy",
+   "name": "Speccy",
+   "esde_labels": [
+    "Speccy"
+   ],
+   "packages": [
+    "com.fms.speccy",
+    "com.fms.speccy.deluxe"
+   ],
+   "systems": [
+    "samcoupe",
+    "zxspectrum"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.speccy",
+     "note": "Play listing \"Speccy - ZX Spectrum Emulator\" by Garage Research Emulators; updated Nov 21, 2026; version 5.9.14. free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fms.speccy.deluxe",
+     "note": "Play listing \"Speccy+ ZX Spectrum Emulator\" by Garage Research Emulators; updated Nov 21, 2026; version 5.9.14. \"Deluxe\" paid version"
+    },
+    {
+     "kind": "site",
+     "url": "https://fms.komkon.org/",
+     "note": "Garage Research Emulators (Marat Fayzullin). Author site (fetched OK)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Speccy (free)",
+     "package": "com.fms.speccy"
+    },
+    {
+     "name": "Speccy+ / Deluxe (paid)",
+     "package": "com.fms.speccy.deluxe"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "5.9.14",
+    "date": "Nov 21, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://fms.komkon.org/",
+    "https://play.google.com/store/apps/details?id=com.fms.speccy",
+    "https://play.google.com/store/apps/details?id=com.fms.speccy.deluxe"
+   ]
+  },
+  {
+   "id": "2600-emu",
+   "name": "2600.emu",
+   "esde_labels": [
+    "2600.emu"
+   ],
+   "packages": [
+    "com.explusalpha.A2600Emu"
+   ],
+   "systems": [
+    "atari2600"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu",
+     "note": "Play listing \"2600.emu (2600 VCS Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "2600Emu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "c64-emu",
+   "name": "C64.emu",
+   "esde_labels": [
+    "C64.emu"
+   ],
+   "packages": [
+    "com.explusalpha.C64Emu"
+   ],
+   "systems": [
+    "c64"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu",
+     "note": "Play listing \"C64.emu (C64 Emulator)\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "C64Emu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "gba-emu",
+   "name": "GBA.emu",
+   "esde_labels": [
+    "GBA.emu"
+   ],
+   "packages": [
+    "com.explusalpha.GbaEmu"
+   ],
+   "systems": [
+    "gba"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.GbaEmu",
+     "note": "Play listing \"GBA.emu (Emulator)\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "GbaEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.GbaEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "gbc-emu",
+   "name": "GBC.emu",
+   "esde_labels": [
+    "GBC.emu"
+   ],
+   "packages": [
+    "com.explusalpha.GbcEmu"
+   ],
+   "systems": [
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu",
+     "note": "Play listing \"GBC.emu (GBC Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "GbcEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "lynx-emu",
+   "name": "Lynx.emu",
+   "esde_labels": [
+    "Lynx.emu"
+   ],
+   "packages": [
+    "com.explusalpha.LynxEmu"
+   ],
+   "systems": [
+    "atarilynx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu",
+     "note": "Play listing \"Lynx.emu (Lynx Emulator)\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "LynxEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "md-emu",
+   "name": "MD.emu",
+   "esde_labels": [
+    "MD.emu"
+   ],
+   "packages": [
+    "com.explusalpha.MdEmu"
+   ],
+   "systems": [
+    "genesis",
+    "mark3",
+    "mastersystem",
+    "megacd",
+    "megacdjp",
+    "megadrive",
+    "megadrivejp",
+    "segacd"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu",
+     "note": "Play listing \"MD.emu (Genesis Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "MdEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "msx-emu",
+   "name": "MSX.emu",
+   "esde_labels": [
+    "MSX.emu"
+   ],
+   "packages": [
+    "com.explusalpha.MsxEmu"
+   ],
+   "systems": [
+    "colecovision",
+    "msx",
+    "msx1",
+    "msx2",
+    "msxturbor"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu",
+     "note": "Play listing \"MSX.emu (MSX/Coleco Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "MsxEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "neo-emu",
+   "name": "NEO.emu",
+   "esde_labels": [
+    "NEO.emu"
+   ],
+   "packages": [
+    "com.explusalpha.NeoEmu"
+   ],
+   "systems": [
+    "arcade",
+    "mame",
+    "neogeo"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu",
+     "note": "Play listing \"NEO.emu (Arcade Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NeoEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "nes-emu",
+   "name": "NES.emu",
+   "esde_labels": [
+    "NES.emu"
+   ],
+   "packages": [
+    "com.explusalpha.NesEmu"
+   ],
+   "systems": [
+    "famicom",
+    "fds",
+    "nes"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu",
+     "note": "Play listing \"NES.emu (Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NesEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "ngp-emu",
+   "name": "NGP.emu",
+   "esde_labels": [
+    "NGP.emu"
+   ],
+   "packages": [
+    "com.explusalpha.NgpEmu"
+   ],
+   "systems": [
+    "ngp",
+    "ngpc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu",
+     "note": "Play listing \"NGP.emu (Neo Pocket Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NgpEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "pce-emu",
+   "name": "PCE.emu",
+   "esde_labels": [
+    "PCE.emu"
+   ],
+   "packages": [
+    "com.PceEmu"
+   ],
+   "systems": [
+    "pcengine",
+    "pcenginecd",
+    "supergrafx",
+    "tg-cd",
+    "tg16"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.PceEmu",
+     "note": "Play listing \"PCE.emu (TG16 Emulator)\" by Robert Broglia; updated Mar 17, 2026. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "PceEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.PceEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "saturn-emu",
+   "name": "Saturn.emu",
+   "esde_labels": [
+    "Saturn.emu"
+   ],
+   "packages": [
+    "com.explusalpha.SaturnEmu"
+   ],
+   "systems": [
+    "saturn",
+    "saturnjp"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.SaturnEmu",
+     "note": "Play listing \"Saturn.emu (Saturn Emulator)\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "SaturnEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.SaturnEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "snes9x-ex-plus",
+   "name": "Snes9x EX+",
+   "esde_labels": [
+    "Snes9x EX+"
+   ],
+   "packages": [
+    "com.explusalpha.Snes9xPlus"
+   ],
+   "systems": [
+    "satellaview",
+    "sfc",
+    "snes",
+    "snesna",
+    "sufami"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus",
+     "note": "Play listing \"Snes9x EX+\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "Snes9xEXPlus artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "swan-emu",
+   "name": "Swan.emu",
+   "esde_labels": [
+    "Swan.emu"
+   ],
+   "packages": [
+    "com.explusalpha.SwanEmu"
+   ],
+   "systems": [
+    "wonderswan",
+    "wonderswancolor"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu",
+     "note": "Play listing \"Swan.emu (WonderSwan Emulator)\" by Robert Broglia; updated Mar 17, 2026; version 1.5.85. paid app (Robert Broglia)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+     "note": "Free test builds as GitHub Actions artifacts (GitHub login needed to download). The releases page only has an old 2023 \"Pre-release\" with per-emulator zips."
+    },
+    {
+     "kind": "site",
+     "url": "https://www.explusalpha.com/",
+     "note": "Developer site (BIOS/support files, links to Play)."
+    }
+   ],
+   "builds": [
+    {
+     "name": "Play (paid)",
+     "pick": "Simplest."
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "SwanEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.5.85",
+    "date": "Mar 17, 2026"
+   },
+   "license": "GPL-3.0",
+   "notes": "One of the EX Plus Alpha (Robert Broglia) emulators.",
+   "verified": [
+    "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/actions",
+    "https://github.com/Rakashazi/emu-ex-plus-alpha/releases",
+    "https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu",
+    "https://www.explusalpha.com/"
+   ]
+  },
+  {
+   "id": "flycast",
+   "name": "Flycast",
+   "esde_labels": [
+    "Flycast"
+   ],
+   "packages": [
+    "com.flycast.emulator"
+   ],
+   "systems": [
+    "arcade",
+    "atomiswave",
+    "consolearcade",
+    "dreamcast",
+    "mame",
+    "naomi",
+    "naomi2",
+    "naomigd"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.flycast.emulator",
+     "note": "Play listing \"Flycast\" by Flyinghead; updated Oct 8, 2026"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/flyinghead/flycast/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub APK",
+     "file": "flycast-<ver>.apk",
+     "pick": "Single universal APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/flyinghead/flycast",
+    "version": "v2.7: Localization, Naomi multiscreen",
+    "tag": "v2.7",
+    "date": "2026-08-19",
+    "assets": [
+     "flycast-2.7.apk",
+     "flycast-2.7.appx",
+     "flycast-2.7.nro",
+     "flycast-macOS-2.7.zip",
+     "flycast-win64-2.7.zip",
+     "flycast-x86_64-2.7.AppImage"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/flyinghead/flycast",
+    "https://github.com/flyinghead/flycast/releases/latest",
+    "https://github.com/flyinghead/flycast/releases/tag/v2.7",
+    "https://play.google.com/store/apps/details?id=com.flycast.emulator"
+   ]
+  },
+  {
+   "id": "super3",
+   "name": "SUPER3",
+   "esde_labels": [
+    "SUPER3"
+   ],
+   "packages": [
+    "com.izzy2lost.super3"
+   ],
+   "systems": [
+    "arcade",
+    "mame",
+    "model3"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.izzy2lost.super3",
+     "note": "Play listing \"SUPER3\" by izzy2lost; updated Oct 22, 2026; version 1.2.3. by izzy2lost"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/izzy2lost/Super3/releases/latest",
+     "note": "izzy2lost repo (package com.izzy2lost.super3 matches this developer)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/MrDawe/Super3/releases/latest",
+     "note": "Unofficial ARM64 builds; the link ES-DE docs give (last release 1.0.3, Feb 2026). Package name not verified."
+    }
+   ],
+   "builds": [
+    {
+     "name": "izzy2lost GitHub",
+     "file": "app-release.apk",
+     "pick": "Single APK."
+    },
+    {
+     "name": "MrDawe GitHub",
+     "file": "app-release.apk (release titled \"ARM64\")",
+     "pick": "Alternative fork."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/izzy2lost/Super3",
+    "version": "SUPER3 1.2.2",
+    "tag": "1.2.2",
+    "date": "2026-10-09",
+    "assets": [
+     "app-release.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Sega Model 3 (Supermodel) port. Play shows 1.2.3 (Oct 2026), newer than GitHub 1.2.2.",
+   "verified": [
+    "https://github.com/MrDawe/Super3",
+    "https://github.com/MrDawe/Super3/releases/latest",
+    "https://github.com/MrDawe/Super3/releases/tag/1.0.3",
+    "https://github.com/izzy2lost/Super3",
+    "https://github.com/izzy2lost/Super3/releases/latest",
+    "https://github.com/izzy2lost/Super3/releases/tag/1.2.2",
+    "https://play.google.com/store/apps/details?id=com.izzy2lost.super3"
+   ]
+  },
+  {
+   "id": "x1-box",
+   "name": "X1 BOX",
+   "esde_labels": [
+    "X1 BOX"
+   ],
+   "packages": [
+    "com.izzy2lost.x1box"
+   ],
+   "systems": [
+    "xbox"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.izzy2lost.x1box",
+     "note": "Play listing \"X1 BOX\" by izzy2lost; updated Nov 27, 2026; version 1.3.4. paid per ES-DE"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/izzy2lost/xemu/releases/latest",
+     "note": "Repo is named xemu; releases are titled \"X1 BOX\""
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub APK",
+     "file": "X1BOX-<ver>-<build>-release.apk",
+     "pick": "Single APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/izzy2lost/xemu",
+    "version": "X1 BOX 1.3.4",
+    "tag": "1.3.4",
+    "date": "2026-11-27",
+    "assets": [
+     "X1BOX-1.3.4-35-release.apk"
+    ]
+   },
+   "license": "custom/unrecognised licence file (see repo)",
+   "notes": "Original Xbox (xemu) port.",
+   "verified": [
+    "https://github.com/izzy2lost/xemu",
+    "https://github.com/izzy2lost/xemu/releases/latest",
+    "https://github.com/izzy2lost/xemu/releases/tag/1.3.4",
+    "https://play.google.com/store/apps/details?id=com.izzy2lost.x1box"
+   ]
+  },
+  {
+   "id": "play",
+   "name": "Play!",
+   "esde_labels": [
+    "Play!"
+   ],
+   "packages": [
+    "com.virtualapplications.play"
+   ],
+   "systems": [
+    "consolearcade",
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.virtualapplications.play",
+     "note": "Play listing \"Play!\" by Virtual Applications; updated Jun 2, 2025; version 0.70"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.purei.org/downloads.php",
+     "note": "Official downloads; stable APK at https://www.purei.org/downloads/play/stable/<ver>/Play-release.apk (newest folder 0.72, files dated 2026-01-23)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/jpd002/Play-",
+     "note": "Source only; no GitHub releases."
+    }
+   ],
+   "builds": [
+    {
+     "name": "website stable",
+     "file": "Play-release.apk",
+     "pick": "Single APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "0.72 (website); Play store 0.70, updated Jun 2, 2025",
+    "date": "2026-01-23"
+   },
+   "license": "BSD-2-Clause (per project; GitHub shows NOASSERTION)",
+   "verified": [
+    "https://github.com/jpd002/Play-",
+    "https://github.com/jpd002/Play-/releases",
+    "https://play.google.com/store/apps/details?id=com.virtualapplications.play",
+    "https://www.purei.org/downloads.php",
+    "https://www.purei.org/downloads/play/stable/"
+   ]
+  },
+  {
+   "id": "aps3e",
+   "name": "aPS3e",
+   "esde_labels": [
+    "aPS3e Directory",
+    "aPS3e ISO",
+    "aPS3e Game Serial"
+   ],
+   "packages": [
+    "aenu.aps3e",
+    "aenu.aps3e.premium"
+   ],
+   "systems": [
+    "consolearcade",
+    "ps3"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=aenu.aps3e",
+     "note": "Play listing \"aPS3e\" by aenu; updated Dec 8, 2026; version 2.44. free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=aenu.aps3e.premium",
+     "note": "Play listing \"aPS3e Premium\" by aenu; updated Dec 8, 2026; version 2.44. Premium (paid)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/aenu1/aps3e/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub",
+     "file": "<ver>.apk (e.g. 2.44.apk)",
+     "pick": "Single APK."
+    },
+    {
+     "name": "Premium",
+     "package": "aenu.aps3e.premium",
+     "pick": "Paid Play version."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/aenu1/aps3e",
+    "version": "2.44",
+    "tag": "2.44",
+    "date": "2026-12-08",
+    "assets": [
+     "2.44.apk"
+    ]
+   },
+   "license": "not stated (no licence file detected)",
+   "notes": "Experimental RPCS3-based PS3 emulator.",
+   "verified": [
+    "https://github.com/aenu1/aps3e",
+    "https://github.com/aenu1/aps3e/releases/latest",
+    "https://github.com/aenu1/aps3e/releases/tag/2.44",
+    "https://play.google.com/store/apps/details?id=aenu.aps3e",
+    "https://play.google.com/store/apps/details?id=aenu.aps3e.premium"
+   ]
+  },
+  {
+   "id": "ax360e",
+   "name": "aX360e",
+   "esde_labels": [
+    "aX360e"
+   ],
+   "packages": [
+    "aenu.ax360e",
+    "aenu.ax360e.free"
+   ],
+   "systems": [
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=aenu.ax360e",
+     "note": "Play listing \"aX360e\" by aenu; updated Nov 29, 2026; version 1.21. paid"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=aenu.ax360e.free",
+     "note": "Play listing \"aX360e Free\" by aenu; updated Nov 29, 2026; version 1.21. free with ads"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/aenu1/ax360e",
+     "note": "Repo has no releases; Play is the only download channel"
+    }
+   ],
+   "builds": [
+    {
+     "name": "aX360e (paid)",
+     "package": "aenu.ax360e"
+    },
+    {
+     "name": "aX360e Free (ads)",
+     "package": "aenu.ax360e.free"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "version": "1.21",
+    "date": "Nov 29, 2026"
+   },
+   "license": "not stated",
+   "notes": "Experimental Xenia-based Xbox 360 emulator.",
+   "verified": [
+    "https://github.com/aenu1/ax360e",
+    "https://github.com/aenu1/ax360e/releases",
+    "https://play.google.com/store/apps/details?id=aenu.ax360e",
+    "https://play.google.com/store/apps/details?id=aenu.ax360e.free"
+   ]
+  },
+  {
+   "id": "armsx1",
+   "name": "ARMSX1",
+   "esde_labels": [
+    "ARMSX1"
+   ],
+   "packages": [
+    "com.nanodata.armsx"
+   ],
+   "systems": [
+    "psx"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/ARMSX2/ARMSX1/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub",
+     "file": "ARMSX1-<ver>.apk",
+     "pick": "Single APK."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/ARMSX2/ARMSX1",
+    "version": "ARMSX1 0.7.0",
+    "tag": "0.7.0",
+    "date": "2026-12-06",
+    "assets": [
+     "ARMSX1-0.7.0.apk"
+    ]
+   },
+   "license": "custom/unrecognised licence file (see repo)",
+   "notes": "PS1 emulator from the ARMSX2 team. Not on Play.",
+   "verified": [
+    "https://github.com/ARMSX2/ARMSX1",
+    "https://github.com/ARMSX2/ARMSX1/releases/latest",
+    "https://github.com/ARMSX2/ARMSX1/releases/tag/0.7.0"
+   ]
+  },
+  {
+   "id": "armsx2",
+   "name": "ARMSX2",
+   "esde_labels": [
+    "ARMSX2"
+   ],
+   "packages": [
+    "come.nanodata.armsx2",
+    "com.armsx2",
+    "com.armsx2.nightly",
+    "come.nanodata.armsx2.debug"
+   ],
+   "systems": [
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=come.nanodata.armsx2",
+     "note": "Play listing \"ARMSX2 (PS2 Emulator)\" by ARMSX; updated Dec 10, 2026; version 3.0.3"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/ARMSX2/ARMSX2/releases/latest",
+     "note": "APK in releases (stable and nightly both supported by ES-DE)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "a15 / sdk35",
+     "file": "ARMSX2-<ver>-a15-armv8.2-sdk35.apk",
+     "pick": "Android 15+."
+    },
+    {
+     "name": "a13 / sdk33",
+     "file": "ARMSX2-<ver>-a13-armv8.2-sdk33.apk",
+     "pick": "Android 13-14."
+    },
+    {
+     "name": "a11 / sdk30",
+     "file": "ARMSX2-<ver>-a11-armv8.2-sdk30.apk",
+     "pick": "Android 11-12."
+    },
+    {
+     "name": "legacy armv8.0 / sdk26",
+     "file": "ARMSX2-<ver>-legacy-armv8.0-sdk26.apk",
+     "pick": "Older chips without ARMv8.2."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/ARMSX2/ARMSX2",
+    "version": "ARMSX2 3.0.3",
+    "tag": "3.0.3",
+    "date": "2026-12-10",
+    "assets": [
+     "ARMSX2-3.0.3-Linux-arm64.AppImage",
+     "ARMSX2-3.0.3-a11-armv8.2-sdk30.apk",
+     "ARMSX2-3.0.3-a13-armv8.2-sdk33.apk",
+     "ARMSX2-3.0.3-a15-armv8.2-sdk35.apk",
+     "ARMSX2-3.0.3-legacy-armv8.0-sdk26.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Play package is spelled \"come.nanodata.armsx2\".",
+   "verified": [
+    "https://github.com/ARMSX2/ARMSX2",
+    "https://github.com/ARMSX2/ARMSX2/releases/latest",
+    "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.3",
+    "https://play.google.com/store/apps/details?id=come.nanodata.armsx2"
+   ]
+  },
+  {
+   "id": "armsx3",
+   "name": "ARMSX3",
+   "esde_labels": [
+    "ARMSX3 Game Serial",
+    "ARMSX3 Directory or ISO"
+   ],
+   "packages": [
+    "com.armsx3"
+   ],
+   "systems": [
+    "consolearcade",
+    "ps3"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/ARMSX2/ARMSX3/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "a15 / sdk35",
+     "file": "ARMSX3-<ver>-a15-armv8.2-sdk35.apk",
+     "pick": "Android 15+."
+    },
+    {
+     "name": "a13 / sdk33",
+     "file": "ARMSX3-<ver>-a13-armv8.2-sdk33.apk",
+     "pick": "Android 13-14."
+    },
+    {
+     "name": "a11 / sdk30",
+     "file": "ARMSX3-<ver>-a11-armv8.2-sdk30.apk",
+     "pick": "Android 11-12."
+    },
+    {
+     "name": "legacy armv8.1",
+     "file": "ARMSX3-<ver>-legacy-armv8.1-sdk30.apk",
+     "pick": "Older chips."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/ARMSX2/ARMSX3",
+    "version": "ARMSX3 1.8.2",
+    "tag": "1.8.2",
+    "date": "2026-12-11",
+    "assets": [
+     "ARMSX3-1.8.2-a11-armv8.2-sdk30.apk",
+     "ARMSX3-1.8.2-a13-armv8.2-sdk33.apk",
+     "ARMSX3-1.8.2-a15-armv8.2-sdk35.apk",
+     "ARMSX3-1.8.2-legacy-armv8.1-sdk30.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "RPCS3 (PS3) port. Not on Play.",
+   "verified": [
+    "https://github.com/ARMSX2/ARMSX3",
+    "https://github.com/ARMSX2/ARMSX3/releases/latest",
+    "https://github.com/ARMSX2/ARMSX3/releases/tag/1.8.2"
+   ]
+  },
+  {
+   "id": "emucorec",
+   "name": "EmuCoreC",
+   "esde_labels": [
+    "EmuCoreC Directory or ISO"
+   ],
+   "packages": [
+    "com.sbro.emucorec"
+   ],
+   "systems": [
+    "consolearcade",
+    "ps3"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/sashkinbro/EmuCoreC/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "EmuCoreC.v<ver>.apk",
+     "pick": "Normal install."
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreC-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorec)."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/sashkinbro/EmuCoreC",
+    "version": "v0.0.6",
+    "tag": "v0.0.6",
+    "date": "2026-09-26",
+    "assets": [
+     "EmuCoreC-0.0.6-parallel-v006.apk",
+     "EmuCoreC.v0.0.6.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "PS3 emulator by sashkinbro. Not on Play (checked).",
+   "verified": [
+    "https://github.com/sashkinbro/EmuCoreC",
+    "https://github.com/sashkinbro/EmuCoreC/releases/latest",
+    "https://github.com/sashkinbro/EmuCoreC/releases/tag/v0.0.6"
+   ]
+  },
+  {
+   "id": "emucorev",
+   "name": "EmuCoreV",
+   "esde_labels": [
+    "EmuCoreV"
+   ],
+   "packages": [
+    "com.sbro.emucorev"
+   ],
+   "systems": [
+    "psvita"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.sbro.emucorev",
+     "note": "Play listing \"EmuCoreV - PS Vita Emulator\" by Oleksandr Brozhyna; updated Dec 7, 2026; version 0.3.3"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/sashkinbro/EmuCoreV/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "EmuCoreV.v<ver>.apk",
+     "pick": "Normal install."
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreV-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorev)."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/sashkinbro/EmuCoreV",
+    "version": "v0.3.3",
+    "tag": "v0.3.3",
+    "date": "2026-12-07",
+    "assets": [
+     "EmuCoreV-0.3.3-parallel-v033.apk",
+     "EmuCoreV.v0.3.3.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "PS Vita emulator by sashkinbro.",
+   "verified": [
+    "https://github.com/sashkinbro/EmuCoreV",
+    "https://github.com/sashkinbro/EmuCoreV/releases/latest",
+    "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.3",
+    "https://play.google.com/store/apps/details?id=com.sbro.emucorev"
+   ]
+  },
+  {
+   "id": "emucorex",
+   "name": "EmuCoreX",
+   "esde_labels": [
+    "EmuCoreX"
+   ],
+   "packages": [
+    "com.sbro.emucorex"
+   ],
+   "systems": [
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.sbro.emucorex",
+     "note": "Play listing \"EmuCoreX - PS2 Emulator\" by Oleksandr Brozhyna; updated Dec 5, 2026; version 0.6.4"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/sashkinbro/EmuCoreX/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "EmuCoreX.v<ver>.apk",
+     "pick": "Normal install."
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreX-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorex)."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/sashkinbro/EmuCoreX",
+    "version": "v0.6.4",
+    "tag": "v0.6.4",
+    "date": "2026-12-05",
+    "assets": [
+     "EmuCoreX-0.6.4-parallel-v064.apk",
+     "EmuCoreX.v0.6.4.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "PS2 emulator by sashkinbro.",
+   "verified": [
+    "https://github.com/sashkinbro/EmuCoreX",
+    "https://github.com/sashkinbro/EmuCoreX/releases/latest",
+    "https://github.com/sashkinbro/EmuCoreX/releases/tag/v0.6.4",
+    "https://play.google.com/store/apps/details?id=com.sbro.emucorex"
+   ]
+  },
+  {
+   "id": "dolphin",
+   "name": "Dolphin",
+   "esde_labels": [
+    "Dolphin"
+   ],
+   "packages": [
+    "org.dolphinemu.dolphinemu"
+   ],
+   "systems": [
+    "consolearcade",
+    "gc",
+    "triforce",
+    "wii"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu",
+     "note": "Play listing \"Dolphin Emulator\" by Dolphin Emulator; updated Nov 8, 2026; version 2609b"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/org.dolphinemu.dolphinemu/",
+     "note": "F-Droid main repo; version 2603a"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/dolphin-emu/dolphin",
+     "note": "Source only; no GitHub releases. Official APKs (stable + dev) are on dolphin-emu.org/download, which returned 403 to automated fetches, so not verified."
+    }
+   ],
+   "builds": [
+    {
+     "name": "stable vs dev",
+     "pick": "Play/F-Droid carry release builds; the website also offers development builds."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "Play 2609b (Nov 8, 2026); F-Droid 2603a"
+   },
+   "license": "GPL-2.0-or-later (per project; not re-checked)",
+   "verified": [
+    "https://f-droid.org/packages/org.dolphinemu.dolphinemu/",
+    "https://github.com/dolphin-emu/dolphin",
+    "https://github.com/dolphin-emu/dolphin/releases",
+    "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu"
+   ]
+  },
+  {
+   "id": "idtech4a",
+   "name": "idTech4A++",
+   "esde_labels": [
+    "idTech4A++"
+   ],
+   "packages": [
+    "com.karin.idTech4Amm"
+   ],
+   "systems": [
+    "doom",
+    "ports",
+    "quake"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/latest",
+     "note": "APK in releases"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/com.karin.idTech4Amm/",
+     "note": "F-Droid main repo; version 1.1.0harmattan72lindaiyu"
+    }
+   ],
+   "builds": [
+    {
+     "name": "arm64",
+     "file": "idTech4A++_<ver>_arm64.apk",
+     "pick": "Modern 64-bit devices."
+    },
+    {
+     "name": "universal",
+     "file": "idTech4A++_<ver>.apk",
+     "pick": "Any device (bigger)."
+    },
+    {
+     "name": "armv7",
+     "file": "idTech4A++_<ver>_armv7.apk",
+     "pick": "Old 32-bit."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/glKarin/com.n0n3m4.diii4a",
+    "version": "v73: ETQW support",
+    "tag": "v1.1.0harmattan73",
+    "date": "2026-09-30",
+    "assets": [
+     "idTech4A++_1.1.0harmattan73.apk",
+     "idTech4A++_1.1.0harmattan73_arm64.apk",
+     "idTech4A++_1.1.0harmattan73_armv7.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Not on Play.",
+   "verified": [
+    "https://f-droid.org/packages/com.karin.idTech4Amm/",
+    "https://github.com/glKarin/com.n0n3m4.diii4a",
+    "https://github.com/glKarin/com.n0n3m4.diii4a/releases/latest",
+    "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73"
+   ]
+  },
+  {
+   "id": "redream",
+   "name": "Redream",
+   "esde_labels": [
+    "Redream"
+   ],
+   "packages": [
+    "io.recompiled.redream"
+   ],
+   "systems": [
+    "dreamcast"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=io.recompiled.redream",
+     "note": "Play listing \"redream\" by Recompiled LLC; updated Aug 8, 2026; version 1.2.12. free; Premium unlocked in-app"
+    },
+    {
+     "kind": "site",
+     "url": "https://redream.io/download",
+     "note": "Official download page (fetched; no Android APK link in page HTML, offers Premium upgrade)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "free / Premium",
+     "pick": "Same app; Premium is an in-app upgrade."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.2.12",
+    "date": "Aug 8, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=io.recompiled.redream",
+    "https://redream.io/download"
+   ]
+  },
+  {
+   "id": "gamenative",
+   "name": "GameNative",
+   "esde_labels": [
+    "GameNative",
+    "GameNative Steam",
+    "GameNative Epic",
+    "GameNative GOG",
+    "GameNative Amazon",
+    "GameNative Custom Game"
+   ],
+   "packages": [
+    "app.gamenative"
+   ],
+   "systems": [
+    "epic",
+    "steam",
+    "windows"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=app.gamenative",
+     "note": "Play listing \"GameNative\" by GameNative; updated Dec 7, 2026; version 1.4.2"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/utkarshdalal/GameNative/releases/latest",
+     "note": "APK in releases"
+    },
+    {
+     "kind": "site",
+     "url": "https://gamenative.app/",
+     "note": "Official site; direct APK link downloads.gamenative.app/releases/<ver>/gamenative-v<ver>.apk plus GitHub and Play links"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "gamenative-v<ver>.apk",
+     "pick": "Phones/handhelds."
+    },
+    {
+     "name": "legacy-xr",
+     "file": "gamenative-v<ver>-legacy-xr.apk",
+     "pick": "XR headsets / legacy devices only."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/utkarshdalal/GameNative",
+    "version": "v1.4.2",
+    "tag": "v1.4.2",
+    "date": "2026-12-07",
+    "assets": [
+     "gamenative-v1.4.2-legacy-xr.apk",
+     "gamenative-v1.4.2.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Now on Google Play (ES-DE docs still say GitHub only).",
+   "verified": [
+    "https://gamenative.app/",
+    "https://github.com/utkarshdalal/GameNative",
+    "https://github.com/utkarshdalal/GameNative/releases/latest",
+    "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2",
+    "https://play.google.com/store/apps/details?id=app.gamenative"
+   ]
+  },
+  {
+   "id": "winnative",
+   "name": "WinNative",
+   "esde_labels": [
+    "WinNative"
+   ],
+   "packages": [
+    "com.winnative.cmod"
+   ],
+   "systems": [
+    "epic",
+    "pcarcade",
+    "steam",
+    "type-x",
+    "windows"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/WinNative-Emu/WinNative/releases/latest",
+     "note": "APK releases; repository is ARCHIVED (read-only)"
+    },
+    {
+     "kind": "discord",
+     "url": "https://discord.gg/uhTkvGfakU",
+     "note": "Discord invite from the repo README (not fetched)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Standard",
+     "file": "WinNative-<ver>-Standard-signed.apk",
+     "pick": "Default (com.winnative.cmod)."
+    },
+    {
+     "name": "Ludashi / Antutu / Pubg",
+     "file": "WinNative-<ver>-<Spoof>-signed.apk",
+     "pick": "Spoof builds that trigger max-performance modes on some phones."
+    }
+   ],
+   "status": "discontinued",
+   "latest": {
+    "repo": "https://github.com/WinNative-Emu/WinNative",
+    "version": "v0.8.0-beta",
+    "tag": "v0.8.0-beta",
+    "date": "2026-10-12",
+    "assets": [
+     "WinNative-v0.8.0-beta-Antutu-signed.apk",
+     "WinNative-v0.8.0-beta-Ludashi-signed.apk",
+     "WinNative-v0.8.0-beta-Pubg-signed.apk",
+     "WinNative-v0.8.0-beta-Standard-signed.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "GitHub repo archived after v0.8.0-beta (2026-10-12); README gives no new home. Status \"discontinued\" is inferred from the archive flag. ES-DE also lists benchmark/game-spoof package names (com.antutu.ABenchMark, com.ludashi.benchmark, com.tencent.ig, etc.) for variant APKs that pretend to be another app so the phone unlocks max GPU clocks; those are not separate apps.",
+   "verified": [
+    "https://github.com/WinNative-Emu/WinNative",
+    "https://github.com/WinNative-Emu/WinNative/releases/latest",
+    "https://github.com/WinNative-Emu/WinNative/releases/tag/v0.8.0-beta"
+   ]
+  },
+  {
+   "id": "nesoid",
+   "name": "Nesoid",
+   "esde_labels": [
+    "Nesoid"
+   ],
+   "packages": [
+    "com.androidemu.nes"
+   ],
+   "systems": [
+    "famicom",
+    "fds",
+    "nes"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/proninyaroslav/nesoid/releases/latest",
+     "note": "Maintained fork of the original SourceForge Nesoid"
+    }
+   ],
+   "builds": [
+    {
+     "name": "armeabi-v7a",
+     "file": "Nesoid-<ver>-armeabi-v7a.apk",
+     "pick": "Only APK (32-bit); fails on 64-bit-only devices."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/proninyaroslav/nesoid",
+    "version": "2.5-4",
+    "tag": "2.5-4",
+    "date": "2025-01-23",
+    "assets": [
+     "Nesoid-2.5-4-armeabi-v7a.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "Not on Play. Last release Jan 2025.",
+   "verified": [
+    "https://github.com/proninyaroslav/nesoid",
+    "https://github.com/proninyaroslav/nesoid/releases/latest",
+    "https://github.com/proninyaroslav/nesoid/releases/tag/2.5-4"
+   ]
+  },
+  {
+   "id": "ruffle",
+   "name": "Ruffle",
+   "esde_labels": [
+    "Ruffle"
+   ],
+   "packages": [
+    "rs.ruffle"
+   ],
+   "systems": [
+    "flash"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/ruffle-rs/ruffle-android/releases",
+     "note": "Weekly builds published as GitHub pre-releases (no /releases/latest)"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/rs.ruffle/",
+     "note": "F-Droid main repo; version 0.261130"
+    }
+   ],
+   "builds": [
+    {
+     "name": "arm64",
+     "file": "app-arm64-v8a-release.apk",
+     "pick": "Typical modern device."
+    },
+    {
+     "name": "universal",
+     "file": "app-universal-release.apk",
+     "pick": "If unsure."
+    },
+    {
+     "name": "armeabi-v7a / x86 / x86_64",
+     "file": "app-<abi>-release.apk",
+     "pick": "Other CPUs."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/ruffle-rs/ruffle-android",
+    "tag": "0.261207",
+    "date": "2026-12-07",
+    "note": "newest tag on releases page (marked pre-release; /releases/latest has none)",
+    "assets": [
+     "app-arm64-v8a-release.apk",
+     "app-armeabi-v7a-release.apk",
+     "app-universal-release.apk",
+     "app-x86-release.apk",
+     "app-x86_64-release.apk"
+    ]
+   },
+   "license": "MIT OR Apache-2.0 (per project; GitHub shows NOASSERTION)",
+   "notes": "ES-DE link torokati44/ruffle-android now redirects to ruffle-rs/ruffle-android. Not on Play.",
+   "verified": [
+    "https://f-droid.org/packages/rs.ruffle/",
+    "https://github.com/ruffle-rs/ruffle-android",
+    "https://github.com/ruffle-rs/ruffle-android/releases"
+   ]
+  },
+  {
+   "id": "swf-player",
+   "name": "SWF Player",
+   "esde_labels": [
+    "SWF Player"
+   ],
+   "packages": [
+    "com.issess.flashplayer",
+    "com.issess.flashplayerpro"
+   ],
+   "systems": [
+    "flash"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.issess.flashplayer",
+     "note": "Play listing \"SWF Player - Flash File Viewer\" by issess.net; updated Aug 26, 2024; version 1.90 free (build 507). free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.issess.flashplayerpro",
+     "note": "Play listing \"SWF Player Pro\" by issess.net; updated Apr 10, 2024; version 1.88 pro (build 505). Pro (paid)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "free",
+     "package": "com.issess.flashplayer"
+    },
+    {
+     "name": "Pro",
+     "package": "com.issess.flashplayerpro"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.90 free (build 507)",
+    "date": "Aug 26, 2024"
+   },
+   "license": "proprietary",
+   "notes": "Play only; last updated 2024.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.issess.flashplayer",
+    "https://play.google.com/store/apps/details?id=com.issess.flashplayerpro"
+   ]
+  },
+  {
+   "id": "pizza-boy-gba",
+   "name": "Pizza Boy GBA (Pizza Boy A)",
+   "esde_labels": [
+    "Pizza Boy GBA"
+   ],
+   "packages": [
+    "it.dbtecno.pizzaboygbapro",
+    "it.dbtecno.pizzaboygba"
+   ],
+   "systems": [
+    "gba"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
+     "note": "Play listing \"Pizza Boy A: GBA Emulator\" by Pizza Emulators; updated Nov 16, 2026; version 2.3.28. Basic/free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro",
+     "note": "Play listing \"Pizza Boy A Pro: GBA Emulator\" by Pizza Emulators; updated Dec 3, 2026. Pro (paid)"
+    },
+    {
+     "kind": "site",
+     "url": "https://pizzaemulators.com/",
+     "note": "Developer site (fetched)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Basic",
+     "package": "it.dbtecno.pizzaboygba"
+    },
+    {
+     "name": "Pro",
+     "package": "it.dbtecno.pizzaboygbapro"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Dec 3, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://pizzaemulators.com/",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro"
+   ]
+  },
+  {
+   "id": "pizza-boy-gbc",
+   "name": "Pizza Boy GBC (Pizza Boy C)",
+   "esde_labels": [
+    "Pizza Boy GBC"
+   ],
+   "packages": [
+    "it.dbtecno.pizzaboypro",
+    "it.dbtecno.pizzaboy"
+   ],
+   "systems": [
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy",
+     "note": "Play listing \"Pizza Boy C: GBC Emulator\" by Pizza Emulators; updated Nov 16, 2026; version 4.1.18. Basic/free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro",
+     "note": "Play listing \"Pizza Boy C Pro: GBC Emulator\" by Pizza Emulators; updated Dec 10, 2026; version 7.4.25. Pro (paid)"
+    },
+    {
+     "kind": "site",
+     "url": "https://pizzaemulators.com/",
+     "note": "Developer site (fetched)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Basic",
+     "package": "it.dbtecno.pizzaboy"
+    },
+    {
+     "name": "Pro",
+     "package": "it.dbtecno.pizzaboypro"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "7.4.25",
+    "date": "Dec 10, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://pizzaemulators.com/",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro"
+   ]
+  },
+  {
+   "id": "pizza-boy-sc",
+   "name": "Pizza Boy SC",
+   "esde_labels": [
+    "Pizza Boy SC"
+   ],
+   "packages": [
+    "it.dbtecno.pizzaboyscpro",
+    "it.dbtecno.pizzaboyscbasic"
+   ],
+   "systems": [
+    "gamegear",
+    "genesis",
+    "mark3",
+    "mastersystem",
+    "megacd",
+    "megacdjp",
+    "megadrive",
+    "megadrivejp",
+    "segacd"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic",
+     "note": "Play listing \"Pizza Boy SC Basic Emulator\" by Pizza Emulators; updated Dec 9, 2026; version 1.2.21. Basic/free"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro",
+     "note": "Play listing \"Pizza Boy SC Pro Genesis Emu\" by Pizza Emulators; updated Dec 8, 2026; version 1.4.43. Pro (paid)"
+    },
+    {
+     "kind": "site",
+     "url": "https://pizzaemulators.com/",
+     "note": "Developer site (fetched)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Basic",
+     "package": "it.dbtecno.pizzaboyscbasic"
+    },
+    {
+     "name": "Pro",
+     "package": "it.dbtecno.pizzaboyscpro"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "1.4.43",
+    "date": "Dec 8, 2026"
+   },
+   "license": "proprietary",
+   "notes": "Sega Genesis/Master System/Game Gear/Sega CD.",
+   "verified": [
+    "https://pizzaemulators.com/",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic",
+    "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro"
+   ]
+  },
+  {
+   "id": "skyemu",
+   "name": "SkyEmu",
+   "esde_labels": [
+    "SkyEmu"
+   ],
+   "packages": [
+    "com.sky.SkyEmu"
+   ],
+   "systems": [
+    "gb",
+    "gba",
+    "gbc",
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/skylersaleh/SkyEmu/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Android",
+     "file": "SkyEmu-v<ver>-Android.apk",
+     "pick": "Single APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/skylersaleh/SkyEmu",
+    "version": "SkyEmu v5",
+    "tag": "v5",
+    "date": "2026-02-12",
+    "assets": [
+     "SkyEmu-v5-Android.apk",
+     "SkyEmu-v5-FreeBSD.zip",
+     "SkyEmu-v5-Linux.zip",
+     "SkyEmu-v5-Windows.exe",
+     "SkyEmu-v5-iOS.ipa",
+     "SkyEmu-v5-macOS.dmg"
+    ]
+   },
+   "license": "MIT",
+   "notes": "Not on Play.",
+   "verified": [
+    "https://github.com/skylersaleh/SkyEmu",
+    "https://github.com/skylersaleh/SkyEmu/releases/latest",
+    "https://github.com/skylersaleh/SkyEmu/releases/tag/v5"
+   ]
+  },
+  {
+   "id": "my-boy",
+   "name": "My Boy!",
+   "esde_labels": [
+    "My Boy!"
+   ],
+   "packages": [
+    "com.fastemulator.gba"
+   ],
+   "systems": [
+    "gba"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
+     "note": "Play listing \"My Boy! - GBA Emulator\" by Pixel Respawn LLC; updated Aug 28, 2026; version 2.1.1. paid"
+    }
+   ],
+   "builds": [
+    {
+     "name": "paid",
+     "pick": "ES-DE: the old free Lite version does not run on modern devices."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.1.1",
+    "date": "Aug 28, 2026"
+   },
+   "license": "proprietary",
+   "notes": "Publisher now shown as \"Pixel Respawn LLC\" on Play.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.fastemulator.gba"
+   ]
+  },
+  {
+   "id": "my-oldboy",
+   "name": "My OldBoy!",
+   "esde_labels": [
+    "My OldBoy!"
+   ],
+   "packages": [
+    "com.fastemulator.gbc"
+   ],
+   "systems": [
+    "gb",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.fastemulator.gbc",
+     "note": "Play listing \"My OldBoy! - GBC Emulator\" by Pixel Respawn LLC; updated Aug 28, 2026; version 2.0.3. paid"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "2.0.3",
+    "date": "Aug 28, 2026"
+   },
+   "license": "proprietary",
+   "notes": "Publisher now shown as \"Pixel Respawn LLC\" on Play.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.fastemulator.gbc"
+   ]
+  },
+  {
+   "id": "linkboy",
+   "name": "Linkboy",
+   "esde_labels": [
+    "Linkboy"
+   ],
+   "packages": [
+    "com.pixelrespawn.linkboy"
+   ],
+   "systems": [
+    "gb",
+    "gba",
+    "gbc"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy",
+     "note": "Play listing \"Linkboy\" by Pixel Respawn LLC; updated Dec 6, 2026; version 4.2.1"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "4.2.1",
+    "date": "Dec 6, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy"
+   ]
+  },
+  {
+   "id": "noods",
+   "name": "NooDS",
+   "esde_labels": [
+    "NooDS"
+   ],
+   "packages": [
+    "com.hydra.noods"
+   ],
+   "systems": [
+    "gba",
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Hydr8gon/NooDS/releases/latest",
+     "note": "Rolling release tag \"release\"; Android build is noods-android.zip (APK inside). ES-DE: use this; the Play build cannot be launched from frontends."
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.hydra.noods",
+     "note": "Play listing \"NooDS Emulator\" by Hydr8gon; updated Aug 9, 2026. ES-DE says this version does not support launching games from a frontend"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub rolling",
+     "file": "noods-android.zip",
+     "pick": "Unzip to get the APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/Hydr8gon/NooDS",
+    "version": "Rolling Release",
+    "tag": "release",
+    "date": "2026-08-09",
+    "assets": [
+     "noods-android.zip",
+     "noods-ios.zip",
+     "noods-linux.zip",
+     "noods-mac.zip",
+     "noods-switch.zip",
+     "noods-vita.zip",
+     "noods-wiiu.zip",
+     "noods-windows.zip"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/Hydr8gon/NooDS",
+    "https://github.com/Hydr8gon/NooDS/releases/latest",
+    "https://github.com/Hydr8gon/NooDS/releases/tag/release",
+    "https://play.google.com/store/apps/details?id=com.hydra.noods"
+   ]
+  },
+  {
+   "id": "j2me-loader",
+   "name": "J2ME Loader",
+   "esde_labels": [
+    "J2ME Loader"
+   ],
+   "packages": [
+    "ru.playsoftware.j2meloader"
+   ],
+   "systems": [
+    "j2me"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=ru.playsoftware.j2meloader",
+     "note": "Play listing \"J2ME Loader\" by Play Software; updated Nov 28, 2026; version 1.9.1-play"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/ru.playsoftware.j2meloader/",
+     "note": "F-Droid main repo; version 1.9.1"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/nikita36078/J2ME-Loader/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub",
+     "file": "J2ME_Loader-<ver>-open-release.apk",
+     "pick": "Single APK (\"open\" = FOSS flavour; Play shows <ver>-play)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/nikita36078/J2ME-Loader",
+    "version": "1.9.1",
+    "tag": "1.9.1",
+    "date": "2026-11-29",
+    "assets": [
+     "J2ME_Loader-1.9.1-open-release.apk"
+    ]
+   },
+   "license": "Apache-2.0",
+   "verified": [
+    "https://f-droid.org/packages/ru.playsoftware.j2meloader/",
+    "https://github.com/nikita36078/J2ME-Loader",
+    "https://github.com/nikita36078/J2ME-Loader/releases/latest",
+    "https://github.com/nikita36078/J2ME-Loader/releases/tag/1.9.1",
+    "https://play.google.com/store/apps/details?id=ru.playsoftware.j2meloader"
+   ]
+  },
+  {
+   "id": "jl-mod",
+   "name": "JL-Mod",
+   "esde_labels": [
+    "JL-Mod"
+   ],
+   "packages": [
+    "ru.woesss.j2meloader"
+   ],
+   "systems": [
+    "j2me"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/woesss/JL-Mod/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "arm64",
+     "file": "JL-Mod_<ver>-arm64-v8a.apk",
+     "pick": "Typical modern device."
+    },
+    {
+     "name": "universal",
+     "file": "JL-Mod_<ver>-universal.apk",
+     "pick": "If unsure."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/woesss/JL-Mod",
+    "version": "0.87.1",
+    "tag": "0.87.1",
+    "date": "2024-07-06",
+    "assets": [
+     "JL-Mod_0.87.1-arm64-v8a.apk",
+     "JL-Mod_0.87.1-armeabi-v7a.apk",
+     "JL-Mod_0.87.1-universal.apk",
+     "JL-Mod_0.87.1-x86.apk",
+     "JL-Mod_0.87.1-x86_64.apk",
+     "symbols.zip"
+    ]
+   },
+   "license": "Apache-2.0",
+   "notes": "J2ME Loader fork. Last release July 2024. Not on Play.",
+   "verified": [
+    "https://github.com/woesss/JL-Mod",
+    "https://github.com/woesss/JL-Mod/releases/latest",
+    "https://github.com/woesss/JL-Mod/releases/tag/0.87.1"
+   ]
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "esde_labels": [
+    "Azahar"
+   ],
+   "packages": [
+    "org.azahar_emu.azahar",
+    "io.github.lime3ds.android"
+   ],
+   "systems": [
+    "n3ds"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=io.github.lime3ds.android",
+     "note": "Play listing \"Azahar Emulator\" by Azahar Emulator Developers; updated Nov 29, 2026; version 2127.1-googleplay. Azahar keeps the old Lime3DS package name on Play"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/azahar-emu/azahar/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "vanilla",
+     "file": "azahar-android-vanilla-<ver>.apk",
+     "pick": "Sideload; package org.azahar_emu.azahar. Typical choice from GitHub."
+    },
+    {
+     "name": "googleplay",
+     "file": "azahar-android-googleplay-<ver>.apk",
+     "pick": "Same build as Play (package io.github.lime3ds.android); pick to update a Play/Lime3DS install."
+    },
+    {
+     "name": ".aab files",
+     "pick": "Not installable directly; ignore."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/azahar-emu/azahar",
+    "version": "Azahar 2127.1",
+    "tag": "2127.1",
+    "date": "2026-11-29",
+    "assets": [
+     "azahar-android-googleplay-2127.1.aab",
+     "azahar-android-googleplay-2127.1.apk",
+     "azahar-android-vanilla-2127.1.aab",
+     "azahar-android-vanilla-2127.1.apk",
+     "azahar-libretro-android-arm64-v8a-2127.1.zip",
+     "azahar-libretro-ios-arm64-2127.1.zip",
+     "azahar-libretro-linux-x86_64-2127.1.zip",
+     "azahar-libretro-macos-arm64-2127.1.zip",
+     "azahar-libretro-macos-x86_64-2127.1.zip",
+     "azahar-libretro-tvos-arm64-2127.1.zip",
+     "azahar-libretro-windows-x86_64-2127.1.zip",
+     "azahar-macos-arm64-2127.1.zip",
+     "azahar-macos-universal-2127.1.zip",
+     "azahar-macos-x86_64-2127.1.zip"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Successor of Citra/Lime3DS/Mandarine (merged projects).",
+   "verified": [
+    "https://github.com/azahar-emu/azahar",
+    "https://github.com/azahar-emu/azahar/releases/latest",
+    "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
+    "https://play.google.com/store/apps/details?id=io.github.lime3ds.android"
+   ]
+  },
+  {
+   "id": "azaharplus",
+   "name": "AzaharPlus",
+   "esde_labels": [
+    "AzaharPlus"
+   ],
+   "packages": [
+    "io.github.azaharplus.android"
+   ],
+   "systems": [
+    "n3ds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/AzaharPlus/AzaharPlus/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "coexists_with_azahar",
+     "file": "azaharplus-<ver>-android_coexists_with_azahar.apk",
+     "pick": "ES-DE requires this one (package io.github.azaharplus.android)."
+    },
+    {
+     "name": "replaces_azahar",
+     "file": "azaharplus-<ver>-android_replaces_azahar.apk",
+     "pick": "Installs over Azahar instead; ES-DE then sees it as Azahar."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/AzaharPlus/AzaharPlus",
+    "version": "AzaharPlus 2127.1-A",
+    "tag": "AZAHAR_PLUS_2127_1_A",
+    "date": "2026-12-04",
+    "assets": [
+     "azaharplus-2127.1-A-android_coexists_with_azahar.apk",
+     "azaharplus-2127.1-A-android_replaces_azahar.apk",
+     "azaharplus-2127.1-A-linux.AppImage",
+     "azaharplus-2127.1-A-unified-source.tar.xz",
+     "azaharplus-2127.1-A-windows.zip"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/AzaharPlus/AzaharPlus",
+    "https://github.com/AzaharPlus/AzaharPlus/releases/latest",
+    "https://github.com/AzaharPlus/AzaharPlus/releases/tag/AZAHAR_PLUS_2127_1_A"
+   ]
+  },
+  {
+   "id": "citra-mmj",
+   "name": "Citra MMJ",
+   "esde_labels": [
+    "Citra MMJ"
+   ],
+   "packages": [
+    "org.citra.emu"
+   ],
+   "systems": [
+    "n3ds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/weihuoya/citra/releases/latest",
+     "note": "APK in releases; ES-DE also recommends this as the Citra replacement"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "Citra_MMJ_<date>.apk",
+     "pick": "Default."
+    },
+    {
+     "name": "StorageAccess",
+     "file": "Citra_MMJ_<date>_StorageAccess.apk",
+     "pick": "Variant using Android storage-access permissions."
+    },
+    {
+     "name": "Antutu",
+     "file": "Citra_MMJ_<date>_Antutu.apk",
+     "pick": "Benchmark-spoof variant (package com.antutu.ABenchMark)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/weihuoya/citra",
+    "version": "Citra for Android",
+    "tag": "20251112",
+    "date": "2025-11-12",
+    "assets": [
+     "Citra_MMJ_20251112.apk",
+     "Citra_MMJ_20251112_Antutu.apk",
+     "Citra_MMJ_20251112_StorageAccess.apk",
+     "Citra_MMJ_20251112_StorageAccess_Antutu.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "verified": [
+    "https://github.com/weihuoya/citra",
+    "https://github.com/weihuoya/citra/releases/latest",
+    "https://github.com/weihuoya/citra/releases/tag/20251112"
+   ]
+  },
+  {
+   "id": "lime3ds",
+   "name": "Lime3DS",
+   "esde_labels": [
+    "Lime3DS"
+   ],
+   "packages": [
+    "io.github.lime3ds.android"
+   ],
+   "systems": [
+    "n3ds"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=io.github.lime3ds.android",
+     "note": "Play listing \"Azahar Emulator\" by Azahar Emulator Developers; updated Nov 29, 2026; version 2127.1-googleplay. This package now belongs to Azahar"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/azahar-emu/azahar/releases/latest",
+     "note": "Lime3DS/Lime3DS now redirects to azahar-emu/azahar"
+    }
+   ],
+   "builds": [],
+   "status": "discontinued",
+   "license": "GPL-2.0-or-later",
+   "notes": "MOVED: Lime3DS merged into Azahar. Installing Azahar from Play (same package io.github.lime3ds.android) replaces it. Point users to the azahar entry.",
+   "verified": [
+    "https://github.com/azahar-emu/azahar",
+    "https://github.com/azahar-emu/azahar/releases/latest",
+    "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
+    "https://play.google.com/store/apps/details?id=io.github.lime3ds.android"
+   ]
+  },
+  {
+   "id": "panda3ds",
+   "name": "Panda3DS (Pandroid)",
+   "esde_labels": [
+    "Panda3DS"
+   ],
+   "packages": [
+    "com.panda3ds.pandroid"
+   ],
+   "systems": [
+    "n3ds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/wheremyfoodat/Panda3DS/releases/latest",
+     "note": "Release v0.9 has android-arm64.zip (APK inside)"
+    },
+    {
+     "kind": "site",
+     "url": "https://panda3ds.com/",
+     "note": "Project site (fetched)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "android-arm64",
+     "file": "android-arm64.zip",
+     "pick": "Unzip to get the APK."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/wheremyfoodat/Panda3DS",
+    "version": "Panda3DS Christmas 2024 edition",
+    "tag": "v0.9",
+    "date": "2024-12-25",
+    "assets": [
+     "Linux-Qt.zip",
+     "Linux-SDL.zip",
+     "MacOS-Qt.zip",
+     "MacOS-SDL.zip",
+     "Windows-Qt.zip",
+     "Windows-SDL.zip",
+     "android-arm64.zip"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Last tagged release Dec 2024; early development. Not on Play.",
+   "verified": [
+    "https://github.com/wheremyfoodat/Panda3DS",
+    "https://github.com/wheremyfoodat/Panda3DS/releases/latest",
+    "https://github.com/wheremyfoodat/Panda3DS/releases/tag/v0.9",
+    "https://panda3ds.com/"
+   ]
+  },
+  {
+   "id": "m64plus-fz",
+   "name": "M64Plus FZ",
+   "esde_labels": [
+    "M64Plus FZ"
+   ],
+   "packages": [
+    "org.mupen64plusae.v3.fzurita.pro",
+    "org.mupen64plusae.v3.fzurita",
+    "org.mupen64plusae.v3.fzurita.amazon"
+   ],
+   "systems": [
+    "n64",
+    "n64dd"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+     "note": "Play listing \"M64Plus FZ Emulator\" by Francisco Zurita; updated Apr 1, 2024. free, ads"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita.pro",
+     "note": "Play listing \"M64Plus FZ Pro Emulator\" by Francisco Zurita; updated Feb 29, 2024; version 3.0.332 (beta)-pro. Pro (paid); ES-DE recommends it to avoid ads"
+    }
+   ],
+   "builds": [
+    {
+     "name": "free",
+     "package": "org.mupen64plusae.v3.fzurita"
+    },
+    {
+     "name": "Pro",
+     "package": "org.mupen64plusae.v3.fzurita.pro"
+    },
+    {
+     "name": "Amazon",
+     "package": "org.mupen64plusae.v3.fzurita.amazon",
+     "pick": "Amazon Appstore build (not verified)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "date": "Apr 1, 2024",
+    "note": "Play listings last updated Feb/Apr 2024"
+   },
+   "license": "GPL-3.0 (Mupen64Plus AE fork)",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+    "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita.pro"
+   ]
+  },
+  {
+   "id": "mupen64plus-ae",
+   "name": "Mupen64Plus AE",
+   "esde_labels": [
+    "Mupen64Plus AE"
+   ],
+   "packages": [
+    "org.mupen64plusae.v3.alpha"
+   ],
+   "systems": [
+    "n64",
+    "n64dd"
+   ],
+   "sources": [
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/org.mupen64plusae.v3.alpha/",
+     "note": "F-Droid main repo; version 3.0.246"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/mupen64plus-ae/mupen64plus-ae/actions",
+     "note": "Builds as GitHub Actions artifacts (GitHub login needed). Releases page only has a 2014 tag."
+    }
+   ],
+   "builds": [
+    {
+     "name": "F-Droid",
+     "pick": "Easiest."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "F-Droid 3.0.246"
+   },
+   "license": "GPL-3.0",
+   "notes": "Not on Play (checked).",
+   "verified": [
+    "https://f-droid.org/packages/org.mupen64plusae.v3.alpha/",
+    "https://github.com/mupen64plus-ae/mupen64plus-ae",
+    "https://github.com/mupen64plus-ae/mupen64plus-ae/actions",
+    "https://github.com/mupen64plus-ae/mupen64plus-ae/releases/tag/2.4.4"
+   ]
+  },
+  {
+   "id": "melonds",
+   "name": "melonDS",
+   "esde_labels": [
+    "melonDS",
+    "melonDS Nightly"
+   ],
+   "packages": [
+    "me.magnum.melonds",
+    "me.magnum.melonds.nightly"
+   ],
+   "systems": [
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/rafaelvcaetano/melonDS-android/releases/latest",
+     "note": "APK in releases; plus a rolling \"nightly-release\" tag"
+    }
+   ],
+   "builds": [
+    {
+     "name": "stable",
+     "file": "app-gitHub-prod-release.apk",
+     "pick": "Normal install (me.magnum.melonds)."
+    },
+    {
+     "name": "nightly",
+     "file": "app-gitHub-nightly-release.apk (tag nightly-release)",
+     "url": "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release",
+     "pick": "Installs alongside stable (me.magnum.melonds.nightly per ES-DE)."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/rafaelvcaetano/melonDS-android",
+    "version": "2.0.1",
+    "tag": "2.0.1",
+    "date": "2026-05-06",
+    "assets": [
+     "app-gitHub-prod-release.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Play listing me.magnum.melonds returned 404 (US and GB, 2026-12-11) although ES-DE docs still link it; appears removed from Play.",
+   "verified": [
+    "https://github.com/rafaelvcaetano/melonDS-android",
+    "https://github.com/rafaelvcaetano/melonDS-android/releases/latest",
+    "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/2.0.1",
+    "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release"
+   ]
+  },
+  {
+   "id": "watermelonds",
+   "name": "WatermelonDS",
+   "esde_labels": [
+    "WatermelonDS"
+   ],
+   "packages": [
+    "me.magnum.melondualds"
+   ],
+   "systems": [
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/SapphireRhodonite/WatermelonDS/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "WatermelonDS-<ver>.apk"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/SapphireRhodonite/WatermelonDS",
+    "version": "WatermelonDS 0.8.0 Is Finally Here! Local Multiplayer, Graphics Fixes, and Foldable Support",
+    "tag": "0.8.0",
+    "date": "2026-11-27",
+    "assets": [
+     "WatermelonDS-0.8.0.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "melonDS fork. ES-DE melonDS rule also matches this package.",
+   "verified": [
+    "https://github.com/SapphireRhodonite/WatermelonDS",
+    "https://github.com/SapphireRhodonite/WatermelonDS/releases/latest",
+    "https://github.com/SapphireRhodonite/WatermelonDS/releases/tag/0.8.0"
+   ]
+  },
+  {
+   "id": "seedlessds",
+   "name": "SeedlessDS",
+   "esde_labels": [
+    "SeedlessDS"
+   ],
+   "packages": [
+    "com.seedlessds.app"
+   ],
+   "systems": [
+    "nds"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/SapphireRhodonite/SeedlessDS/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "SeedlessDS-<ver>-release.apk"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/SapphireRhodonite/SeedlessDS",
+    "version": "SeedlessDS 1.0.3 Is Out! Local Multiplayer, Graphics Fixes, and Foldable Support",
+    "tag": "1.0.3",
+    "date": "2026-11-27",
+    "assets": [
+     "SeedlessDS-1.0.3-release.apk"
+    ]
+   },
+   "license": "GPL-3.0",
+   "verified": [
+    "https://github.com/SapphireRhodonite/SeedlessDS",
+    "https://github.com/SapphireRhodonite/SeedlessDS/releases/latest",
+    "https://github.com/SapphireRhodonite/SeedlessDS/releases/tag/1.0.3"
+   ]
+  },
+  {
+   "id": "eka2l1",
+   "name": "EKA2L1",
+   "esde_labels": [
+    "EKA2L1"
+   ],
+   "packages": [
+    "com.github.eka2l1"
+   ],
+   "systems": [
+    "ngage",
+    "symbian"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.github.eka2l1",
+     "note": "Play listing \"EKA2L1\" by Play Software; updated Mar 3, 2024; version 0.1.0. Play build last updated Mar 2024"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/EKA2L1/EKA2L1/releases/latest",
+     "note": "Rolling CI release tag \"continous\" (sic)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub CI",
+     "file": "EKA2L1-Android.apk",
+     "pick": "Single APK."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/EKA2L1/EKA2L1",
+    "version": "Automatic CI builds",
+    "tag": "continous",
+    "date": "2024-04-10",
+    "assets": [
+     "EKA2L1-Android.apk",
+     "EKA2L1-Linux-x86_64.AppImage",
+     "EKA2L1-MacOS-arm64.dmg",
+     "EKA2L1-Windows-x86_64.zip",
+     "EKA2L1-iOS-unsigned.ipa"
+    ]
+   },
+   "license": "GPL-3.0",
+   "notes": "Repo still active (pushed Dec 2026) but the published CI release is from Apr 2024.",
+   "verified": [
+    "https://github.com/EKA2L1/EKA2L1",
+    "https://github.com/EKA2L1/EKA2L1/releases/latest",
+    "https://github.com/EKA2L1/EKA2L1/releases/tag/continous",
+    "https://play.google.com/store/apps/details?id=com.github.eka2l1"
+   ]
+  },
+  {
+   "id": "openbor",
+   "name": "OpenBOR",
+   "esde_labels": [
+    "OpenBOR"
+   ],
+   "packages": [
+    "org.openbor.engine"
+   ],
+   "systems": [
+    "openbor"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/DCurrent/openbor/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Android",
+     "file": "OpenBOR-Android.v<ver>.Build.<n>.apk",
+     "pick": "ES-DE notes v3.0 Build 6391 works well; latest is 4.0 Build 7533."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/DCurrent/openbor",
+    "version": "OpenBOR 4.0 Build 7533",
+    "tag": "v7533",
+    "date": "2024-01-01",
+    "assets": [
+     "OpenBOR-Android.v4.0.Build.7533.apk",
+     "OpenBOR-Linux-x64-v4.0.Build.7533.AppImage",
+     "OpenBOR-Linux-x86-v4.0.Build.7533.AppImage",
+     "OpenBOR.v4.0.Build.7533.rar"
+    ]
+   },
+   "license": "BSD-3-Clause",
+   "verified": [
+    "https://github.com/DCurrent/openbor",
+    "https://github.com/DCurrent/openbor/releases/latest",
+    "https://github.com/DCurrent/openbor/releases/tag/v7533"
+   ]
+  },
+  {
+   "id": "winlator-cmod",
+   "name": "Winlator Cmod",
+   "esde_labels": [
+    "Winlator Cmod",
+    "Winlator Cmod Glibc",
+    "Winlator Cmod PRoot"
+   ],
+   "packages": [
+    "com.winlator.cmod",
+    "com.winlator",
+    "com.cmodded.winlator",
+    "com.winlator.vanilla"
+   ],
+   "systems": [
+    "pcarcade",
+    "type-x",
+    "windows"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/coffincolors/winlator/releases",
+     "note": "All variants are on this releases page; /releases/latest is \"Winlator Cmod v13.1.1\" (Bionic). Glibc and PRoot builds are older tagged releases."
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/StevenMXZ/Winlator-Ludashi/releases/latest",
+     "note": "Winlator-Ludashi: continuation of Cmod Bionic, accepted by ES-DE Winlator Cmod entry"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Cmod (Bionic) - default",
+     "package": "com.winlator.cmod",
+     "file": "Winlator-Cmod-v13.1.1.apk (tag cmod_v13.1, 2025-08-07)",
+     "pick": "Default ES-DE entry."
+    },
+    {
+     "name": "Cmod Glibc",
+     "package": "com.winlator",
+     "file": "Winlator_7.1.3x_Cmod_GLIBC_v11R2.apk (tag Winlator-7.1.3x-Cmod-GLIBC-v11R2, 2024-10-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod Glibc\"."
+    },
+    {
+     "name": "Cmod PRoot",
+     "package": "com.cmodded.winlator",
+     "file": "Winlator-7.1.3b-Cmod-PROOT-v9fix1-release.apk (2024-09-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod PRoot\"."
+    },
+    {
+     "name": "Winlator-Ludashi",
+     "file": "bionic-ludashi.apk, bionic-vanilla.apk, redmagic-build.apk",
+     "pick": "bionic-vanilla = com.winlator.vanilla; ludashi = performance-spoof package; redmagic for RedMagic phones."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "cmod": {
+     "repo": "https://github.com/coffincolors/winlator",
+     "version": "Winlator Cmod v13.1.1",
+     "tag": "cmod_v13.1",
+     "date": "2025-08-07",
+     "assets": [
+      "Winlator-Cmod-v13.1.1.apk",
+      "cmod-hotfix-checklist-08-07-2025.png"
+     ]
+    },
+    "ludashi": {
+     "repo": "https://github.com/StevenMXZ/Winlator-Ludashi",
+     "version": "Winlator Ludashi 5.0 (Hotfix)",
+     "tag": "v5-0-h",
+     "date": "2026-11-14",
+     "assets": [
+      "bionic-ludashi.apk",
+      "bionic-vanilla.apk",
+      "redmagic-build.apk"
+     ]
+    }
+   },
+   "license": "MIT (coffincolors); GPL-3.0 (Winlator-Ludashi)",
+   "notes": "Mainline Winlator (https://winlator.com/) lacks frontend support, so ES-DE uses Cmod. coffincolors newest APK is Aug 2025 (a Dec 2025 notes-only release has no assets); Ludashi is the actively updated Bionic line. ES-DE also lists benchmark/game-spoof package names (com.antutu.ABenchMark, com.ludashi.benchmark, com.tencent.ig, etc.) for variant APKs that pretend to be another app so the phone unlocks max GPU clocks; those are not separate apps.",
+   "verified": [
+    "https://github.com/StevenMXZ/Winlator-Ludashi",
+    "https://github.com/StevenMXZ/Winlator-Ludashi/releases/latest",
+    "https://github.com/StevenMXZ/Winlator-Ludashi/releases/tag/v5-0-h",
+    "https://github.com/coffincolors/winlator",
+    "https://github.com/coffincolors/winlator/releases",
+    "https://github.com/coffincolors/winlator/releases/tag/Winlator-7.1.3b-Cmod-PROOT-v9fix1",
+    "https://github.com/coffincolors/winlator/releases/tag/Winlator-7.1.3x-Cmod-GLIBC-v11R2",
+    "https://github.com/coffincolors/winlator/releases/tag/cmod_v13.1",
+    "https://winlator.com/"
+   ]
+  },
+  {
+   "id": "pico-8",
+   "name": "PICO-8 (Android wrapper)",
+   "esde_labels": [
+    "PICO-8"
+   ],
+   "packages": [
+    "io.wip.pico8"
+   ],
+   "systems": [
+    "pico8"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Macs75/pico8-android/releases/latest",
+     "note": "Wrapper APK; you must buy PICO-8 (Raspberry Pi build) from Lexaloffle and load it inside"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "pico8-frontend.apk"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/Macs75/pico8-android",
+    "version": "1.6.6",
+    "tag": "1.6.6",
+    "date": "2026-08-26",
+    "assets": [
+     "pico8-frontend.apk"
+    ]
+   },
+   "license": "MIT",
+   "verified": [
+    "https://github.com/Macs75/pico8-android",
+    "https://github.com/Macs75/pico8-android/releases/latest",
+    "https://github.com/Macs75/pico8-android/releases/tag/1.6.6"
+   ]
+  },
+  {
+   "id": "pixl8",
+   "name": "Pixl8",
+   "esde_labels": [
+    "Pixl8"
+   ],
+   "packages": [
+    "be.codedreams.pixl8"
+   ],
+   "systems": [
+    "pico8"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=be.codedreams.pixl8",
+     "note": "Play listing \"Pixl8 · Pico-8 Game Player\" by CodeDreams; updated Oct 29, 2026"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Oct 29, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=be.codedreams.pixl8"
+   ]
+  },
+  {
+   "id": "infinity",
+   "name": "Infinity",
+   "esde_labels": [
+    "Infinity"
+   ],
+   "packages": [
+    "me.dt2dev.infinity"
+   ],
+   "systems": [
+    "pico8"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=me.dt2dev.infinity",
+     "note": "Play listing \"Infinity - P8 Player Emulator\" by GuoPing He; updated Sep 5, 2026; version 5"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "5",
+    "date": "Sep 5, 2026"
+   },
+   "license": "proprietary",
+   "notes": "ES-DE: recent versions only open the cart list, not the game directly.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=me.dt2dev.infinity"
+   ]
+  },
+  {
+   "id": "starboard",
+   "name": "Starboard",
+   "esde_labels": [
+    "Starboard"
+   ],
+   "packages": [
+    "org.force9.starboard"
+   ],
+   "systems": [
+    "ports"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/get-starboard/starboard/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "Starboard-v<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/get-starboard/starboard",
+    "version": "v0.60.0",
+    "tag": "v0.60.0",
+    "date": "2026-11-15",
+    "assets": [
+     "Starboard-v0.60.0.apk"
+    ]
+   },
+   "license": "not stated",
+   "notes": "PortMaster compatibility layer for Android handhelds.",
+   "verified": [
+    "https://github.com/get-starboard/starboard",
+    "https://github.com/get-starboard/starboard/releases/latest",
+    "https://github.com/get-starboard/starboard/releases/tag/v0.60.0"
+   ]
+  },
+  {
+   "id": "nethersx2",
+   "name": "NetherSX2",
+   "esde_labels": [
+    "NetherSX2"
+   ],
+   "packages": [
+    "xyz.aethersx2.android"
+   ],
+   "systems": [
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Trixarian/NetherSX2-patch/releases/latest",
+     "note": "Now publishes a ready APK in releases (ES-DE docs still say to find the APK elsewhere or patch it yourself)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/Trixarian/NetherSX2-classic/releases/latest",
+     "note": "NetherSX2 Classic: same idea on the older AetherSX2 3668 base"
+    }
+   ],
+   "builds": [
+    {
+     "name": "NetherSX2 (4248 base)",
+     "file": "NetherSX2-v<ver>-4248.apk",
+     "pick": "Default."
+    },
+    {
+     "name": "NetherSX2 Classic (3668 base)",
+     "file": "NetherSX2-v<ver>-3668.apk",
+     "pick": "Older/weak devices or games that regressed; same package xyz.aethersx2.android, replaces the other."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "patch": {
+     "repo": "https://github.com/Trixarian/NetherSX2-patch",
+     "version": "NetherSX2 v2.2n Net Dev Build",
+     "tag": "2.2n",
+     "date": "2025-12-25",
+     "assets": [
+      "NetherSX2-v2.2n-4248.apk"
+     ]
+    },
+    "classic": {
+     "repo": "https://github.com/Trixarian/NetherSX2-classic",
+     "version": "NetherSX2 Classic v2.2n Net Dev Build",
+     "tag": "2.2n",
+     "date": "2025-12-25",
+     "assets": [
+      "NetherSX2-v2.2n-3668.apk"
+     ]
+    }
+   },
+   "license": "Unlicense",
+   "notes": "Patched continuation of the discontinued AetherSX2; shares its package name.",
+   "verified": [
+    "https://github.com/Trixarian/NetherSX2-classic",
+    "https://github.com/Trixarian/NetherSX2-classic/releases/latest",
+    "https://github.com/Trixarian/NetherSX2-classic/releases/tag/2.2n",
+    "https://github.com/Trixarian/NetherSX2-patch",
+    "https://github.com/Trixarian/NetherSX2-patch/releases/latest",
+    "https://github.com/Trixarian/NetherSX2-patch/releases/tag/2.2n"
+   ]
+  },
+  {
+   "id": "nethersx2-turnip",
+   "name": "NetherSX2-Turnip",
+   "esde_labels": [
+    "NetherSX2-Turnip",
+    "NetherSX2-Turnip Classic"
+   ],
+   "packages": [
+    "xyz.aethersx2.tturnip",
+    "xyz.aethersx2.cturnip"
+   ],
+   "systems": [
+    "ps2"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/nckstwrt/NetherSX2-Turnip/releases/latest",
+     "note": "Both Turnip and Turnip Classic APKs in each release"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Turnip",
+     "package": "xyz.aethersx2.tturnip",
+     "file": "NetherSX2-v<ver>-4248-Turnip-v<n>.apk",
+     "pick": "Snapdragon/Adreno devices only."
+    },
+    {
+     "name": "Turnip Classic",
+     "package": "xyz.aethersx2.cturnip",
+     "file": "NetherSX2-Classic-v<ver>-3668-Turnip-v<n>.apk",
+     "pick": "Adreno + older 3668 base."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/nckstwrt/NetherSX2-Turnip",
+    "version": "NetherSX2-Turnip v0.7",
+    "tag": "v0.7",
+    "date": "2026-06-06",
+    "assets": [
+     "NetherSX2-Classic-v2.2n-3668-Turnip-v0.7.apk",
+     "NetherSX2-v2.2n-4248-Turnip-v0.7.apk"
+    ]
+   },
+   "license": "not stated",
+   "notes": "Bundles Mesa Turnip drivers; Adreno (Qualcomm) only. Installs alongside NetherSX2. Package-to-file mapping inferred from ES-DE labels, not read from the APKs.",
+   "verified": [
+    "https://github.com/nckstwrt/NetherSX2-Turnip",
+    "https://github.com/nckstwrt/NetherSX2-Turnip/releases/latest",
+    "https://github.com/nckstwrt/NetherSX2-Turnip/releases/tag/v0.7"
+   ]
+  },
+  {
+   "id": "bachatas4",
+   "name": "BachataS4",
+   "esde_labels": [
+    "BachataS4"
+   ],
+   "packages": [
+    "com.bachatas4.android",
+    "com.bachatas4.android.github"
+   ],
+   "systems": [
+    "ps4"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.bachatas4.android",
+     "note": "Play listing \"Bachata S4 Emulator\" by Zenith Blue; updated Nov 28, 2026; version 0.2.7. paid per ES-DE"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/JICA98/Bachata-S4/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "GitHub",
+     "package": "com.bachatas4.android.github",
+     "file": "bachatas4-<ver>-release.apk",
+     "pick": "Sideload build (package with .github suffix per ES-DE rule)."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/JICA98/Bachata-S4",
+    "version": "Bachata S4 v0.2.7",
+    "tag": "v0.2.7",
+    "date": "2026-11-29",
+    "assets": [
+     "bachatas4-0.2.7-release.apk"
+    ]
+   },
+   "license": "GPL-2.0",
+   "notes": "PS4 emulator.",
+   "verified": [
+    "https://github.com/JICA98/Bachata-S4",
+    "https://github.com/JICA98/Bachata-S4/releases/latest",
+    "https://github.com/JICA98/Bachata-S4/releases/tag/v0.2.7",
+    "https://play.google.com/store/apps/details?id=com.bachatas4.android"
+   ]
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "esde_labels": [
+    "PPSSPP"
+   ],
+   "packages": [
+    "org.ppsspp.ppsspp",
+    "org.ppsspp.ppssppgold"
+   ],
+   "systems": [
+    "psp"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp",
+     "note": "Play listing \"PPSSPP - PSP emulator\" by Henrik Rydgård; updated Dec 9, 2026"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold",
+     "note": "Play listing \"PPSSPP Gold - PSP emulator\" by Henrik Rydgård; updated Dec 9, 2026. Gold (paid, functionally identical)"
+    },
+    {
+     "kind": "fdroid",
+     "url": "https://f-droid.org/packages/org.ppsspp.ppsspp/",
+     "note": "F-Droid main repo; version 1.19.3. lags the website/Play"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.ppsspp.org/download/",
+     "note": "Official APKs: https://www.ppsspp.org/files/2_0/ppsspp.apk (also ppsspp_vr.apk for VR headsets)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/hrydgard/ppsspp/releases/latest",
+     "note": "GitHub v2.0 release has no Android APK (desktop/iOS only); use site/Play/F-Droid"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Free vs Gold",
+     "pick": "Same features; Gold supports the developer."
+    },
+    {
+     "name": "ppsspp.apk vs ppsspp_vr.apk",
+     "pick": "ppsspp.apk for phones/handhelds; _vr only for Quest/Pico headsets."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2.0",
+    "date": "2026-12-09"
+   },
+   "license": "GPL-2.0-or-later (per project; GitHub shows NOASSERTION)",
+   "verified": [
+    "https://f-droid.org/packages/org.ppsspp.ppsspp/",
+    "https://github.com/hrydgard/ppsspp",
+    "https://github.com/hrydgard/ppsspp/releases/latest",
+    "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+    "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp",
+    "https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold",
+    "https://www.ppsspp.org/download/"
+   ]
+  },
+  {
+   "id": "vita3k",
+   "name": "Vita3K",
+   "esde_labels": [
+    "Vita3K"
+   ],
+   "packages": [
+    "org.vita3k.emulator",
+    "org.vita3k.emulator.ikhoeyZX"
+   ],
+   "systems": [
+    "psvita"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Vita3K/Vita3K/releases/latest",
+     "note": "Official: rolling \"continuous\" CI release includes android-latest.apk"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/ikhoeyZX/Vita3K-Android/releases/latest",
+     "note": "Vita3K ZX fork (package org.vita3k.emulator.ikhoeyZX)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "official",
+     "file": "android-latest.apk",
+     "pick": "Default."
+    },
+    {
+     "name": "ZX fork aarch64",
+     "file": "vita3k-aarch64-v<ver>_build<n>.apk",
+     "pick": "Fork; installs separately."
+    },
+    {
+     "name": "ZX fork armv7a",
+     "file": "vita3k-armv7a_v<ver>_build<n>.apk",
+     "pick": "32-bit devices."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "official": {
+     "repo": "https://github.com/Vita3K/Vita3K",
+     "version": "Automatic CI builds",
+     "tag": "continuous",
+     "date": "2026-12-11",
+     "assets": [
+      "Vita3K-aarch64.AppImage",
+      "Vita3K-aarch64.AppImage.zsync",
+      "Vita3K-x86_64.AppImage",
+      "Vita3K-x86_64.AppImage.zsync",
+      "android-latest.apk",
+      "macos-arm64-latest.dmg",
+      "macos-latest.dmg",
+      "ubuntu-aarch64-latest.zip",
+      "ubuntu-latest.zip",
+      "windows-arm64-latest.zip",
+      "windows-latest.zip"
+     ]
+    },
+    "zx": {
+     "repo": "https://github.com/ikhoeyZX/Vita3K-Android",
+     "version": "v12.5 build 19",
+     "tag": "v12_build19",
+     "date": "2026-06-14",
+     "assets": [
+      "vita3k-aarch64-v12.6_build19.apk",
+      "vita3k-armv7a_v12.6_build19.apk"
+     ]
+    }
+   },
+   "license": "GPL-2.0",
+   "notes": "Old Vita3K/Vita3K-Android repo stopped at release 12 (Jun 2024); Android now ships from the main repo continuous build. Not on Play.",
+   "verified": [
+    "https://github.com/Vita3K/Vita3K",
+    "https://github.com/Vita3K/Vita3K-Android",
+    "https://github.com/Vita3K/Vita3K-Android/releases/tag/v12",
+    "https://github.com/Vita3K/Vita3K/releases/latest",
+    "https://github.com/Vita3K/Vita3K/releases/tag/continuous",
+    "https://github.com/ikhoeyZX/Vita3K-Android",
+    "https://github.com/ikhoeyZX/Vita3K-Android/releases/latest",
+    "https://github.com/ikhoeyZX/Vita3K-Android/releases/tag/v12_build19"
+   ]
+  },
+  {
+   "id": "duckstation",
+   "name": "DuckStation",
+   "esde_labels": [
+    "DuckStation"
+   ],
+   "packages": [
+    "com.github.stenzek.duckstation"
+   ],
+   "systems": [
+    "psx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation",
+     "note": "Play listing \"DuckStation\" by Stenzek; updated Oct 24, 2026; version 0.1-8974-g1efe969f7"
+    },
+    {
+     "kind": "site",
+     "url": "https://downloads.duckstation.org/android-testing/",
+     "note": "Official Android test APKs (duckstation-<build>.apk), linked from duckstation.org"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/stenzek/duckstation/releases/latest",
+     "note": "GitHub releases are desktop-only (no APK)"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "0.1-8974-g1efe969f7",
+    "date": "Oct 24, 2026"
+   },
+   "license": "CC-BY-NC-ND-4.0",
+   "notes": "ES-DE: developer removed frontend-launch support, so launching from a frontend likely fails on current versions.",
+   "verified": [
+    "https://downloads.duckstation.org/android-testing/",
+    "https://github.com/stenzek/duckstation/releases/latest",
+    "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation",
+    "https://www.duckstation.org/"
+   ]
+  },
+  {
+   "id": "epsxe",
+   "name": "ePSXe",
+   "esde_labels": [
+    "ePSXe"
+   ],
+   "packages": [
+    "com.epsxe.ePSXe"
+   ],
+   "systems": [
+    "psx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.epsxe.ePSXe",
+     "note": "Play listing \"ePSXe for Android\" by epsxe software s.l.; updated Jul 10, 2026; version 2.0.19. paid"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.epsxe.com/android/",
+     "note": "Official site Android page (fetched)"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "2.0.19",
+    "date": "Jul 10, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.epsxe.ePSXe",
+    "https://www.epsxe.com/android/"
+   ]
+  },
+  {
+   "id": "fpseng",
+   "name": "FPseNG",
+   "esde_labels": [
+    "FPseNG"
+   ],
+   "packages": [
+    "com.emulator.fpse64"
+   ],
+   "systems": [
+    "psx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.emulator.fpse64",
+     "note": "Play listing \"FPseNG for Android\" by Schtruck & LDchen; updated Jun 23, 2025. paid"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.fpsece.net/",
+     "note": "Official site (fetched)"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": null,
+    "date": "Jun 23, 2025"
+   },
+   "license": "proprietary",
+   "notes": "ES-DE recommends FPseNG over FPse.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.emulator.fpse64",
+    "https://www.fpsece.net/"
+   ]
+  },
+  {
+   "id": "fpse",
+   "name": "FPse",
+   "esde_labels": [
+    "FPse"
+   ],
+   "packages": [
+    "com.emulator.fpse"
+   ],
+   "systems": [
+    "psx"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.emulator.fpse",
+     "note": "Play listing \"FPse for Android devices\" by Schtruck & LDchen; updated Dec 9, 2026; version 14.2. paid"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.fpsece.net/",
+     "note": "Official site (fetched)"
+    }
+   ],
+   "builds": [],
+   "status": "active",
+   "latest": {
+    "version": "14.2",
+    "date": "Dec 9, 2026"
+   },
+   "license": "proprietary",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=com.emulator.fpse",
+    "https://www.fpsece.net/"
+   ]
+  },
+  {
+   "id": "yaba-sanshiro-2",
+   "name": "Yaba Sanshiro 2 (Yaba Sanshiro Z)",
+   "esde_labels": [
+    "Yaba Sanshiro 2"
+   ],
+   "packages": [
+    "org.devmiyax.yabasanshioro2.pro",
+    "org.devmiyax.yabasanshioro2"
+   ],
+   "systems": [
+    "saturn",
+    "saturnjp"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro",
+     "note": "Play listing \"YabaSanshiro Z Pro\" by devMiyax; updated Dec 3, 2026; version 3.2.3-PRO. Pro (paid); ES-DE: only Pro supports frontend launching"
+    },
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2",
+     "note": "Play listing \"Yaba Sanshiro Z\" by devMiyax; updated Dec 3, 2026; version 3.2.3. free"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Pro",
+     "package": "org.devmiyax.yabasanshioro2.pro"
+    },
+    {
+     "name": "free",
+     "package": "org.devmiyax.yabasanshioro2"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "3.2.3-PRO",
+    "date": "Dec 3, 2026"
+   },
+   "notes": "Play listings now titled \"Yaba Sanshiro Z\". Old GitHub devmiyax/yabause returns 404.",
+   "verified": [
+    "https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2",
+    "https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro"
+   ]
+  },
+  {
+   "id": "scummvm",
+   "name": "ScummVM",
+   "esde_labels": [
+    "ScummVM"
+   ],
+   "packages": [
+    "org.scummvm.scummvm",
+    "org.scummvm.scummvm.debug"
+   ],
+   "systems": [
+    "scummvm"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.scummvm.scummvm",
+     "note": "Play listing \"ScummVM\" by ScummVM; updated Dec 2, 2026; version 2026.4.1"
+    },
+    {
+     "kind": "site",
+     "url": "https://www.scummvm.org/downloads/",
+     "note": "Official APKs, e.g. scummvm-2026.4.1-android-arm64-v8a.apk and -armeabi-v7a-nn.apk"
+    },
+    {
+     "kind": "site",
+     "url": "https://buildbot.scummvm.org/",
+     "note": "Daily builds (debug package org.scummvm.scummvm.debug)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "arm64-v8a",
+     "file": "scummvm-<ver>-android-arm64-v8a.apk",
+     "pick": "Modern devices."
+    },
+    {
+     "name": "armeabi-v7a",
+     "file": "scummvm-<ver>-android-armeabi-v7a-nn.apk",
+     "pick": "Old 32-bit."
+    },
+    {
+     "name": "daily",
+     "package": "org.scummvm.scummvm.debug",
+     "pick": "Testing only."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "2026.4.1 (Android)",
+    "github_release": {
+     "repo": "https://github.com/scummvm/scummvm",
+     "version": "ScummVM 2026.4.0 \"Never-slop\"",
+     "tag": "v2026.4.0",
+     "date": "2026-10-11",
+     "assets": []
+    }
+   },
+   "license": "GPL-3.0",
+   "notes": "GitHub releases have no APK assets.",
+   "verified": [
+    "https://buildbot.scummvm.org/",
+    "https://github.com/scummvm/scummvm",
+    "https://github.com/scummvm/scummvm/releases/tag/v2026.4.0",
+    "https://play.google.com/store/apps/details?id=org.scummvm.scummvm",
+    "https://www.scummvm.org/downloads/"
+   ]
+  },
+  {
+   "id": "gamehub-lite",
+   "name": "GameHub Lite",
+   "esde_labels": [
+    "GameHub Lite",
+    "GameHub Lite Local"
+   ],
+   "packages": [
+    "emuready.gamehub.lite",
+    "gamehub.lite"
+   ],
+   "systems": [
+    "steam",
+    "windows"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Producdevity/gamehub-lite/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "GameHub-Lite-v<ver>.apk",
+     "pick": "Default."
+    },
+    {
+     "name": "antutu / alt-antutu / ludashi / pubg",
+     "file": "GameHub-Lite-v<ver>-<spoof>.apk",
+     "pick": "Spoof builds for performance modes."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/Producdevity/gamehub-lite",
+    "version": "GameHub Lite v5.1.8",
+    "tag": "v5.1.8",
+    "date": "2026-07-02",
+    "assets": [
+     "GameHub-Lite-v5.1.8-alt-antutu.apk",
+     "GameHub-Lite-v5.1.8-antutu.apk",
+     "GameHub-Lite-v5.1.8-ludashi.apk",
+     "GameHub-Lite-v5.1.8-pubg.apk",
+     "GameHub-Lite-v5.1.8.apk"
+    ]
+   },
+   "license": "not stated",
+   "notes": "Community-modified GameHub. ES-DE also lists benchmark/game-spoof package names (com.antutu.ABenchMark, com.ludashi.benchmark, com.tencent.ig, etc.) for variant APKs that pretend to be another app so the phone unlocks max GPU clocks; those are not separate apps.",
+   "verified": [
+    "https://github.com/Producdevity/gamehub-lite",
+    "https://github.com/Producdevity/gamehub-lite/releases/latest",
+    "https://github.com/Producdevity/gamehub-lite/releases/tag/v5.1.8"
+   ]
+  },
+  {
+   "id": "eden",
+   "name": "Eden",
+   "esde_labels": [
+    "Eden",
+    "Eden Nightly"
+   ],
+   "packages": [
+    "dev.eden.eden_emulator",
+    "dev.legacy.eden_emulator",
+    "dev.eden.eden_emulator.nightly",
+    "dev.legacy.eden_emulator.nightly"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://git.eden-emu.dev/eden-emu/eden/releases",
+     "note": "Project's own Forgejo; APKs hosted on stable.eden-emu.dev"
+    },
+    {
+     "kind": "other",
+     "url": "https://git.eden-emu.dev/eden-ci/nightly/releases",
+     "note": "Nightly builds (APKs on nightly.eden-emu.dev)"
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "Eden-Android-v<ver>-standard.apk",
+     "pick": "Most users."
+    },
+    {
+     "name": "optimized (Genshin spoof)",
+     "file": "Eden-Android-v<ver>-optimized.apk",
+     "pick": "Spoofs Genshin Impact for flagship optimisations (package com.miHoYo.Yuanshen)."
+    },
+    {
+     "name": "legacy",
+     "file": "Eden-Android-v<ver>-legacy.apk",
+     "pick": "Snapdragon 865 and other older chips (dev.legacy.* package)."
+    },
+    {
+     "name": "chromeos",
+     "file": "Eden-Android-v<ver>-chromeos.apk",
+     "pick": "ChromeOS only."
+    },
+    {
+     "name": "nightly",
+     "pick": "Same variants on the nightly page; .nightly packages install alongside."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "v0.2.1",
+    "date": "2026-06-01",
+    "nightly": "Eden Nightly - Dec 11 2026"
+   },
+   "license": "GPL-3.0-or-later (yuzu-derived; not re-checked)",
+   "notes": "Switch emulator (yuzu fork). Not on GitHub/Play.",
+   "verified": [
+    "https://git.eden-emu.dev/api/v1/repos/eden-ci/nightly/releases?limit=1",
+    "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=1",
+    "https://git.eden-emu.dev/eden-ci/nightly/releases",
+    "https://git.eden-emu.dev/eden-emu/eden/releases"
+   ]
+  },
+  {
+   "id": "kenji-nx",
+   "name": "Kenji-NX",
+   "esde_labels": [
+    "Kenji-NX"
+   ],
+   "packages": [
+    "org.kenjinx.android"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://git.ryujinx.app/Kenji-NX/android/releases",
+     "note": "Android releases repo on the project's Forgejo (git.ryujinx.app). ES-DE links projects/Kenji-NX/releases, which now has desktop builds only."
+    }
+   ],
+   "builds": [
+    {
+     "name": "standard",
+     "file": "kenji-nx-v<ver>-standard.apk",
+     "pick": "Armv8.2-A, most devices."
+    },
+    {
+     "name": "optimized",
+     "file": "kenji-nx-v<ver>-optimized.apk",
+     "pick": "Installs as a separate package."
+    },
+    {
+     "name": "legacy",
+     "file": "kenji-nx-v<ver>-legacy.apk",
+     "pick": "Armv8-A older chips."
+    },
+    {
+     "name": "sd8g3-8e / sd8eg5",
+     "file": "kenji-nx-v<ver>-sd8g3-8e.apk",
+     "pick": "Snapdragon 8 Gen 3 / 8 Elite (and 8 Elite Gen 5) tuned."
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "version": "2.1.0-pr.2 (pre-release)",
+    "date": "2026-02-13"
+   },
+   "license": "MIT (Ryujinx-derived; not re-checked)",
+   "notes": "Ryujinx-based Switch emulator. Android issues tracked at github.com/Kenji-NX/Android-Issues.",
+   "verified": [
+    "https://git.ryujinx.app/Kenji-NX/android/releases",
+    "https://git.ryujinx.app/api/v1/repos/Kenji-NX/android/releases?limit=2",
+    "https://git.ryujinx.app/projects/Kenji-NX/releases"
+   ]
+  },
+  {
+   "id": "skyline",
+   "name": "Skyline",
+   "esde_labels": [
+    "Skyline"
+   ],
+   "packages": [
+    "skyline.emu"
+   ],
+   "systems": [
+    "switch"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/skyline-emu/skyline",
+     "note": "No releases; README says the project no longer distributes source. Historical builds were CI artifacts only."
+    }
+   ],
+   "builds": [],
+   "status": "discontinued",
+   "license": "MPL-2.0",
+   "notes": "Switch emulator discontinued in 2023; no official download today.",
+   "verified": [
+    "https://github.com/skyline-emu/skyline",
+    "https://github.com/skyline-emu/skyline/releases"
+   ]
+  },
+  {
+   "id": "vvb",
+   "name": "Virtual Virtual Boy",
+   "esde_labels": [
+    "Virtual Virtual Boy"
+   ],
+   "packages": [
+    "com.simongellis.vvb"
+   ],
+   "systems": [
+    "virtualboy"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=com.simongellis.vvb",
+     "note": "Play listing \"Virtual Virtual Boy\" by Simon Gellis; updated Mar 27, 2025; version 1.18.2"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/SupernaviX/vvb/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "vvb-<ver>.apk"
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "repo": "https://github.com/SupernaviX/vvb",
+    "version": "1.18.2",
+    "tag": "v1.18.2",
+    "date": "2025-03-28",
+    "assets": [
+     "vvb-1.18.2.apk"
+    ]
+   },
+   "license": "custom/unrecognised licence file (see repo)",
+   "notes": "Last release Mar 2025.",
+   "verified": [
+    "https://github.com/SupernaviX/vvb",
+    "https://github.com/SupernaviX/vvb/releases/latest",
+    "https://github.com/SupernaviX/vvb/releases/tag/v1.18.2",
+    "https://play.google.com/store/apps/details?id=com.simongellis.vvb"
+   ]
+  },
+  {
+   "id": "visual-pinball",
+   "name": "Visual Pinball",
+   "esde_labels": [
+    "Visual Pinball"
+   ],
+   "packages": [
+    "org.vpinball.vpinball_bgfx",
+    "org.vpinball.app",
+    "org.vpinball.app.gl"
+   ],
+   "systems": [
+    "vpinball"
+   ],
+   "sources": [
+    {
+     "kind": "playStore",
+     "url": "https://play.google.com/store/apps/details?id=org.vpinball.vpinball_bgfx",
+     "note": "Play listing \"Visual Pinball\" by Jason Millard; updated Nov 15, 2026; version 10.8.1.6845"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/vpinball/vpinball/actions",
+     "note": "Android builds as GitHub Actions artifacts (login needed). GitHub releases are Windows-only."
+    }
+   ],
+   "builds": [
+    {
+     "name": "BGFX (Play)",
+     "package": "org.vpinball.vpinball_bgfx"
+    },
+    {
+     "name": "app / app.gl",
+     "package": "org.vpinball.app / org.vpinball.app.gl",
+     "pick": "CI build package names."
+    }
+   ],
+   "status": "active",
+   "latest": {
+    "version": "10.8.1.6845",
+    "date": "Nov 15, 2026"
+   },
+   "license": "GPL-3.0-or-later (transition from MAME-style licence, per LICENSE)",
+   "notes": "Now on Google Play (ES-DE docs still say Actions only).",
+   "verified": [
+    "https://github.com/vpinball/vpinball",
+    "https://github.com/vpinball/vpinball/actions",
+    "https://github.com/vpinball/vpinball/releases/tag/v10.8.0-2051-28dd6c3",
+    "https://play.google.com/store/apps/details?id=org.vpinball.vpinball_bgfx"
+   ]
+  },
+  {
+   "id": "d-smile",
+   "name": "D.Smile",
+   "esde_labels": [
+    "D.Smile"
+   ],
+   "packages": [
+    "com.dsmile.emulator"
+   ],
+   "systems": [
+    "vsmile"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/derik-dot-digital/D.Smile/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "D.Smile-v<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/derik-dot-digital/D.Smile",
+    "version": "D.Smile v0.4.4",
+    "tag": "v0.4.4",
+    "date": "2026-07-10",
+    "assets": [
+     "D.Smile-v0.4.4.apk"
+    ]
+   },
+   "license": "not stated",
+   "notes": "VTech V.Smile emulator.",
+   "verified": [
+    "https://github.com/derik-dot-digital/D.Smile",
+    "https://github.com/derik-dot-digital/D.Smile/releases/latest",
+    "https://github.com/derik-dot-digital/D.Smile/releases/tag/v0.4.4"
+   ]
+  },
+  {
+   "id": "cemu",
+   "name": "Cemu (Android port)",
+   "esde_labels": [
+    "Cemu"
+   ],
+   "packages": [
+    "info.cemu.cemu",
+    "info.cemu.Cemu"
+   ],
+   "systems": [
+    "wiiu"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/SSimco/Cemu/releases/latest",
+     "note": "Unofficial Android port; APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "Cemu-<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/SSimco/Cemu",
+    "version": "Cemu 0.5",
+    "tag": "0.5",
+    "date": "2026-04-25",
+    "assets": [
+     "Cemu-0.5.apk"
+    ]
+   },
+   "license": "MPL-2.0",
+   "notes": "Not from the official Cemu project; ES-DE calls it experimental.",
+   "verified": [
+    "https://github.com/SSimco/Cemu",
+    "https://github.com/SSimco/Cemu/releases/latest",
+    "https://github.com/SSimco/Cemu/releases/tag/0.5"
+   ]
+  },
+  {
+   "id": "hakux",
+   "name": "hakuX",
+   "esde_labels": [
+    "hakuX"
+   ],
+   "packages": [
+    "com.rfandango.haku_x"
+   ],
+   "systems": [
+    "xbox"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/rfandango/hakuX/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "hakuX-<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/rfandango/hakuX",
+    "version": "hakuX 1.3.0",
+    "tag": "v1.3.0",
+    "date": "2026-10-31",
+    "assets": [
+     "hakuX-1.3.0.apk"
+    ]
+   },
+   "license": "custom/unrecognised licence file (see repo)",
+   "notes": "Original Xbox emulator.",
+   "verified": [
+    "https://github.com/rfandango/hakuX",
+    "https://github.com/rfandango/hakuX/releases/latest",
+    "https://github.com/rfandango/hakuX/releases/tag/v1.3.0"
+   ]
+  },
+  {
+   "id": "xendroid",
+   "name": "XenDroid",
+   "esde_labels": [
+    "XenDroid"
+   ],
+   "packages": [
+    "xendroid.compose"
+   ],
+   "systems": [
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/rfandango/XenDroid/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "single",
+     "file": "XenDroid_Release_<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/rfandango/XenDroid",
+    "version": "XenDroid 0b11201",
+    "tag": "XenDroid-0b11201",
+    "date": "2026-08-14",
+    "assets": [
+     "XenDroid_Release_0b11201.apk"
+    ]
+   },
+   "license": "not stated",
+   "notes": "Xbox 360 emulator.",
+   "verified": [
+    "https://github.com/rfandango/XenDroid",
+    "https://github.com/rfandango/XenDroid/releases/latest",
+    "https://github.com/rfandango/XenDroid/releases/tag/XenDroid-0b11201"
+   ]
+  },
+  {
+   "id": "xenra",
+   "name": "Xenra",
+   "esde_labels": [
+    "Xenra"
+   ],
+   "packages": [
+    "Ali.Xanite",
+    "Ali.Xanite.green"
+   ],
+   "systems": [
+    "xbox",
+    "xbox360"
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/Yebot32/xenra/releases/latest",
+     "note": "APK in releases"
+    }
+   ],
+   "builds": [
+    {
+     "name": "Android",
+     "file": "Xenra-Android-<ver>.apk"
+    }
+   ],
+   "status": "beta",
+   "latest": {
+    "repo": "https://github.com/Yebot32/xenra",
+    "version": "Xenra v0.5.0",
+    "tag": "v0.5.0",
+    "date": "2026-11-11",
+    "assets": [
+     "Xenra-Android-0.5.0.apk",
+     "xenra-ios-0.5.0.ipa"
+    ]
+   },
+   "license": "custom/unrecognised licence file (see repo)",
+   "notes": "Xbox / Xbox 360 emulator. Package names (Ali.Xanite) come from its earlier \"Xanite\" name.",
+   "verified": [
+    "https://github.com/Yebot32/xenra",
+    "https://github.com/Yebot32/xenra/releases/latest",
+    "https://github.com/Yebot32/xenra/releases/tag/v0.5.0"
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "name": "DraStic",
+   "esde_labels": [
+    "DraStic"
+   ],
+   "packages": [
+    "com.dsemu.drastic"
+   ],
+   "tried": [
+    "https://play.google.com/store/apps/details?id=com.dsemu.drastic (404, US and GB)",
+    "https://drastic-ds.com/ (parked domain, redirects to /lander)",
+    "F-Droid / IzzyOnDroid (404)"
+   ],
+   "finding": "Pulled from Google Play (news reports: Feb 2025); ES-DE docs say it is unclear where to get it. No official download found.",
+   "systems": [
+    "nds"
+   ]
+  },
+  {
+   "name": "AetherSX2",
+   "esde_labels": [
+    "AetherSX2"
+   ],
+   "packages": [
+    "xyz.aethersx2.android"
+   ],
+   "tried": [
+    "https://play.google.com/store/apps/details?id=xyz.aethersx2.android (404)",
+    "https://www.aethersx2.com/ (blank page, no download)"
+   ],
+   "finding": "Discontinued; Play listing gone. The same package is provided by NetherSX2 (see app nethersx2).",
+   "systems": [
+    "ps2"
+   ]
+  },
+  {
+   "name": "Citra",
+   "esde_labels": [
+    "Citra"
+   ],
+   "packages": [
+    "org.citra.citra_emu"
+   ],
+   "tried": [
+    "https://citra-emu.org/ (shows the yuzu/Citra discontinuation notice)",
+    "https://github.com/citra-emu/citra (404)",
+    "Play / F-Droid (404)"
+   ],
+   "finding": "Taken down March 2024 (Nintendo settlement). ES-DE points users to Citra MMJ (weihuoya/citra); Azahar is the main successor.",
+   "systems": [
+    "n3ds"
+   ]
+  },
+  {
+   "name": "Citra Canary",
+   "esde_labels": [
+    "Citra Canary"
+   ],
+   "packages": [
+    "org.citra.citra_emu.canary"
+   ],
+   "tried": [
+    "Play / F-Droid / IzzyOnDroid (404)",
+    "https://github.com/citra-emu/citra (404)"
+   ],
+   "finding": "Same takedown as Citra; no official source.",
+   "systems": [
+    "n3ds"
+   ]
+  },
+  {
+   "name": "Mandarine",
+   "esde_labels": [
+    "Mandarine"
+   ],
+   "packages": [
+    "io.github.mandarine3ds.mandarine"
+   ],
+   "tried": [
+    "https://github.com/mandarine3ds/mandarine (404)",
+    "Play / F-Droid / IzzyOnDroid (404)"
+   ],
+   "finding": "Official repo deleted; project had pointed users to Azahar. Only mirrors/aggregators remain (excluded).",
+   "systems": [
+    "n3ds"
+   ]
+  },
+  {
+   "name": "Dolphin MMJR",
+   "esde_labels": [
+    "Dolphin MMJR"
+   ],
+   "packages": [
+    "org.mm.jr"
+   ],
+   "tried": [
+    "https://github.com/Bankaimaster999/Dolphin-MMJR (404)",
+    "Play / F-Droid (404)"
+   ],
+   "finding": "Original repo gone. ES-DE links an archive.org backup (third-party mirror; excluded). ES-DE-supported file: Dolphin.MMJR.v11505.apk.",
+   "systems": [
+    "gc",
+    "wii"
+   ]
+  },
+  {
+   "name": "Dolphin MMJR2",
+   "esde_labels": [
+    "Dolphin MMJR2"
+   ],
+   "packages": [
+    "org.dolphinemu.mmjr"
+   ],
+   "tried": [
+    "https://github.com/Bankaimaster999/Dolphin-MMJR2 (404)",
+    "Play / F-Droid (404)"
+   ],
+   "finding": "As MMJR; ES-DE-supported file MMJR.v2.0-17878.apk, archive.org mirror only.",
+   "systems": [
+    "gc",
+    "wii"
+   ]
+  }
+ ]
+}
