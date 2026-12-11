@@ -14,6 +14,8 @@ Served by GitHub Pages at `https://adamplusplus.github.io/emulator-catalogue/v1/
 Every record has `rev` and `updatedAt`; a removed record stays with `retired: true`. Shelf checks once a day, downloads
 only files whose sha256 changed, verifies them, and falls back to its built-in copy when offline.
 
+PC emulators come from ES-DE's Windows, Linux and macOS lists; frontends sit beside RetroArch.
+
 Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
 
