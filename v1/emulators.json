@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-11",
  "records": [
   {
@@ -71,7 +71,27 @@
    "esde": [
     "NETHERSX2"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "NetherSX2 (4248 base)",
+     "file": "NetherSX2-v<ver>-4248.apk",
+     "pick": "Default.",
+     "url": ""
+    },
+    {
+     "name": "NetherSX2 Classic (3668 base)",
+     "file": "NetherSX2-v<ver>-3668.apk",
+     "pick": "Older/weak devices or games that regressed; same package xyz.aethersx2.android, replaces the other.",
+     "url": ""
+    }
+   ],
+   "license": "Unlicense",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -213,7 +233,37 @@
    "esde": [
     "AZAHAR"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Azahar 2127.1",
+    "date": "2026-11-29",
+    "tag": "2127.1"
+   },
+   "downloads": [
+    {
+     "name": "vanilla",
+     "file": "azahar-android-vanilla-<ver>.apk",
+     "pick": "Sideload; package org.azahar_emu.azahar. Typical choice from GitHub.",
+     "url": ""
+    },
+    {
+     "name": "googleplay",
+     "file": "azahar-android-googleplay-<ver>.apk",
+     "pick": "Same build as Play (package io.github.lime3ds.android); pick to update a Play/Lime3DS install.",
+     "url": ""
+    },
+    {
+     "name": ".aab files",
+     "file": "",
+     "pick": "Not installable directly; ignore.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "azahar"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -584,7 +634,15 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "since": "2024",
+    "why": "core_citra",
+    "instead": [
+     "azahar"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -657,7 +715,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_dolphin",
+    "instead": [
+     "dolphin"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -1687,7 +1752,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "superseded",
+    "why": "core_melonds",
+    "instead": [
+     "core:melondsds",
+     "melonds-android"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2049,7 +2122,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "superseded",
+    "why": "core_parallel_n64",
+    "instead": [
+     "core:mupen64plus_next_gles3"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2501,7 +2581,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "frozen",
+    "why": "core_frozen",
+    "instead": [
+     "core:snes9x"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2549,7 +2636,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "frozen",
+    "why": "core_frozen",
+    "instead": [
+     "core:stella"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2575,7 +2669,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_swanstation",
+    "instead": [
+     "duckstation",
+     "core:pcsx_rearmed"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -2721,7 +2823,14 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_vba_next",
+    "instead": [
+     "core:mgba"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3037,7 +3146,15 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 1,
+   "flag": {
+    "state": "outdated",
+    "why": "core_yabause",
+    "instead": [
+     "core:mednafen_saturn",
+     "yabasanshiro"
+    ]
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3138,7 +3255,24 @@
    "esde": [
     "DOLPHIN"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Play 2609b (Nov 8, 2026); F-Droid 2603a",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "stable vs dev",
+     "file": "",
+     "pick": "Play/F-Droid carry release builds; the website also offers development builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0-or-later (per project; not re-checked)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "dolphin"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3222,7 +3356,8 @@
    "esde": [
     "DRASTIC"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3305,7 +3440,14 @@
    "esde": [
     "DUCKSTATION"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "0.1-8974-g1efe969f7",
+    "date": "2026-10-24"
+   },
+   "downloads": [],
+   "license": "CC-BY-NC-ND-4.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3378,12 +3520,54 @@
      "template": "-n dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n-a android.nfc.action.TECH_DISCOVERED\n-d {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.eden-emu.dev/eden-emu/eden/releases",
    "open": true,
    "esde": [
     "EDEN"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.2.1",
+    "date": "2026-06-01"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "Eden-Android-v<ver>-standard.apk",
+     "pick": "Most users.",
+     "url": ""
+    },
+    {
+     "name": "optimized (Genshin spoof)",
+     "file": "Eden-Android-v<ver>-optimized.apk",
+     "pick": "Spoofs Genshin Impact for flagship optimisations (package com.miHoYo.Yuanshen).",
+     "url": ""
+    },
+    {
+     "name": "legacy",
+     "file": "Eden-Android-v<ver>-legacy.apk",
+     "pick": "Snapdragon 865 and other older chips (dev.legacy.* package).",
+     "url": ""
+    },
+    {
+     "name": "chromeos",
+     "file": "Eden-Android-v<ver>-chromeos.apk",
+     "pick": "ChromeOS only.",
+     "url": ""
+    },
+    {
+     "name": "nightly",
+     "file": "",
+     "pick": "Same variants on the nightly page; .nightly packages install alongside.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0-or-later (yuzu-derived; not re-checked)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "eden",
+    "fetcher": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3454,7 +3638,22 @@
    "esde": [
     "EKA2L1"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Automatic CI builds",
+    "date": "2024-04-10",
+    "tag": "continous"
+   },
+   "downloads": [
+    {
+     "name": "GitHub CI",
+     "file": "EKA2L1-Android.apk",
+     "pick": "Single APK.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3517,7 +3716,27 @@
    "esde": [
     "2600-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "2600Emu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3616,7 +3835,31 @@
    "esde": [
     "APS3E"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.44",
+    "date": "2026-12-08",
+    "tag": "2.44"
+   },
+   "downloads": [
+    {
+     "name": "GitHub",
+     "file": "<ver>.apk (e.g. 2.44.apk)",
+     "pick": "Single APK.",
+     "url": ""
+    },
+    {
+     "name": "Premium",
+     "file": "",
+     "pick": "Paid Play version.",
+     "url": ""
+    }
+   ],
+   "license": "not stated (no licence file detected)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "generic"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3671,7 +3914,22 @@
    "esde": [
     "ARMSX1"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "ARMSX1 0.7.0",
+    "date": "2026-12-06",
+    "tag": "0.7.0"
+   },
+   "downloads": [
+    {
+     "name": "GitHub",
+     "file": "ARMSX1-<ver>.apk",
+     "pick": "Single APK.",
+     "url": ""
+    }
+   ],
+   "license": "custom/unrecognised licence file (see repo)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3754,7 +4012,44 @@
    "esde": [
     "ARMSX2"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "ARMSX2 3.0.3",
+    "date": "2026-12-10",
+    "tag": "3.0.3"
+   },
+   "downloads": [
+    {
+     "name": "a15 / sdk35",
+     "file": "ARMSX2-<ver>-a15-armv8.2-sdk35.apk",
+     "pick": "Android 15+.",
+     "url": ""
+    },
+    {
+     "name": "a13 / sdk33",
+     "file": "ARMSX2-<ver>-a13-armv8.2-sdk33.apk",
+     "pick": "Android 13-14.",
+     "url": ""
+    },
+    {
+     "name": "a11 / sdk30",
+     "file": "ARMSX2-<ver>-a11-armv8.2-sdk30.apk",
+     "pick": "Android 11-12.",
+     "url": ""
+    },
+    {
+     "name": "legacy armv8.0 / sdk26",
+     "file": "ARMSX2-<ver>-legacy-armv8.0-sdk26.apk",
+     "pick": "Older chips without ARMv8.2.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "armsx2",
+    "mali": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3827,7 +4122,40 @@
    "esde": [
     "ARMSX3"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "ARMSX3 1.8.2",
+    "date": "2026-12-11",
+    "tag": "1.8.2"
+   },
+   "downloads": [
+    {
+     "name": "a15 / sdk35",
+     "file": "ARMSX3-<ver>-a15-armv8.2-sdk35.apk",
+     "pick": "Android 15+.",
+     "url": ""
+    },
+    {
+     "name": "a13 / sdk33",
+     "file": "ARMSX3-<ver>-a13-armv8.2-sdk33.apk",
+     "pick": "Android 13-14.",
+     "url": ""
+    },
+    {
+     "name": "a11 / sdk30",
+     "file": "ARMSX3-<ver>-a11-armv8.2-sdk30.apk",
+     "pick": "Android 11-12.",
+     "url": ""
+    },
+    {
+     "name": "legacy armv8.1",
+     "file": "ARMSX3-<ver>-legacy-armv8.1-sdk30.apk",
+     "pick": "Older chips.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3896,7 +4224,27 @@
    "esde": [
     "AX360E"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.21",
+    "date": "2026-11-29"
+   },
+   "downloads": [
+    {
+     "name": "aX360e (paid)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "aX360e Free (ads)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -3948,7 +4296,28 @@
    "esde": [
     "AZAHARPLUS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "AzaharPlus 2127.1-A",
+    "date": "2026-12-04",
+    "tag": "AZAHAR_PLUS_2127_1_A"
+   },
+   "downloads": [
+    {
+     "name": "coexists_with_azahar",
+     "file": "azaharplus-<ver>-android_coexists_with_azahar.apk",
+     "pick": "ES-DE requires this one (package io.github.azaharplus.android).",
+     "url": ""
+    },
+    {
+     "name": "replaces_azahar",
+     "file": "azaharplus-<ver>-android_replaces_azahar.apk",
+     "pick": "Installs over Azahar instead; ES-DE then sees it as Azahar.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4011,7 +4380,22 @@
    "esde": [
     "BACHATAS4"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Bachata S4 v0.2.7",
+    "date": "2026-11-29",
+    "tag": "v0.2.7"
+   },
+   "downloads": [
+    {
+     "name": "GitHub",
+     "file": "bachatas4-<ver>-release.apk",
+     "pick": "Sideload build (package with .github suffix per ES-DE rule).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4074,7 +4458,27 @@
    "esde": [
     "C64-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "C64Emu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4135,7 +4539,22 @@
    "esde": [
     "CEMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Cemu 0.5",
+    "date": "2026-04-25",
+    "tag": "0.5"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "Cemu-<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "MPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4189,7 +4608,8 @@
    "esde": [
     "CITRA"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4237,7 +4657,8 @@
    "esde": [
     "CITRA-CANARY"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4295,7 +4716,34 @@
    "esde": [
     "CITRA-MMJ"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Citra for Android",
+    "date": "2025-11-12",
+    "tag": "20251112"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "Citra_MMJ_<date>.apk",
+     "pick": "Default.",
+     "url": ""
+    },
+    {
+     "name": "StorageAccess",
+     "file": "Citra_MMJ_<date>_StorageAccess.apk",
+     "pick": "Variant using Android storage-access permissions.",
+     "url": ""
+    },
+    {
+     "name": "Antutu",
+     "file": "Citra_MMJ_<date>_Antutu.apk",
+     "pick": "Benchmark-spoof variant (package com.antutu.ABenchMark).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4371,7 +4819,27 @@
    "esde": [
     "COLEM"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "5.6.15",
+    "date": "2026-12-03"
+   },
+   "downloads": [
+    {
+     "name": "ColEm (free)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "ColEm+ / Deluxe (paid)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4426,7 +4894,8 @@
    "esde": [
     "DOLPHIN-MMJR"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4483,7 +4952,8 @@
    "esde": [
     "DOLPHIN-MMJR2"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4584,7 +5054,22 @@
    "esde": [
     "DSMILE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "D.Smile v0.4.4",
+    "date": "2026-07-10",
+    "tag": "v0.4.4"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "D.Smile-v<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4650,12 +5135,54 @@
      "template": "-n dev.eden.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n-a android.nfc.action.TECH_DISCOVERED\n-d {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.eden-emu.dev/eden-emu/eden/releases",
    "open": true,
    "esde": [
     "EDEN-NIGHTLY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.2.1",
+    "date": "2026-06-01"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "Eden-Android-v<ver>-standard.apk",
+     "pick": "Most users.",
+     "url": ""
+    },
+    {
+     "name": "optimized (Genshin spoof)",
+     "file": "Eden-Android-v<ver>-optimized.apk",
+     "pick": "Spoofs Genshin Impact for flagship optimisations (package com.miHoYo.Yuanshen).",
+     "url": ""
+    },
+    {
+     "name": "legacy",
+     "file": "Eden-Android-v<ver>-legacy.apk",
+     "pick": "Snapdragon 865 and other older chips (dev.legacy.* package).",
+     "url": ""
+    },
+    {
+     "name": "chromeos",
+     "file": "Eden-Android-v<ver>-chromeos.apk",
+     "pick": "ChromeOS only.",
+     "url": ""
+    },
+    {
+     "name": "nightly",
+     "file": "",
+     "pick": "Same variants on the nightly page; .nightly packages install alongside.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0-or-later (yuzu-derived; not re-checked)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "eden",
+    "fetcher": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4714,7 +5241,28 @@
    "esde": [
     "EMUCOREC"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.0.6",
+    "date": "2026-09-26",
+    "tag": "v0.0.6"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "EmuCoreC.v<ver>.apk",
+     "pick": "Normal install.",
+     "url": ""
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreC-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorec).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4773,7 +5321,28 @@
    "esde": [
     "EMUCOREV"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.3.3",
+    "date": "2026-12-07",
+    "tag": "v0.3.3"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "EmuCoreV.v<ver>.apk",
+     "pick": "Normal install.",
+     "url": ""
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreV-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorev).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4832,7 +5401,28 @@
    "esde": [
     "EMUCOREX"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.6.4",
+    "date": "2026-12-05",
+    "tag": "v0.6.4"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "EmuCoreX.v<ver>.apk",
+     "pick": "Normal install.",
+     "url": ""
+    },
+    {
+     "name": "parallel",
+     "file": "EmuCoreX-<ver>-parallel-v<ver>.apk",
+     "pick": "Installs alongside the standard one (different package; ES-DE only knows com.sbro.emucorex).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4890,7 +5480,14 @@
    "esde": [
     "EPSXE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.0.19",
+    "date": "2026-07-10"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -4970,7 +5567,27 @@
    "esde": [
     "FMSX"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "6.0.17",
+    "date": "2026-11-12"
+   },
+   "downloads": [
+    {
+     "name": "fMSX (free)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "fMSX+ / Deluxe (paid)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5026,7 +5643,14 @@
    "esde": [
     "FPSE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "14.2",
+    "date": "2026-12-09"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5083,7 +5707,14 @@
    "esde": [
     "FPSE-NG"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2025-06-23"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5187,7 +5818,28 @@
    "esde": [
     "GAMEHUB-LITE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "GameHub Lite v5.1.8",
+    "date": "2026-07-02",
+    "tag": "v5.1.8"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "GameHub-Lite-v<ver>.apk",
+     "pick": "Default.",
+     "url": ""
+    },
+    {
+     "name": "antutu / alt-antutu / ludashi / pubg",
+     "file": "GameHub-Lite-v<ver>-<spoof>.apk",
+     "pick": "Spoof builds for performance modes.",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5287,7 +5939,28 @@
    "esde": [
     "GAMENATIVE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v1.4.2",
+    "date": "2026-12-07",
+    "tag": "v1.4.2"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "gamenative-v<ver>.apk",
+     "pick": "Phones/handhelds.",
+     "url": ""
+    },
+    {
+     "name": "legacy-xr",
+     "file": "gamenative-v<ver>-legacy-xr.apk",
+     "pick": "XR headsets / legacy devices only.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5350,7 +6023,27 @@
    "esde": [
     "GBA-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "GbaEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5420,7 +6113,27 @@
    "esde": [
     "GBC-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "GbcEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5473,7 +6186,25 @@
    "esde": [
     "HAKUX"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "hakuX 1.3.0",
+    "date": "2026-10-31",
+    "tag": "v1.3.0"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "hakuX-<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "custom/unrecognised licence file (see repo)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "generic"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5545,7 +6276,34 @@
    "esde": [
     "IDTECH4A++"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v73: ETQW support",
+    "date": "2026-09-30",
+    "tag": "v1.1.0harmattan73"
+   },
+   "downloads": [
+    {
+     "name": "arm64",
+     "file": "idTech4A++_<ver>_arm64.apk",
+     "pick": "Modern 64-bit devices.",
+     "url": ""
+    },
+    {
+     "name": "universal",
+     "file": "idTech4A++_<ver>.apk",
+     "pick": "Any device (bigger).",
+     "url": ""
+    },
+    {
+     "name": "armv7",
+     "file": "idTech4A++_<ver>_armv7.apk",
+     "pick": "Old 32-bit.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5616,7 +6374,14 @@
    "esde": [
     "INES"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "6.1.13",
+    "date": "2026-11-17"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5669,7 +6434,14 @@
    "esde": [
     "INFINITY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "5",
+    "date": "2026-09-05"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5717,7 +6489,21 @@
    "esde": [
     "IRATAJAGUAR"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.0.7 (free)",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "free 1.0.7",
+     "file": "IrataJaguar_free_1.0.7.zip",
+     "pick": "Only build offered.",
+     "url": ""
+    }
+   ],
+   "license": "proprietary (freeware)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5779,7 +6565,22 @@
    "esde": [
     "J2ME-LOADER"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.9.1",
+    "date": "2026-11-29",
+    "tag": "1.9.1"
+   },
+   "downloads": [
+    {
+     "name": "GitHub",
+     "file": "J2ME_Loader-<ver>-open-release.apk",
+     "pick": "Single APK (\"open\" = FOSS flavour; Play shows <ver>-play).",
+     "url": ""
+    }
+   ],
+   "license": "Apache-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5834,7 +6635,28 @@
    "esde": [
     "JL-MOD"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "0.87.1",
+    "date": "2024-07-06",
+    "tag": "0.87.1"
+   },
+   "downloads": [
+    {
+     "name": "arm64",
+     "file": "JL-Mod_<ver>-arm64-v8a.apk",
+     "pick": "Typical modern device.",
+     "url": ""
+    },
+    {
+     "name": "universal",
+     "file": "JL-Mod_<ver>-universal.apk",
+     "pick": "If unsure.",
+     "url": ""
+    }
+   ],
+   "license": "Apache-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5882,12 +6704,44 @@
      "template": "-n org.kenjinx.android/org.kenjinx.android.MainActivity\n-a org.kenjinx.android.LAUNCH_GAME\n-e bootPath {file.uri}"
     }
    ],
-   "obtainium": "",
+   "obtainium": "obtainium://add/https://git.ryujinx.app/Kenji-NX/android/releases",
    "open": true,
    "esde": [
     "KENJI-NX"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.1.0-pr.2 (pre-release)",
+    "date": "2026-02-13"
+   },
+   "downloads": [
+    {
+     "name": "standard",
+     "file": "kenji-nx-v<ver>-standard.apk",
+     "pick": "Armv8.2-A, most devices.",
+     "url": ""
+    },
+    {
+     "name": "optimized",
+     "file": "kenji-nx-v<ver>-optimized.apk",
+     "pick": "Installs as a separate package.",
+     "url": ""
+    },
+    {
+     "name": "legacy",
+     "file": "kenji-nx-v<ver>-legacy.apk",
+     "pick": "Armv8-A older chips.",
+     "url": ""
+    },
+    {
+     "name": "sd8g3-8e / sd8eg5",
+     "file": "kenji-nx-v<ver>-sd8g3-8e.apk",
+     "pick": "Snapdragon 8 Gen 3 / 8 Elite (and 8 Elite Gen 5) tuned.",
+     "url": ""
+    }
+   ],
+   "license": "MIT (Ryujinx-derived; not re-checked)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -5946,7 +6800,10 @@
    "esde": [
     "LIME3DS"
    ],
-   "rev": 1,
+   "downloads": [],
+   "license": "GPL-2.0-or-later",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6012,7 +6869,14 @@
    "esde": [
     "LINKBOY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "4.2.1",
+    "date": "2026-12-06"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6075,7 +6939,27 @@
    "esde": [
     "LYNX-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "LynxEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6123,7 +7007,8 @@
    "esde": [
     "MANDARINE"
    ],
-   "rev": 1,
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6207,7 +7092,14 @@
    "esde": [
     "MASTERGEAR"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "4.9.14",
+    "date": "2026-11-27"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6314,7 +7206,27 @@
    "esde": [
     "MD-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "MdEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6369,7 +7281,28 @@
    "esde": [
     "MELONDS-NIGHTLY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.0.1",
+    "date": "2026-05-06",
+    "tag": "2.0.1"
+   },
+   "downloads": [
+    {
+     "name": "stable",
+     "file": "app-gitHub-prod-release.apk",
+     "pick": "Normal install (me.magnum.melonds).",
+     "url": ""
+    },
+    {
+     "name": "nightly",
+     "file": "app-gitHub-nightly-release.apk (tag nightly-release)",
+     "pick": "Installs alongside stable (me.magnum.melonds.nightly per ES-DE).",
+     "url": "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release"
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6457,7 +7390,27 @@
    "esde": [
     "MSX-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "MsxEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6523,7 +7476,21 @@
    "esde": [
     "MUPEN64PLUS-AE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "F-Droid 3.0.246",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "F-Droid",
+     "file": "",
+     "pick": "Easiest.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6576,7 +7543,21 @@
    "esde": [
     "MY-BOY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.1.1",
+    "date": "2026-08-28"
+   },
+   "downloads": [
+    {
+     "name": "paid",
+     "file": "",
+     "pick": "ES-DE: the old free Lite version does not run on modern devices.",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6636,7 +7617,14 @@
    "esde": [
     "MY-OLDBOY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.0.3",
+    "date": "2026-08-28"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6712,7 +7700,27 @@
    "esde": [
     "NEO-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NeoEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6788,7 +7796,27 @@
    "esde": [
     "NES-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NesEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6854,7 +7882,22 @@
    "esde": [
     "NESOID"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.5-4",
+    "date": "2025-01-23",
+    "tag": "2.5-4"
+   },
+   "downloads": [
+    {
+     "name": "armeabi-v7a",
+     "file": "Nesoid-<ver>-armeabi-v7a.apk",
+     "pick": "Only APK (32-bit); fails on 64-bit-only devices.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6909,7 +7952,32 @@
    "esde": [
     "NETHERSX2-TURNIP"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "NetherSX2-Turnip v0.7",
+    "date": "2026-06-06",
+    "tag": "v0.7"
+   },
+   "downloads": [
+    {
+     "name": "Turnip",
+     "file": "NetherSX2-v<ver>-4248-Turnip-v<n>.apk",
+     "pick": "Snapdragon/Adreno devices only.",
+     "url": ""
+    },
+    {
+     "name": "Turnip Classic",
+     "file": "NetherSX2-Classic-v<ver>-3668-Turnip-v<n>.apk",
+     "pick": "Adreno + older 3668 base.",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "builtin",
+    "builtIn": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -6964,7 +8032,32 @@
    "esde": [
     "NETHERSX2-TURNIP-CLASSIC"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "NetherSX2-Turnip v0.7",
+    "date": "2026-06-06",
+    "tag": "v0.7"
+   },
+   "downloads": [
+    {
+     "name": "Turnip",
+     "file": "NetherSX2-v<ver>-4248-Turnip-v<n>.apk",
+     "pick": "Snapdragon/Adreno devices only.",
+     "url": ""
+    },
+    {
+     "name": "Turnip Classic",
+     "file": "NetherSX2-Classic-v<ver>-3668-Turnip-v<n>.apk",
+     "pick": "Adreno + older 3668 base.",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "builtin",
+    "builtIn": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7034,7 +8127,27 @@
    "esde": [
     "NGP-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "NgpEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7099,7 +8212,22 @@
    "esde": [
     "NOODS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Rolling Release",
+    "date": "2026-08-09",
+    "tag": "release"
+   },
+   "downloads": [
+    {
+     "name": "GitHub rolling",
+     "file": "noods-android.zip",
+     "pick": "Unzip to get the APK.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7153,7 +8281,22 @@
    "esde": [
     "OPENBOR"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "OpenBOR 4.0 Build 7533",
+    "date": "2024-01-01",
+    "tag": "v7533"
+   },
+   "downloads": [
+    {
+     "name": "Android",
+     "file": "OpenBOR-Android.v<ver>.Build.<n>.apk",
+     "pick": "ES-DE notes v3.0 Build 6391 works well; latest is 4.0 Build 7533.",
+     "url": ""
+    }
+   ],
+   "license": "BSD-3-Clause",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7213,7 +8356,22 @@
    "esde": [
     "PANDA3DS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Panda3DS Christmas 2024 edition",
+    "date": "2024-12-25",
+    "tag": "v0.9"
+   },
+   "downloads": [
+    {
+     "name": "android-arm64",
+     "file": "android-arm64.zip",
+     "pick": "Unzip to get the APK.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7302,7 +8460,27 @@
    "esde": [
     "PCE-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "PceEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7357,7 +8535,22 @@
    "esde": [
     "PICO-8"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.6.6",
+    "date": "2026-08-26",
+    "tag": "1.6.6"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "pico8-frontend.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "MIT",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7409,7 +8602,14 @@
    "esde": [
     "PIXL8"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-10-29"
+   },
+   "downloads": [],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7475,7 +8675,27 @@
    "esde": [
     "PIZZA-BOY-GBA"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2026-12-03"
+   },
+   "downloads": [
+    {
+     "name": "Basic",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7548,7 +8768,27 @@
    "esde": [
     "PIZZA-BOY-GBC"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "7.4.25",
+    "date": "2026-12-10"
+   },
+   "downloads": [
+    {
+     "name": "Basic",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7666,7 +8906,27 @@
    "esde": [
     "PIZZA-BOY-SC"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.4.43",
+    "date": "2026-12-08"
+   },
+   "downloads": [
+    {
+     "name": "Basic",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7735,7 +8995,21 @@
    "esde": [
     "PLAY!"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "0.72 (website); Play store 0.70, updated Jun 2, 2025",
+    "date": "2026-01-23"
+   },
+   "downloads": [
+    {
+     "name": "website stable",
+     "file": "Play-release.apk",
+     "pick": "Single APK.",
+     "url": ""
+    }
+   ],
+   "license": "BSD-2-Clause (per project; GitHub shows NOASSERTION)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7783,7 +9057,21 @@
    "esde": [
     "REAL3DOPLAYER"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.0.32 (free)",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "free 1.0.32",
+     "file": "real3DOPlayer_free_1.0.32.zip",
+     "pick": "Only build offered.",
+     "url": ""
+    }
+   ],
+   "license": "proprietary (freeware)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7843,7 +9131,34 @@
    "esde": [
     "RUFFLE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "0.261207",
+    "date": "2026-12-07",
+    "tag": "0.261207"
+   },
+   "downloads": [
+    {
+     "name": "arm64",
+     "file": "app-arm64-v8a-release.apk",
+     "pick": "Typical modern device.",
+     "url": ""
+    },
+    {
+     "name": "universal",
+     "file": "app-universal-release.apk",
+     "pick": "If unsure.",
+     "url": ""
+    },
+    {
+     "name": "armeabi-v7a / x86 / x86_64",
+     "file": "app-<abi>-release.apk",
+     "pick": "Other CPUs.",
+     "url": ""
+    }
+   ],
+   "license": "MIT OR Apache-2.0 (per project; GitHub shows NOASSERTION)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7912,7 +9227,27 @@
    "esde": [
     "SATURN-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "SaturnEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -7966,7 +9301,22 @@
    "esde": [
     "SEEDLESSDS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "SeedlessDS 1.0.3 Is Out! Local Multiplayer, Graphics Fixes, and Foldable Support",
+    "date": "2026-11-27",
+    "tag": "1.0.3"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "SeedlessDS-<ver>-release.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8042,7 +9392,22 @@
    "esde": [
     "SKYEMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "SkyEmu v5",
+    "date": "2026-02-12",
+    "tag": "v5"
+   },
+   "downloads": [
+    {
+     "name": "Android",
+     "file": "SkyEmu-v<ver>-Android.apk",
+     "pick": "Single APK.",
+     "url": ""
+    }
+   ],
+   "license": "MIT",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8097,7 +9462,10 @@
    "esde": [
     "SKYLINE"
    ],
-   "rev": 1,
+   "downloads": [],
+   "license": "MPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8186,7 +9554,27 @@
    "esde": [
     "SNES9X-EXPLUS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "Snes9xEXPlus artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8261,7 +9649,27 @@
    "esde": [
     "SPECCY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "5.9.14",
+    "date": "2026-11-21"
+   },
+   "downloads": [
+    {
+     "name": "Speccy (free)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Speccy+ / Deluxe (paid)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8314,7 +9722,22 @@
    "esde": [
     "STARBOARD"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.60.0",
+    "date": "2026-11-15",
+    "tag": "v0.60.0"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "Starboard-v<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8390,7 +9813,28 @@
    "esde": [
     "SUPER3"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "SUPER3 1.2.2",
+    "date": "2026-10-09",
+    "tag": "1.2.2"
+   },
+   "downloads": [
+    {
+     "name": "izzy2lost GitHub",
+     "file": "app-release.apk",
+     "pick": "Single APK.",
+     "url": ""
+    },
+    {
+     "name": "MrDawe GitHub",
+     "file": "app-release.apk (release titled \"ARM64\")",
+     "pick": "Alternative fork.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8460,7 +9904,27 @@
    "esde": [
     "SWAN-EMU"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.5.85",
+    "date": "2026-03-17"
+   },
+   "downloads": [
+    {
+     "name": "Play (paid)",
+     "file": "",
+     "pick": "Simplest.",
+     "url": ""
+    },
+    {
+     "name": "GitHub Actions artifact",
+     "file": "SwanEmu artifact (zip containing APK)",
+     "pick": "Free; needs a GitHub account; per-commit test builds.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8523,7 +9987,27 @@
    "esde": [
     "SWF-PLAYER"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.90 free (build 507)",
+    "date": "2024-08-26"
+   },
+   "downloads": [
+    {
+     "name": "free",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8582,7 +10066,22 @@
    "esde": [
     "VIRTUAL-VIRTUAL-BOY"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.18.2",
+    "date": "2025-03-28",
+    "tag": "v1.18.2"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "vvb-<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "custom/unrecognised licence file (see repo)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8653,7 +10152,27 @@
    "esde": [
     "VISUAL-PINBALL"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "10.8.1.6845",
+    "date": "2026-11-15"
+   },
+   "downloads": [
+    {
+     "name": "BGFX (Play)",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "app / app.gl",
+     "file": "",
+     "pick": "CI build package names.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0-or-later (transition from MAME-style licence, per LICENSE)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8706,7 +10225,22 @@
    "esde": [
     "WATERMELONDS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "WatermelonDS 0.8.0 Is Finally Here! Local Multiplayer, Graphics Fixes, and Foldable Support",
+    "date": "2026-11-27",
+    "tag": "0.8.0"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "WatermelonDS-<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8793,7 +10327,43 @@
    "esde": [
     "WINLATOR-CMOD"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "Cmod (Bionic) - default",
+     "file": "Winlator-Cmod-v13.1.1.apk (tag cmod_v13.1, 2025-08-07)",
+     "pick": "Default ES-DE entry.",
+     "url": ""
+    },
+    {
+     "name": "Cmod Glibc",
+     "file": "Winlator_7.1.3x_Cmod_GLIBC_v11R2.apk (tag Winlator-7.1.3x-Cmod-GLIBC-v11R2, 2024-10-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod Glibc\".",
+     "url": ""
+    },
+    {
+     "name": "Cmod PRoot",
+     "file": "Winlator-7.1.3b-Cmod-PROOT-v9fix1-release.apk (2024-09-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod PRoot\".",
+     "url": ""
+    },
+    {
+     "name": "Winlator-Ludashi",
+     "file": "bionic-ludashi.apk, bionic-vanilla.apk, redmagic-build.apk",
+     "pick": "bionic-vanilla = com.winlator.vanilla; ludashi = performance-spoof package; redmagic for RedMagic phones.",
+     "url": ""
+    }
+   ],
+   "license": "MIT (coffincolors); GPL-3.0 (Winlator-Ludashi)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "winlator",
+    "builtIn": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8862,7 +10432,39 @@
    "esde": [
     "WINLATOR-PROOT"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "Cmod (Bionic) - default",
+     "file": "Winlator-Cmod-v13.1.1.apk (tag cmod_v13.1, 2025-08-07)",
+     "pick": "Default ES-DE entry.",
+     "url": ""
+    },
+    {
+     "name": "Cmod Glibc",
+     "file": "Winlator_7.1.3x_Cmod_GLIBC_v11R2.apk (tag Winlator-7.1.3x-Cmod-GLIBC-v11R2, 2024-10-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod Glibc\".",
+     "url": ""
+    },
+    {
+     "name": "Cmod PRoot",
+     "file": "Winlator-7.1.3b-Cmod-PROOT-v9fix1-release.apk (2024-09-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod PRoot\".",
+     "url": ""
+    },
+    {
+     "name": "Winlator-Ludashi",
+     "file": "bionic-ludashi.apk, bionic-vanilla.apk, redmagic-build.apk",
+     "pick": "bionic-vanilla = com.winlator.vanilla; ludashi = performance-spoof package; redmagic for RedMagic phones.",
+     "url": ""
+    }
+   ],
+   "license": "MIT (coffincolors); GPL-3.0 (Winlator-Ludashi)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -8959,7 +10561,28 @@
    "esde": [
     "WINNATIVE"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v0.8.0-beta",
+    "date": "2026-10-12",
+    "tag": "v0.8.0-beta"
+   },
+   "downloads": [
+    {
+     "name": "Standard",
+     "file": "WinNative-<ver>-Standard-signed.apk",
+     "pick": "Default (com.winnative.cmod).",
+     "url": ""
+    },
+    {
+     "name": "Ludashi / Antutu / Pubg",
+     "file": "WinNative-<ver>-<Spoof>-signed.apk",
+     "pick": "Spoof builds that trigger max-performance modes on some phones.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9016,7 +10639,22 @@
    "esde": [
     "X1-BOX"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "X1 BOX 1.3.4",
+    "date": "2026-11-27",
+    "tag": "1.3.4"
+   },
+   "downloads": [
+    {
+     "name": "GitHub APK",
+     "file": "X1BOX-<ver>-<build>-release.apk",
+     "pick": "Single APK.",
+     "url": ""
+    }
+   ],
+   "license": "custom/unrecognised licence file (see repo)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9071,7 +10709,22 @@
    "esde": [
     "XENDROID"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "XenDroid 0b11201",
+    "date": "2026-08-14",
+    "tag": "XenDroid-0b11201"
+   },
+   "downloads": [
+    {
+     "name": "single",
+     "file": "XenDroid_Release_<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "not stated",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9139,7 +10792,22 @@
    "esde": [
     "XENRA"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "Xenra v0.5.0",
+    "date": "2026-11-11",
+    "tag": "v0.5.0"
+   },
+   "downloads": [
+    {
+     "name": "Android",
+     "file": "Xenra-Android-<ver>.apk",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "license": "custom/unrecognised licence file (see repo)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9258,7 +10926,22 @@
    "esde": [
     "FLYCAST"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "v2.7: Localization, Naomi multiscreen",
+    "date": "2026-08-19",
+    "tag": "v2.7"
+   },
+   "downloads": [
+    {
+     "name": "GitHub APK",
+     "file": "flycast-<ver>.apk",
+     "pick": "Single universal APK.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -9477,7 +11160,22 @@
    "esde": [
     "MAME4DROID"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "MAME4droid 1.16.8",
+    "date": "2023-09-06",
+    "tag": "1.16.8"
+   },
+   "downloads": [
+    {
+     "name": "single APK",
+     "file": "MAME4droid.0.139u1-<ver>-release.apk",
+     "pick": "Only one APK.",
+     "url": ""
+    }
+   ],
+   "license": "MAME-derived; no licence detected by GitHub",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10062,7 +11760,22 @@
    "esde": [
     "MAME4DROID-CURRENT"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "MAME4droid 2026(0.289) 1.41.2",
+    "date": "2026-09-16",
+    "tag": "v1.41.2"
+   },
+   "downloads": [
+    {
+     "name": "single APK",
+     "file": "MAME4droid.2026-<ver>-release.apk",
+     "pick": "Only one APK per release.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10132,7 +11845,28 @@
    "esde": [
     "MELONDS"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.0.1",
+    "date": "2026-05-06",
+    "tag": "2.0.1"
+   },
+   "downloads": [
+    {
+     "name": "stable",
+     "file": "app-gitHub-prod-release.apk",
+     "pick": "Normal install (me.magnum.melonds).",
+     "url": ""
+    },
+    {
+     "name": "nightly",
+     "file": "app-gitHub-nightly-release.apk (tag nightly-release)",
+     "pick": "Installs alongside stable (me.magnum.melonds.nightly per ES-DE).",
+     "url": "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release"
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10217,7 +11951,33 @@
    "esde": [
     "M64PLUS-FZ"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": "2024-04-01"
+   },
+   "downloads": [
+    {
+     "name": "free",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "Amazon",
+     "file": "",
+     "pick": "Amazon Appstore build (not verified).",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0 (Mupen64Plus AE fork)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10368,7 +12128,31 @@
    "esde": [
     "PPSSPP"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2.0",
+    "date": "2026-12-09"
+   },
+   "downloads": [
+    {
+     "name": "Free vs Gold",
+     "file": "",
+     "pick": "Same features; Gold supports the developer.",
+     "url": ""
+    },
+    {
+     "name": "ppsspp.apk vs ppsspp_vr.apk",
+     "file": "",
+     "pick": "ppsspp.apk for phones/handhelds; _vr only for Quest/Pico headsets.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0-or-later (per project; GitHub shows NOASSERTION)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "ppsspp",
+    "note": "ppsspp"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10433,7 +12217,21 @@
    "esde": [
     "REDREAM"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "1.2.12",
+    "date": "2026-08-08"
+   },
+   "downloads": [
+    {
+     "name": "free / Premium",
+     "file": "",
+     "pick": "Same app; Premium is an in-app upgrade.",
+     "url": ""
+    }
+   ],
+   "license": "proprietary",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10526,7 +12324,33 @@
    "sourceNote": "The Play Store copy updates less often; retroarch.com has the newest 64-bit build.",
    "obtainium": "obtainium://add/https://github.com/libretro/RetroArch",
    "open": true,
-   "rev": 1,
+   "latest": {
+    "version": "1.22.2",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "RetroArch (64-bit) / RetroArch Plus",
+     "file": "RetroArch_aarch64.apk",
+     "pick": "Best choice for a modern 64-bit phone or handheld.",
+     "url": ""
+    },
+    {
+     "name": "RetroArch (standard)",
+     "file": "RetroArch.apk",
+     "pick": "Same package as Play/F-Droid \"RetroArch\"; installs as a separate app from the 64-bit one.",
+     "url": ""
+    },
+    {
+     "name": "RetroArch 32-bit",
+     "file": "RetroArch_ra32.apk",
+     "pick": "Only for old 32-bit-only devices.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0 (per project; not re-checked)",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10663,7 +12487,33 @@
    "esde": [
     "SCUMMVM"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "2026.4.1 (Android)",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "arm64-v8a",
+     "file": "scummvm-<ver>-android-arm64-v8a.apk",
+     "pick": "Modern devices.",
+     "url": ""
+    },
+    {
+     "name": "armeabi-v7a",
+     "file": "scummvm-<ver>-android-armeabi-v7a-nn.apk",
+     "pick": "Old 32-bit.",
+     "url": ""
+    },
+    {
+     "name": "daily",
+     "file": "",
+     "pick": "Testing only.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-3.0",
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10785,7 +12635,36 @@
    "esde": [
     "VITA3K"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "official",
+     "file": "android-latest.apk",
+     "pick": "Default.",
+     "url": ""
+    },
+    {
+     "name": "ZX fork aarch64",
+     "file": "vita3k-aarch64-v<ver>_build<n>.apk",
+     "pick": "Fork; installs separately.",
+     "url": ""
+    },
+    {
+     "name": "ZX fork armv7a",
+     "file": "vita3k-armv7a_v<ver>_build<n>.apk",
+     "pick": "32-bit devices.",
+     "url": ""
+    }
+   ],
+   "license": "GPL-2.0",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "vita3k"
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -10865,7 +12744,43 @@
    "esde": [
     "WINLATOR-GLIBC"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "",
+    "date": ""
+   },
+   "downloads": [
+    {
+     "name": "Cmod (Bionic) - default",
+     "file": "Winlator-Cmod-v13.1.1.apk (tag cmod_v13.1, 2025-08-07)",
+     "pick": "Default ES-DE entry.",
+     "url": ""
+    },
+    {
+     "name": "Cmod Glibc",
+     "file": "Winlator_7.1.3x_Cmod_GLIBC_v11R2.apk (tag Winlator-7.1.3x-Cmod-GLIBC-v11R2, 2024-10-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod Glibc\".",
+     "url": ""
+    },
+    {
+     "name": "Cmod PRoot",
+     "file": "Winlator-7.1.3b-Cmod-PROOT-v9fix1-release.apk (2024-09-21)",
+     "pick": "Select ES-DE alt entry \"Winlator Cmod PRoot\".",
+     "url": ""
+    },
+    {
+     "name": "Winlator-Ludashi",
+     "file": "bionic-ludashi.apk, bionic-vanilla.apk, redmagic-build.apk",
+     "pick": "bionic-vanilla = com.winlator.vanilla; ludashi = performance-spoof package; redmagic for RedMagic phones.",
+     "url": ""
+    }
+   ],
+   "license": "MIT (coffincolors); GPL-3.0 (Winlator-Ludashi)",
+   "checked": "2026-12-11",
+   "gpuDrivers": {
+    "where": "winlator",
+    "builtIn": true
+   },
+   "rev": 2,
    "updatedAt": "2026-12-11"
   },
   {
@@ -11029,7 +12944,26 @@
    "esde": [
     "YABASANSHIRO-2"
    ],
-   "rev": 1,
+   "latest": {
+    "version": "3.2.3-PRO",
+    "date": "2026-12-03"
+   },
+   "downloads": [
+    {
+     "name": "Pro",
+     "file": "",
+     "pick": "",
+     "url": ""
+    },
+    {
+     "name": "free",
+     "file": "",
+     "pick": "",
+     "url": ""
+    }
+   ],
+   "checked": "2026-12-11",
+   "rev": 2,
    "updatedAt": "2026-12-11"
   }
  ]

@@ -14,6 +14,13 @@ Served by GitHub Pages at `https://adamplusplus.github.io/emulator-catalogue/v1/
 Every record has `rev` and `updatedAt`; a removed record stays with `retired: true`. Shelf checks once a day, downloads
 only files whose sha256 changed, verifies them, and falls back to its built-in copy when offline.
 
+Each emulator record also carries what Shelf's emulator manager needs: `latest` (newest release: version, tag, date),
+`downloads` (which file to pick), `license`, `flag` (an outdated, superseded or frozen core, with what to use instead),
+`gpuDrivers` (the app loads a custom GPU driver such as Turnip) and, for cores, `freshness.pushedAt` (when its code
+last changed). A [daily workflow](.github/workflows/refresh-latest.yml) (`scripts/refresh-latest.js`) refreshes
+`latest` from each app's GitHub releases and `freshness` from each core's repository, and re-signs `index.json`; the
+Shelf generator never moves a record back to an older release.
+
 Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
 
