@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "systems",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-11",
  "records": [
   {
@@ -3215,6 +3215,53 @@
    "emulation": {
     "status": "experimental",
     "why": "Plays through MAME4droid (the 2024 build). Each game is a MAME set; its artwork goes in an artwork folder beside the games."
+   },
+   "aliases": [],
+   "drop": 0,
+   "rev": 1,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "id": "love2d",
+   "name": "LÖVE",
+   "short": "LÖVE",
+   "maker": "Open source",
+   "year": 2008,
+   "kind": "computer",
+   "colors": {
+    "body": "#2a2a30",
+    "trim": "#5a5a64",
+    "accent": "#e74a99"
+   },
+   "examples": [
+    "Balatro",
+    "Mari0",
+    "Move or Die",
+    "Oh My Giraffe",
+    "Blue Revolver",
+    "Journey to the Center of Hawkthorne"
+   ],
+   "fact": "The Lua game framework Balatro was made in; each game is one .love file that the LÖVE app plays.",
+   "price": null,
+   "sales": null,
+   "model": {
+    "form": "pc",
+    "era": "computer"
+   },
+   "box": {
+    "kind": "card",
+    "w": 300,
+    "h": 380,
+    "d": 80,
+    "band": "#5a5a64",
+    "media": "floppy35"
+   },
+   "art": {
+    "frontAspect": 0.789
+   },
+   "emulation": {
+    "status": "experimental",
+    "why": "Shelf opens each .love file in LÖVE for Android, the framework's own app. A game made for an older LÖVE version may not start."
    },
    "aliases": [],
    "drop": 0,
