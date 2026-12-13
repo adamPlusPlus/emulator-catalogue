@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 6,
- "updatedAt": "2026-12-12",
+ "version": 7,
+ "updatedAt": "2026-12-13",
  "records": [
   {
    "id": "aethersx2",
@@ -1649,11 +1649,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -1950,11 +1950,11 @@
      "dolphin"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -2007,11 +2007,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-10",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -2098,11 +2098,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -2454,11 +2454,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-09-19",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -2772,11 +2772,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -2985,11 +2985,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -3015,11 +3015,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -3045,11 +3045,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-08",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -3532,11 +3532,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-07-21",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -3768,11 +3768,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -3858,11 +3858,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-02",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4085,11 +4085,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-06",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4120,11 +4120,11 @@
      "core:snes9x"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-17",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4148,11 +4148,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4221,11 +4221,11 @@
      "core:pcsx_rearmed"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-10-24",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4275,11 +4275,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4303,11 +4303,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4508,11 +4508,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4536,11 +4536,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4564,11 +4564,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4592,11 +4592,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4620,11 +4620,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4728,11 +4728,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-08-23",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -4766,11 +4766,11 @@
      "yabasanshiro"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-13",
    "freshness": {
-    "pushedAt": "2026-11-25",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-13"
    }
   },
   {
@@ -36552,9 +36552,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "47c5fe5_canary_experimental",
-    "tag": "47c5fe5",
-    "date": "2026-12-06"
+    "version": "ff7fc3b_canary_experimental",
+    "tag": "ff7fc3b",
+    "date": "2026-12-13"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -36607,8 +36607,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-13"
   },
   {
    "id": "yabasanshiro",
