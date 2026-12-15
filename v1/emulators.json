@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 7,
- "updatedAt": "2026-12-13",
+ "version": 8,
+ "updatedAt": "2026-12-15",
  "records": [
   {
    "id": "aethersx2",
@@ -1262,9 +1262,9 @@
     "AZAHAR"
    ],
    "latest": {
-    "version": "Azahar 2127.1",
-    "date": "2026-11-29",
-    "tag": "2127.1"
+    "version": "Azahar 2127.1.1",
+    "tag": "2127.1.1",
+    "date": "2026-12-14"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -1358,8 +1358,8 @@
    "gpuDrivers": {
     "where": "azahar"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "cemu",
@@ -1510,11 +1510,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-04-20",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -1590,11 +1590,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-12",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -1858,11 +1858,11 @@
      "azahar"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-09-20",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -1950,11 +1950,11 @@
      "dolphin"
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-13",
+   "rev": 5,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2007,11 +2007,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2098,11 +2098,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2331,11 +2331,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-11-27",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2360,11 +2360,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-08",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2390,11 +2390,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-08",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2454,11 +2454,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2742,11 +2742,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2772,11 +2772,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2803,11 +2803,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -2985,11 +2985,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3015,11 +3015,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3045,11 +3045,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3471,11 +3471,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-09",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-13",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3625,11 +3625,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-07",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3768,11 +3768,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3858,11 +3858,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -3918,11 +3918,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-11-21",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4148,11 +4148,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4275,11 +4275,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4508,11 +4508,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4536,11 +4536,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4564,11 +4564,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4592,11 +4592,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -4620,11 +4620,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-14",
+    "checked": "2026-12-15"
    }
   },
   {
@@ -6522,9 +6522,9 @@
     "BACHATAS4"
    ],
    "latest": {
-    "version": "Bachata S4 v0.2.7",
-    "date": "2026-11-29",
-    "tag": "v0.2.7"
+    "version": "Bachata S4 v0.2.8",
+    "tag": "v0.2.8",
+    "date": "2026-12-14"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6537,8 +6537,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "esde-c64-emu",
@@ -7678,9 +7678,9 @@
     "EMUCOREX"
    ],
    "latest": {
-    "version": "v0.6.4",
-    "date": "2026-12-05",
-    "tag": "v0.6.4"
+    "version": "v0.6.5",
+    "tag": "v0.6.5",
+    "date": "2026-12-14"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7699,8 +7699,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "esde-epsxe",
@@ -9185,12 +9185,12 @@
    "esdeDesktop": [
     "LIME3DS"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12",
+   "rev": 4,
+   "updatedAt": "2026-12-15",
    "latest": {
-    "version": "Azahar 2127.1",
-    "tag": "2127.1",
-    "date": "2026-11-29"
+    "version": "Azahar 2127.1.1",
+    "tag": "2127.1.1",
+    "date": "2026-12-14"
    }
   },
   {
