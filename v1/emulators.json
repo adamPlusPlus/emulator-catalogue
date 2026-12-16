@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 8,
- "updatedAt": "2026-12-15",
+ "version": 9,
+ "updatedAt": "2026-12-16",
  "records": [
   {
    "id": "aethersx2",
@@ -2007,11 +2007,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2098,11 +2098,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2162,11 +2162,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-10",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2250,11 +2250,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-11-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2360,11 +2360,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
+   "rev": 4,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2390,11 +2390,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
+   "rev": 4,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2482,11 +2482,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-04-20",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -2772,11 +2772,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -3768,11 +3768,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -4148,11 +4148,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -4303,11 +4303,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
+   "rev": 4,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-15",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -4670,11 +4670,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-11",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-16",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -29487,8 +29487,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "3.5.0",
-    "date": "2026-12-10"
+    "version": "v3.6.1",
+    "tag": "v3.6.1",
+    "date": "2026-12-15"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -29497,8 +29498,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "r-armflash",
@@ -36416,8 +36417,9 @@
    "obtainium": "obtainium://add/https://github.com/xemu-project/xemu",
    "open": true,
    "latest": {
-    "version": "v0.8.140",
-    "date": "2026-12-05"
+    "version": "v0.8.141",
+    "tag": "v0.8.141",
+    "date": "2026-12-15"
    },
    "license": "GPL-2.0 (repo shows \"Other\")",
    "desktop": {
@@ -36512,8 +36514,8 @@
    "esdeDesktop": [
     "XEMU"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "xenia",
