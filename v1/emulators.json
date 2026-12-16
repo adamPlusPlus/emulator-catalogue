@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 9,
+ "version": 10,
  "updatedAt": "2026-12-16",
  "records": [
   {
@@ -2162,10 +2162,10 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
+   "rev": 4,
    "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
    }
   },
@@ -2360,10 +2360,10 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
+   "rev": 5,
    "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
    }
   },
@@ -2390,10 +2390,10 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
+   "rev": 5,
    "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
    }
   },
@@ -2985,11 +2985,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-16",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -3015,11 +3015,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-16",
+    "checked": "2026-12-16"
    }
   },
   {
@@ -3768,10 +3768,10 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
+   "rev": 6,
    "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
    }
   },
@@ -4148,10 +4148,10 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
+   "rev": 6,
    "updatedAt": "2026-12-16",
    "freshness": {
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
    }
   },
@@ -6226,9 +6226,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.8.2",
-    "date": "2026-12-11",
-    "tag": "1.8.2"
+    "version": "ARMSX3 1.9",
+    "tag": "1.9.2",
+    "date": "2026-12-16"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6259,8 +6259,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "esde-ax360e",
@@ -12225,9 +12225,9 @@
     "SEEDLESSDS"
    ],
    "latest": {
-    "version": "SeedlessDS 1.0.3 Is Out! Local Multiplayer, Graphics Fixes, and Foldable Support",
-    "date": "2026-11-27",
-    "tag": "1.0.3"
+    "version": "SeedlessDS 1.0.4",
+    "tag": "1.0.4",
+    "date": "2026-12-16"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -12240,8 +12240,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "esde-skyemu",
@@ -13348,9 +13348,9 @@
     "WATERMELONDS"
    ],
    "latest": {
-    "version": "WatermelonDS 0.8.0 Is Finally Here! Local Multiplayer, Graphics Fixes, and Foldable Support",
-    "date": "2026-11-27",
-    "tag": "0.8.0"
+    "version": "WatermelonDS 0.8.1! Preview your layout while you play and more fixes!",
+    "tag": "0.8.1",
+    "date": "2026-12-16"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -13363,8 +13363,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "esde-winlator-cmod",
@@ -29487,9 +29487,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.6.1",
-    "tag": "v3.6.1",
-    "date": "2026-12-15"
+    "version": "v3.7.0",
+    "tag": "v3.7.0",
+    "date": "2026-12-16"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -29498,7 +29498,7 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 2,
+   "rev": 3,
    "updatedAt": "2026-12-16"
   },
   {
