@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 11,
- "updatedAt": "2026-12-17",
+ "version": 12,
+ "updatedAt": "2026-12-18",
  "records": [
   {
    "id": "aethersx2",
@@ -1590,11 +1590,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
+   "rev": 4,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-17",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -1822,11 +1822,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-11-29",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -1950,11 +1950,11 @@
      "dolphin"
     ]
    },
-   "rev": 5,
-   "updatedAt": "2026-12-15",
+   "rev": 6,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2098,11 +2098,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-17",
+   "rev": 7,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2331,11 +2331,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
+   "rev": 4,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-15",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2360,11 +2360,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-16",
+   "rev": 6,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-16",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-17",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2390,11 +2390,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-16",
+   "rev": 6,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-16",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-17",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2772,11 +2772,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-16",
+   "rev": 6,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-15",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -2985,11 +2985,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-17",
+   "rev": 7,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -3015,11 +3015,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-17",
+   "rev": 7,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -3768,11 +3768,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 7,
-   "updatedAt": "2026-12-17",
+   "rev": 8,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -4148,11 +4148,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-16",
+   "rev": 7,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-16",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-17",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -4670,11 +4670,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-17",
+   "rev": 5,
+   "updatedAt": "2026-12-18",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-18"
    }
   },
   {
@@ -6096,9 +6096,9 @@
     "ARMSX2"
    ],
    "latest": {
-    "version": "ARMSX2 3.0.3",
-    "date": "2026-12-10",
-    "tag": "3.0.3"
+    "version": "ARMSX2 3.0.4 ",
+    "tag": "3.0.4",
+    "date": "2026-12-18"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -6152,8 +6152,8 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "esde-armsx3",
@@ -6226,9 +6226,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.9.3 ",
-    "tag": "1.9.3",
-    "date": "2026-12-17"
+    "version": "ARMSX3 1.9.4 ",
+    "tag": "1.9.4",
+    "date": "2026-12-18"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6259,8 +6259,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-17"
+   "rev": 6,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "esde-ax360e",
@@ -7678,9 +7678,9 @@
     "EMUCOREX"
    ],
    "latest": {
-    "version": "v0.6.5",
-    "tag": "v0.6.5",
-    "date": "2026-12-14"
+    "version": "v0.6.6",
+    "tag": "v0.6.6",
+    "date": "2026-12-18"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7699,8 +7699,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-15"
+   "rev": 5,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "esde-epsxe",
@@ -11146,9 +11146,9 @@
     "PICO-8"
    ],
    "latest": {
-    "version": "1.6.6",
-    "date": "2026-08-26",
-    "tag": "1.6.6"
+    "version": "1.7.1",
+    "tag": "1.7.1",
+    "date": "2026-12-18"
    },
    "license": "MIT",
    "downloads": [
@@ -11241,8 +11241,8 @@
    "esdeDesktop": [
     "PICO-8"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "esde-pixl8",
@@ -33200,8 +33200,9 @@
    "obtainium": "obtainium://add/https://github.com/imranr98/obtainium",
    "open": true,
    "latest": {
-    "version": "1.7.5",
-    "date": "2026-11-23"
+    "version": "v1.7.6",
+    "tag": "v1.7.6",
+    "date": "2026-12-18"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -33210,8 +33211,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "r-ootake",
