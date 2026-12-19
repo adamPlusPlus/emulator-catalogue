@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 12,
- "updatedAt": "2026-12-18",
+ "version": 13,
+ "updatedAt": "2026-12-19",
  "records": [
   {
    "id": "aethersx2",
@@ -1677,11 +1677,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-06",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -1822,11 +1822,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-18",
+   "rev": 4,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -1950,11 +1950,11 @@
      "dolphin"
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-18",
+   "rev": 7,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2360,11 +2360,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-18",
+   "rev": 7,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2390,11 +2390,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-18",
+   "rev": 7,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2742,11 +2742,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-17",
+   "rev": 5,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2772,11 +2772,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 6,
-   "updatedAt": "2026-12-18",
+   "rev": 7,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2803,11 +2803,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-17",
+   "rev": 5,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -2985,11 +2985,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 7,
-   "updatedAt": "2026-12-18",
+   "rev": 8,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -3015,11 +3015,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 7,
-   "updatedAt": "2026-12-18",
+   "rev": 8,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -3202,11 +3202,11 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
+   "rev": 3,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-10-28",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -3768,11 +3768,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 8,
-   "updatedAt": "2026-12-18",
+   "rev": 9,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -4148,11 +4148,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 7,
-   "updatedAt": "2026-12-18",
+   "rev": 8,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -4275,11 +4275,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
+   "rev": 5,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-18",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -4670,11 +4670,11 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-18",
+   "rev": 6,
+   "updatedAt": "2026-12-19",
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-19",
+    "checked": "2026-12-19"
    }
   },
   {
@@ -7597,9 +7597,9 @@
     "EMUCOREV"
    ],
    "latest": {
-    "version": "v0.3.3",
-    "date": "2026-12-07",
-    "tag": "v0.3.3"
+    "version": "v0.3.4",
+    "tag": "v0.3.4",
+    "date": "2026-12-18"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -7618,8 +7618,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "esde-emucorex",
@@ -29488,9 +29488,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.8.0",
-    "tag": "v3.8.0",
-    "date": "2026-12-17"
+    "version": "v3.9.0",
+    "tag": "v3.9.0",
+    "date": "2026-12-19"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -29499,8 +29499,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-17"
+   "rev": 5,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "r-armflash",
@@ -36556,9 +36556,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "912a647_canary_experimental",
-    "tag": "912a647",
-    "date": "2026-12-16"
+    "version": "c9e339c_canary_experimental",
+    "tag": "c9e339c",
+    "date": "2026-12-18"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -36611,8 +36611,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 6,
-   "updatedAt": "2026-12-17"
+   "rev": 7,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "yabasanshiro",
