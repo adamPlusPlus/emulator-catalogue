@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 14,
+ "version": 15,
  "updatedAt": "2026-12-20",
  "records": [
   {
@@ -1510,12 +1510,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:a5200",
@@ -1540,12 +1540,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-01",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:amiarcadia",
@@ -1590,12 +1590,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-18",
    "freshness": {
     "pushedAt": "2026-12-17",
     "checked": "2026-12-18"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-18"
   },
   {
    "id": "core:ardens",
@@ -1618,12 +1618,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-05",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:atari800",
@@ -1645,16 +1645,39 @@
     "In RetroArch: Online Updater → Core Downloader → Atari800."
    ],
    "bios": [
-    "Atari OS ROMs"
+    "ATARIXL.ROM, ATARIBAS.ROM, ATARIOSA.ROM, ATARIOSB.ROM (optional; built-in replacements otherwise)",
+    "5200.rom for Atari 5200 games"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "id": "core:azahar",
+   "name": "Azahar",
+   "kind": "core",
+   "parent": "retroarch",
+   "core": "azahar_libretro_android.so",
+   "systems": [
+    "3ds"
+   ],
+   "blurb": "Nintendo 3DS inside RetroArch, from Azahar (the Citra successor); decrypted games only.",
+   "status": "active",
+   "links": {},
+   "apps": [],
+   "setup": [
+    "In RetroArch: Online Updater → Core Downloader → Azahar."
+   ],
+   "bios": [],
+   "sources": [],
+   "open": false,
+   "rev": 1,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:b2",
@@ -1677,12 +1700,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:bk",
@@ -1705,12 +1728,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-04",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:bluemsx",
@@ -1737,12 +1760,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:bsnes",
@@ -1765,12 +1788,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:cap32",
@@ -1794,12 +1817,36 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-09",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
+  },
+  {
+   "id": "core:cemu",
+   "name": "Cemu",
+   "kind": "core",
+   "parent": "retroarch",
+   "core": "cemu_libretro_android.so",
+   "systems": [
+    "wiiu"
+   ],
+   "blurb": "Wii U inside RetroArch (Vulkan or OpenGL 4.5); no save states. New and demanding.",
+   "status": "beta",
+   "links": {},
+   "apps": [],
+   "setup": [
+    "In RetroArch: Online Updater → Core Downloader → Cemu."
+   ],
+   "bios": [
+    "Cemu/keys.txt, only for encrypted .wud and .wux games"
+   ],
+   "sources": [],
+   "open": false,
+   "rev": 1,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:chailove",
@@ -1822,12 +1869,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-19",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "core:citra",
@@ -1855,15 +1902,16 @@
     "since": "2024",
     "why": "core_citra",
     "instead": [
-     "azahar"
+     "azahar",
+     "core:azahar"
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:daphne",
@@ -1886,12 +1934,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:desmume",
@@ -1914,12 +1962,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:dolphin",
@@ -1950,12 +1998,12 @@
      "dolphin"
     ]
    },
-   "rev": 7,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-19",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "core:dosbox_pure",
@@ -1979,12 +2027,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-10-06",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:easyrpg",
@@ -2007,12 +2055,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-16",
    "freshness": {
     "pushedAt": "2026-12-15",
     "checked": "2026-12-16"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "core:ep128emu_core",
@@ -2035,12 +2083,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-15",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:fake08",
@@ -2063,12 +2111,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-06-13",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:fbneo",
@@ -2098,12 +2146,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 8,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 8,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:fceumm",
@@ -2129,12 +2177,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-22",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:flycast",
@@ -2158,16 +2206,18 @@
     "In RetroArch: Online Updater → Core Downloader → Flycast."
    ],
    "bios": [
-    "Dreamcast BIOS (dc_boot.bin, dc_flash.bin) for some games"
+    "dc/dc_boot.bin (optional; Flycast boots most games without it)",
+    "dc/naomi.zip, dc/naomi2.zip, dc/awbios.zip for NAOMI, NAOMI 2 and Atomiswave games",
+    "dc/hod2bios.zip, dc/f355bios.zip, dc/f355dlx.zip, dc/airlbios.zip for the games that need them"
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-16",
    "freshness": {
     "pushedAt": "2026-12-16",
     "checked": "2026-12-16"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:fmsx",
@@ -2187,15 +2237,18 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → fMSX."
    ],
-   "bios": [],
+   "bios": [
+    "MSX.ROM, MSX2.ROM, MSX2EXT.ROM, MSX2P.ROM, MSX2PEXT.ROM",
+    "DISK.ROM, FMPAC.ROM, KANJI.ROM, MSXDOS2.ROM, PAINTER.ROM (optional)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-26",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:freechaf",
@@ -2216,16 +2269,17 @@
     "In RetroArch: Online Updater → Core Downloader → FreeChaF."
    ],
    "bios": [
-    "sl31253.bin, sl31254.bin"
+    "sl31253.bin, sl31254.bin",
+    "sl90025.bin (Channel F II)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:freeintv",
@@ -2250,12 +2304,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-16",
    "freshness": {
     "pushedAt": "2026-12-15",
     "checked": "2026-12-16"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "core:fuse",
@@ -2278,12 +2332,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-02",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:galaksija",
@@ -2328,15 +2382,17 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → Gambatte."
    ],
-   "bios": [],
+   "bios": [
+    "gb_bios.bin, gbc_bios.bin (optional boot ROMs)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-18",
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-18"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:gearboy",
@@ -2357,15 +2413,18 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → Gearboy."
    ],
-   "bios": [],
+   "bios": [
+    "dmg_boot.bin, cgb_boot.bin (optional boot ROMs)",
+    "SGB1.sfc or SGB2.sfc (optional, Super Game Boy border and palette)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 8,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 9,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:gearcoleco",
@@ -2390,12 +2449,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 8,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 8,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -2420,16 +2479,17 @@
     "In RetroArch: Online Updater → Core Downloader → Genesis Plus GX."
    ],
    "bios": [
-    "Sega CD BIOS for CD games"
+    "bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin for Sega CD games (the game's region)",
+    "bios_MD.bin, bios_U.sms, bios_E.sms, bios_J.sms, bios.gg (optional boot ROMs)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:gpsp",
@@ -2454,12 +2514,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:gw",
@@ -2482,12 +2542,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-16",
    "freshness": {
     "pushedAt": "2026-12-15",
     "checked": "2026-12-16"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "core:handy",
@@ -2508,16 +2568,16 @@
     "In RetroArch: Online Updater → Core Downloader → Handy."
    ],
    "bios": [
-    "lynxboot.img"
+    "lynxboot.img (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:hatari",
@@ -2542,12 +2602,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-29",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:jaxe",
@@ -2570,12 +2630,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-07-24",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:jollycv",
@@ -2596,16 +2656,17 @@
     "In RetroArch: Online Updater → Core Downloader → JollyCV."
    ],
    "bios": [
-    "bioscv.rom"
+    "bioscv.rom (CreatiVision)",
+    "coleco.rom for ColecoVision games (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-11",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:kronos",
@@ -2614,7 +2675,8 @@
    "parent": "retroarch",
    "core": "kronos_libretro_android.so",
    "systems": [
-    "saturn"
+    "saturn",
+    "stv"
    ],
    "blurb": "Saturn with upscaling; needs OpenGL 4.",
    "status": "active",
@@ -2626,16 +2688,18 @@
     "In RetroArch: Online Updater → Core Downloader → Kronos."
    ],
    "bios": [
-    "Saturn BIOS"
+    "kronos/saturn_bios.bin",
+    "kronos/stvbios.zip for ST-V games",
+    "mpr-18811-mx.ic1, mpr-19367-mx.ic1 (optional, KOF '95 and Ultraman carts)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-06",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:lowresnx",
@@ -2658,12 +2722,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-30",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:lutro",
@@ -2686,12 +2750,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-09",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:m2000",
@@ -2714,12 +2778,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-05",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mame",
@@ -2742,12 +2806,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "core:mame2003_plus",
@@ -2772,12 +2836,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 8,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 8,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mamearcade",
@@ -2803,12 +2867,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "core:mednafen_lynx",
@@ -2833,12 +2897,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mednafen_ngp",
@@ -2862,12 +2926,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-06-14",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mednafen_pce",
@@ -2890,16 +2954,17 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle PCE."
    ],
    "bios": [
-    "syscard3.pce for CD games"
+    "syscard3.pce for CD games",
+    "syscard1.pce, syscard2.pce, gexpress.pce (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-22",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_pce_fast",
@@ -2921,16 +2986,17 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle PCE Fast."
    ],
    "bios": [
-    "syscard3.pce for CD games"
+    "syscard3.pce for CD games",
+    "syscard1.pce, syscard2.pce, gexpress.pce (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-27",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_pcfx",
@@ -2955,12 +3021,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-04",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mednafen_psx",
@@ -2981,16 +3047,17 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle PSX."
    ],
    "bios": [
-    "PlayStation BIOS (scph5501.bin and others)"
+    "scph5500.bin (Japan), scph5501.bin (USA) or scph5502.bin (Europe), for the game's region",
+    "psxonpsp660.bin or ps1_rom.bin (optional, region-free)"
    ],
    "sources": [],
    "open": true,
-   "rev": 9,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 10,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3011,16 +3078,17 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle PSX HW."
    ],
    "bios": [
-    "PlayStation BIOS"
+    "scph5500.bin (Japan), scph5501.bin (USA) or scph5502.bin (Europe), for the game's region",
+    "psxonpsp660.bin or ps1_rom.bin (optional, region-free)"
    ],
    "sources": [],
    "open": true,
-   "rev": 9,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 10,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3041,16 +3109,18 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle Saturn."
    ],
    "bios": [
-    "Saturn BIOS (sega_101.bin, mpr-17933.bin)"
+    "sega_101.bin (Japan), mpr-17933.bin (USA and Europe)",
+    "mpr-18811-mx.ic1 (The King of Fighters '95), mpr-19367-mx.ic1 (Ultraman) (optional)",
+    "stvbios.zip for ST-V games (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-17",
    "freshness": {
     "pushedAt": "2026-12-17",
     "checked": "2026-12-17"
-   }
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_supergrafx",
@@ -3073,16 +3143,17 @@
     "In RetroArch: Online Updater → Core Downloader → Beetle SuperGrafx."
    ],
    "bios": [
-    "syscard3.pce for CD games"
+    "syscard3.pce for CD games",
+    "syscard1.pce, syscard2.pce, gexpress.pce (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-10-06",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mednafen_vb",
@@ -3105,12 +3176,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-03",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mednafen_wswan",
@@ -3134,12 +3205,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-07-31",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:melonds",
@@ -3172,12 +3243,12 @@
      "melonds-android"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-15",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:melondsds",
@@ -3198,16 +3269,17 @@
     "In RetroArch: Online Updater → Core Downloader → melonDS DS."
    ],
    "bios": [
-    "DS BIOS and firmware (optional)"
+    "bios7.bin, bios9.bin, firmware.bin (optional)",
+    "dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin for DSi games"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mesen",
@@ -3232,12 +3304,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mesen-s",
@@ -3262,12 +3334,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mgba",
@@ -3294,12 +3366,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-08",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:minivmac",
@@ -3310,7 +3382,7 @@
    "systems": [
     "mac"
    ],
-   "blurb": "Classic 68k Macintosh (a Mac Plus): System 1 to 7 games.",
+   "blurb": "Classic 68k Macintosh (a Mac II): System 1 to 7 games.",
    "status": "active",
    "links": {
     "github": "https://github.com/libretro/libretro-minivmac"
@@ -3320,16 +3392,16 @@
     "In RetroArch: Online Updater → Core Downloader → Mini vMac."
    ],
    "bios": [
-    "vMac.ROM (Mac Plus ROM)"
+    "MacII.ROM (Macintosh II ROM)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:mojozork",
@@ -3352,12 +3424,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-14",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mu",
@@ -3382,12 +3454,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-26",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:mupen64plus_next_gles3",
@@ -3408,15 +3480,17 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → Mupen64Plus-Next."
    ],
-   "bios": [],
+   "bios": [
+    "Mupen64plus/IPL.n64 for 64DD games"
+   ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-24",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:neocd",
@@ -3437,16 +3511,17 @@
     "In RetroArch: Online Updater → Core Downloader → NeoCD."
    ],
    "bios": [
-    "Neo Geo CD BIOS"
+    "neocd/ folder: one CD BIOS (neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom or neocd.bin)",
+    "neocd/ng-lo.rom or neocd/000-lo.lo"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-10-03",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:nestopia",
@@ -3471,12 +3546,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:np2kai",
@@ -3497,16 +3572,16 @@
     "In RetroArch: Online Updater → Core Downloader → Neko Project II Kai."
    ],
    "bios": [
-    "PC-98 BIOS files"
+    "np2kai/bios.rom, np2kai/FONT.ROM (or font.bmp), np2kai/itf.rom, np2kai/sound.rom (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-05",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:o2em",
@@ -3528,16 +3603,18 @@
     "In RetroArch: Online Updater → Core Downloader → O2EM."
    ],
    "bios": [
-    "o2rom.bin"
+    "o2rom.bin (Odyssey²)",
+    "g7400.bin (Videopac+ G7400)",
+    "c52.bin, jopac.bin (French Videopac and Jopac machines)"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:opera",
@@ -3558,16 +3635,17 @@
     "In RetroArch: Online Updater → Core Downloader → Opera."
    ],
    "bios": [
-    "3DO BIOS (panafz10.bin)"
+    "One 3DO BIOS: panafz10.bin, panafz1.bin, panafz1j.bin, goldstar.bin, sanyotry.bin or 3do_arcade_saot.bin",
+    "panafz1-kanji.bin and the other kanji ROMs (optional, Japanese games)"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-17",
    "freshness": {
     "pushedAt": "2026-12-17",
     "checked": "2026-12-17"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:parallel_n64",
@@ -3597,12 +3675,12 @@
      "core:mupen64plus_next_gles3"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-10",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -3622,15 +3700,17 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → PCSX-ReARMed."
    ],
-   "bios": [],
+   "bios": [
+    "scph5500.bin, scph5501.bin, scph5502.bin or psxonpsp660.bin (optional; plays without one)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:pd777",
@@ -3678,16 +3758,16 @@
     "In RetroArch: Online Updater → Core Downloader → PicoDrive."
    ],
    "bios": [
-    "Sega CD BIOS for CD games"
+    "bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin for Sega CD games (the game's region)"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-17",
    "freshness": {
     "pushedAt": "2026-12-16",
     "checked": "2026-12-17"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:pokemini",
@@ -3712,12 +3792,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-07-31",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:potator",
@@ -3740,12 +3820,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-06-04",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:ppsspp",
@@ -3768,12 +3848,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 10,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 10,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:prboom",
@@ -3796,12 +3876,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-22",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:prosystem",
@@ -3826,12 +3906,12 @@
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-22",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:puae",
@@ -3854,16 +3934,18 @@
     "In RetroArch: Online Updater → Core Downloader → PUAE."
    ],
    "bios": [
-    "Kickstart ROMs"
+    "kick34005.A500 (Amiga 500), kick40068.A1200 (Amiga 1200)",
+    "kick40060.CD32 and kick40060.CD32.ext for CD32 games",
+    "kick34005.CDTV for CDTV games"
    ],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:px68k",
@@ -3884,16 +3966,17 @@
     "In RetroArch: Online Updater → Core Downloader → PX68k."
    ],
    "bios": [
-    "iplrom.dat, cgrom.dat"
+    "keropi/iplrom.dat, keropi/cgrom.dat",
+    "keropi/iplrom30.dat (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-09",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:quasi88",
@@ -3914,16 +3997,17 @@
     "In RetroArch: Online Updater → Core Downloader → QUASI88."
    ],
    "bios": [
-    "PC-8801 ROMs"
+    "quasi88/n88.rom, quasi88/n88_0.rom",
+    "quasi88/n88_1.rom, n88_2.rom, n88_3.rom, n88n.rom, disk.rom and the kanji ROMs (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:retro8",
@@ -3946,12 +4030,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-12",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:same_cdi",
@@ -3972,16 +4056,17 @@
     "In RetroArch: Online Updater → Core Downloader → SAME CDi."
    ],
    "bios": [
-    "cdimono1.zip"
+    "same_cdi/bios/cdimono1.zip",
+    "same_cdi/bios/cdimono2.zip, same_cdi/bios/cdibios.zip (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:sameboy",
@@ -4002,15 +4087,17 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → SameBoy."
    ],
-   "bios": [],
+   "bios": [
+    "dmg_boot.bin, cgb_boot.bin (optional; it has its own)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-07-22",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:sameduck",
@@ -4055,12 +4142,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-09",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:snes9x",
@@ -4082,15 +4169,18 @@
    "setup": [
     "In RetroArch: Online Updater → Core Downloader → Snes9x."
    ],
-   "bios": [],
+   "bios": [
+    "BS-X.bin for Satellaview games (optional)",
+    "STBIOS.bin for SuFami Turbo games (optional)"
+   ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:snes9x2010",
@@ -4120,12 +4210,12 @@
      "core:snes9x"
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-13"
   },
   {
    "id": "core:stella",
@@ -4148,12 +4238,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 9,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 9,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:stella2014",
@@ -4183,12 +4273,12 @@
      "core:stella"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-09-04",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:swanstation",
@@ -4215,18 +4305,19 @@
    "open": true,
    "flag": {
     "state": "outdated",
+    "since": "2024",
     "why": "core_swanstation",
     "instead": [
      "duckstation",
      "core:pcsx_rearmed"
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:tamalibretro",
@@ -4275,12 +4366,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 5,
-   "updatedAt": "2026-12-19",
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-19"
-   }
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-19"
   },
   {
    "id": "core:tic80",
@@ -4303,12 +4394,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-16",
    "freshness": {
     "pushedAt": "2026-12-15",
     "checked": "2026-12-16"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-16"
   },
   {
    "id": "core:tyrquake",
@@ -4331,12 +4422,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-12-03",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:uzem",
@@ -4359,12 +4450,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:vba_next",
@@ -4394,12 +4485,12 @@
      "core:mgba"
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-26",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:vbam",
@@ -4424,12 +4515,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:vecx",
@@ -4452,12 +4543,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-10-17",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:vemulator",
@@ -4480,12 +4571,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:vice_x128",
@@ -4508,12 +4599,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:vice_x64",
@@ -4536,12 +4627,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:vice_xpet",
@@ -4564,12 +4655,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:vice_xplus4",
@@ -4592,12 +4683,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:vice_xvic",
@@ -4620,12 +4711,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "core:vircon32",
@@ -4656,9 +4747,10 @@
    "parent": "retroarch",
    "core": "virtualjaguar_libretro_android.so",
    "systems": [
-    "jaguar"
+    "jaguar",
+    "jaguarcd"
    ],
-   "blurb": "Atari Jaguar; many games run slowly.",
+   "blurb": "Atari Jaguar and Jaguar CD (boot ROM and CD BIOS built in); many games run slowly.",
    "status": "active",
    "links": {
     "github": "https://github.com/libretro/virtualjaguar-libretro"
@@ -4670,12 +4762,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 7,
-   "updatedAt": "2026-12-20",
    "freshness": {
     "pushedAt": "2026-12-20",
     "checked": "2026-12-20"
-   }
+   },
+   "rev": 8,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:wasm4",
@@ -4698,12 +4790,12 @@
    "bios": [],
    "sources": [],
    "open": true,
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "freshness": {
     "pushedAt": "2026-11-17",
     "checked": "2026-12-12"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "core:x1",
@@ -4724,16 +4816,16 @@
     "In RetroArch: Online Updater → Core Downloader → X Millennium."
    ],
    "bios": [
-    "IPLROM.X1"
+    "xmil/IPLROM.X1 or xmil/IPLROM.X1T (optional)"
    ],
    "sources": [],
    "open": true,
-   "rev": 3,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "core:yabause",
@@ -4766,12 +4858,12 @@
      "yabasanshiro"
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-13",
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-13"
   },
   {
    "id": "dolphin",
@@ -5073,8 +5165,8 @@
    "systems": [
     "nds"
    ],
-   "blurb": "Fast Nintendo DS for Android: screen layouts, upscaling, plays nearly everything.",
-   "status": "active",
+   "blurb": "Fast Nintendo DS for Android: screen layouts, upscaling, plays nearly everything. Pulled from Google Play in 2025; there is no official download now.",
+   "status": "discontinued",
    "links": {
     "website": "",
     "github": ""
@@ -5083,8 +5175,7 @@
     {
      "os": "android",
      "name": "DraStic",
-     "package": "com.dsemu.drastic",
-     "playStore": "https://play.google.com/store/apps/details?id=com.dsemu.drastic"
+     "package": "com.dsemu.drastic"
     }
    ],
    "setup": [
@@ -5117,8 +5208,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "duckstation",
@@ -5313,7 +5404,9 @@
     }
    ],
    "setup": [
-    "Install Eden, then add your prod.keys and firmware from your own Switch."
+    "Install Eden from eden-emu.dev (it is not on Google Play); on a Snapdragon 865 or older, pick the Legacy build.",
+    "Add your prod.keys and firmware from your own Switch.",
+    "Eden needs at least 8 GB of RAM; most Mali GPUs run it poorly."
    ],
    "bios": [
     "prod.keys and firmware from your own Switch"
@@ -5470,8 +5563,8 @@
     "where": "eden",
     "fetcher": true
    },
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "eka2l1",
@@ -5842,7 +5935,9 @@
     "Install aPS3e and open it once.",
     "Shelf starts games with it the way ES-DE does."
    ],
-   "bios": [],
+   "bios": [
+    "PS3 firmware (PS3UPDAT.PUP, from Sony's site)"
+   ],
    "sources": [
     {
      "kind": "play",
@@ -5940,8 +6035,8 @@
    "gpuDrivers": {
     "where": "generic"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "esde-armsx1",
@@ -6178,14 +6273,20 @@
     "Install ARMSX3 and open it once.",
     "Shelf starts games with it the way ES-DE does."
    ],
-   "bios": [],
+   "bios": [
+    "PS3 firmware (PS3UPDAT.PUP, from Sony's site)"
+   ],
    "sources": [
+    {
+     "kind": "play",
+     "url": "https://play.google.com/store/apps/details?id=com.armsx3.play"
+    },
     {
      "kind": "github",
      "url": "https://github.com/ARMSX2/ARMSX3/releases/latest"
     }
    ],
-   "sourceNote": "RPCS3 (PS3) port. Not on Play.",
+   "sourceNote": "RPCS3 (PS3) port. On Play since Oct 2026 as com.armsx3.play; needs at least a Snapdragon 865-class chip and 8 GB RAM, and PS3 firmware from Sony.",
    "builds": [
     {
      "package": "com.armsx3",
@@ -6259,7 +6360,7 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 7,
+   "rev": 8,
    "updatedAt": "2026-12-20"
   },
   {
@@ -6647,7 +6748,9 @@
     "Install Cemu and open it once.",
     "Shelf starts games with it the way ES-DE does."
    ],
-   "bios": [],
+   "bios": [
+    "keys.txt, only for encrypted .wud and .wux games"
+   ],
    "sources": [
     {
      "kind": "github",
@@ -6698,8 +6801,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "esde-citra",
@@ -7480,7 +7583,9 @@
     "Install EmuCoreC and open it once.",
     "Shelf starts games with it the way ES-DE does."
    ],
-   "bios": [],
+   "bios": [
+    "PS3 firmware (PS3UPDAT.PUP, from Sony's site)"
+   ],
    "sources": [
     {
      "kind": "github",
@@ -7537,8 +7642,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "esde-emucorev",
@@ -9185,13 +9290,13 @@
    "esdeDesktop": [
     "LIME3DS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-15",
    "latest": {
     "version": "Azahar 2127.1.1",
     "tag": "2127.1.1",
     "date": "2026-12-14"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-15"
   },
   {
    "id": "esde-linkboy",
@@ -9359,7 +9464,7 @@
     "3ds"
    ],
    "blurb": "Nintendo 3DS emulator Mandarine",
-   "status": "beta",
+   "status": "discontinued",
    "links": {},
    "apps": [
     {
@@ -9444,8 +9549,8 @@
    "esdeDesktop": [
     "MANDARINE"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "esde-mastergear",
@@ -9917,9 +10022,8 @@
     "MUPEN64PLUS-AE"
    ],
    "latest": {
-    "version": "2.4.4",
-    "tag": "2.4.4",
-    "date": "2014-12-18"
+    "version": "3.0.246",
+    "date": "2020-11-28"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -9932,8 +10036,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "esde-my-boy",
@@ -14633,7 +14737,8 @@
     "Put dc_boot.bin and dc_flash.bin in its data folder for the games that need them."
    ],
    "bios": [
-    "Dreamcast BIOS for some games"
+    "dc_boot.bin (optional; Flycast boots most games without it)",
+    "naomi.zip, naomi2.zip, awbios.zip for NAOMI, NAOMI 2 and Atomiswave games"
    ],
    "sources": [
     {
@@ -14942,8 +15047,45 @@
    "esdeDesktop": [
     "FLYCAST"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "id": "joey64",
+   "name": "Joey64",
+   "kind": "standalone",
+   "systems": [
+    "n64"
+   ],
+   "blurb": "Nintendo 64 for Android handhelds, built on a Mupen64Plus-Next fork with ParaLLEl graphics; new in Dec 2026.",
+   "status": "beta",
+   "links": {
+    "github": "https://github.com/JoeysRetroHandhelds/Joey64"
+   },
+   "apps": [
+    {
+     "os": "android",
+     "name": "Joey64",
+     "package": ""
+    }
+   ],
+   "setup": [
+    "Install Joey64 and open it once."
+   ],
+   "bios": [],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/JoeysRetroHandhelds/Joey64/releases"
+    }
+   ],
+   "builds": [],
+   "launch": [],
+   "obtainium": "obtainium://add/https://github.com/JoeysRetroHandhelds/Joey64",
+   "open": true,
+   "desktopSources": [],
+   "rev": 1,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "lemuroid",
@@ -14957,6 +15099,7 @@
     "gba",
     "n64",
     "genesis",
+    "segacd",
     "sms",
     "gamegear",
     "psx",
@@ -15012,8 +15155,45 @@
    },
    "license": "GPL-3.0",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "id": "love-android",
+   "name": "LÖVE for Android",
+   "kind": "standalone",
+   "systems": [
+    "love2d"
+   ],
+   "blurb": "The LÖVE framework's own Android app: plays .love games, with the LÖVE Loader since 11.5.",
+   "status": "active",
+   "links": {
+    "github": "https://github.com/love2d/love-android"
+   },
+   "apps": [
+    {
+     "os": "android",
+     "name": "LÖVE for Android",
+     "package": ""
+    }
+   ],
+   "setup": [
+    "Install LÖVE for Android and open it once."
+   ],
+   "bios": [],
+   "sources": [
+    {
+     "kind": "github",
+     "url": "https://github.com/love2d/love-android/releases"
+    }
+   ],
+   "builds": [],
+   "launch": [],
+   "obtainium": "obtainium://add/https://github.com/love2d/love-android",
+   "open": true,
+   "desktopSources": [],
+   "rev": 1,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "mame-desktop",
@@ -17600,7 +17780,7 @@
      "os": "android",
      "name": "melonDS",
      "package": "me.magnum.melonds",
-     "playStore": "https://play.google.com/store/apps/details?id=me.magnum.melonds"
+     "download": "https://github.com/rafaelvcaetano/melonDS-android/releases"
     },
     {
      "os": "windows",
@@ -17613,7 +17793,8 @@
     "Shelf starts games with it directly."
    ],
    "bios": [
-    "DS BIOS and firmware (optional)"
+    "bios7.bin, bios9.bin, firmware.bin (optional)",
+    "dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin for DSi games"
    ],
    "sources": [
     {
@@ -17737,8 +17918,8 @@
    "esdeDesktop": [
     "MELONDS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "mupen64plus-fz",
@@ -32109,13 +32290,13 @@
    "license": "not stated in repo metadata (ships an LGPL source zip)",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-12",
    "latest": {
     "version": "Kiwi360 v0.3.0",
     "tag": "v0.3.0",
     "date": "2026-12-08"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-12"
   },
   {
    "id": "r-kodi",
@@ -33984,7 +34165,9 @@
    "setup": [
     "Install RPCSX UI Android and open it once."
    ],
-   "bios": [],
+   "bios": [
+    "PS3 firmware (PS3UPDAT.PUP, from Sony's site)"
+   ],
    "sources": [
     {
      "kind": "github",
@@ -34009,8 +34192,8 @@
    "license": "GPL-2.0",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "r-simcoupe",
@@ -34356,6 +34539,11 @@
      "os": "macos",
      "name": "touchHLE",
      "package": ""
+    },
+    {
+     "os": "android",
+     "name": "touchHLE",
+     "package": "org.touchhle.android"
     }
    ],
    "setup": [
@@ -34390,8 +34578,8 @@
      "url": "https://github.com/touchHLE/touchHLE/releases/latest"
     }
    ],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "r-trs80emulator",
@@ -36112,10 +36300,12 @@
     }
    ],
    "setup": [
-    "Install Vita3K, then install the Vita firmware from its setup."
+    "Install Vita3K, then install the Vita firmware from its setup.",
+    "Some games also need the firmware font package (Help → Welcome → Download Firmware Font Package)."
    ],
    "bios": [
-    "PS Vita firmware (from Sony's site)"
+    "PS Vita firmware (from Sony's site)",
+    "Firmware font package, for the games that need it"
    ],
    "sources": [
     {
@@ -36249,8 +36439,8 @@
    "gpuDrivers": {
     "where": "vita3k"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-12"
+   "rev": 6,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "winlator",
@@ -36259,8 +36449,12 @@
    "systems": [
     "win95",
     "win98",
+    "winme",
+    "win2000",
     "winxp",
+    "winvista",
     "win7",
+    "win8",
     "win10",
     "win11",
     "dos",
@@ -36367,8 +36561,8 @@
     "where": "winlator",
     "builtIn": true
    },
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "rev": 5,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "xemu",
@@ -36636,7 +36830,8 @@
     }
    ],
    "setup": [
-    "Install it and open it once; add your Saturn BIOS for best results."
+    "Install it and open it once; add your Saturn BIOS for best results.",
+    "Shelf can only start games in the paid Pro version, and only .chd games."
    ],
    "bios": [
     "Saturn BIOS (optional)"
@@ -36731,8 +36926,8 @@
    "esdeDesktop": [
     "YABASANSHIRO-2"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "rev": 3,
+   "updatedAt": "2026-12-20"
   }
  ]
 }

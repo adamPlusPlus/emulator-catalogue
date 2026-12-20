@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "systems",
- "version": 2,
- "updatedAt": "2026-12-11",
+ "version": 3,
+ "updatedAt": "2026-12-20",
  "records": [
   {
    "id": "32x",
@@ -3120,12 +3120,12 @@
    },
    "emulation": {
     "status": "none",
-    "why": "No Android emulator plays Jaguar CD games (Virtual Jaguar only plays cartridges). These games stay on the shelf to browse."
+    "why": "The Virtual Jaguar core (3.15 and newer) can play Jaguar CD images in RetroArch, but Shelf can't start them yet. These games stay on the shelf to browse."
    },
    "aliases": [],
    "drop": 0,
-   "rev": 1,
-   "updatedAt": "2026-12-11"
+   "rev": 2,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "laserdisc",
@@ -6602,12 +6602,12 @@
    },
    "emulation": {
     "status": "experimental",
-    "why": "Dolphin starts Triforce games the way ES-DE does; only some boot, and they need the right dumps."
+    "why": "Dolphin plays Triforce games since 2512-395: each game's dump must be combined and decrypted first, and SP1 and Port 1 set to AM-Baseboard in its GameCube settings."
    },
    "aliases": [],
    "drop": 0,
-   "rev": 1,
-   "updatedAt": "2026-12-11"
+   "rev": 2,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "trs80",
@@ -8036,14 +8036,14 @@
    },
    "emulation": {
     "status": "experimental",
-    "why": "aX360e and XenDroid (Xenia ports) are early betas: few Xbox 360 games boot, most below full speed."
+    "why": "aX360e and XenDroid (Xenia ports) are early betas: few Xbox 360 games boot, most below full speed. XenDroid needs a Snapdragon 8 Gen 2 (Adreno 740) or newer."
    },
    "aliases": [
     "x360"
    ],
    "drop": 0,
-   "rev": 1,
-   "updatedAt": "2026-12-11"
+   "rev": 2,
+   "updatedAt": "2026-12-20"
   },
   {
    "id": "xboxone",
