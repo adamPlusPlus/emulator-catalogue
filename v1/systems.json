@@ -2,7 +2,7 @@
  "format": 1,
  "kind": "systems",
  "version": 3,
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "records": [
   {
    "id": "32x",
@@ -3125,7 +3125,7 @@
    "aliases": [],
    "drop": 0,
    "rev": 2,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "laserdisc",
@@ -6607,7 +6607,7 @@
    "aliases": [],
    "drop": 0,
    "rev": 2,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "trs80",
@@ -8043,7 +8043,7 @@
    ],
    "drop": 0,
    "rev": 2,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "xboxone",

@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 15,
- "updatedAt": "2026-12-20",
+ "version": 16,
+ "updatedAt": "2026-12-21",
  "records": [
   {
    "id": "aethersx2",
@@ -1194,6 +1194,151 @@
    "updatedAt": "2026-12-12"
   },
   {
+   "id": "armsx2",
+   "name": "ARMSX2",
+   "kind": "standalone",
+   "systems": [
+    "ps2"
+   ],
+   "blurb": "Sony PlayStation 2 emulator ARMSX2",
+   "status": "active",
+   "links": {
+    "website": "",
+    "github": "https://github.com/ARMSX2/ARMSX2"
+   },
+   "apps": [
+    {
+     "os": "android",
+     "name": "ARMSX2",
+     "package": "come.nanodata.armsx2",
+     "playStore": "https://play.google.com/store/apps/details?id=come.nanodata.armsx2"
+    }
+   ],
+   "setup": [
+    "Install it and open it once.",
+    "Point it at your PS2 BIOS folder.",
+    "Shelf starts games with it directly."
+   ],
+   "bios": [
+    "PlayStation 2 BIOS"
+   ],
+   "sources": [
+    {
+     "kind": "play",
+     "url": "https://play.google.com/store/apps/details?id=come.nanodata.armsx2"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/ARMSX2/ARMSX2/releases/latest"
+    }
+   ],
+   "sourceNote": "Play package is spelled \"come.nanodata.armsx2\".",
+   "builds": [
+    {
+     "package": "come.nanodata.armsx2",
+     "activity": "com.armsx2.MainActivity",
+     "label": "Standard",
+     "text": "The usual build."
+    },
+    {
+     "package": "com.armsx2",
+     "activity": "com.armsx2.MainActivity",
+     "label": "Standard",
+     "text": "The usual build."
+    },
+    {
+     "package": "com.armsx2.nightly",
+     "activity": "com.armsx2.MainActivity",
+     "label": "Test build",
+     "text": "Built every day or for testing: newest fixes, sometimes new bugs. Installs alongside the normal build."
+    },
+    {
+     "package": "come.nanodata.armsx2",
+     "activity": "kr.co.iefriends.pcsx2.MainActivity",
+     "label": "Standard",
+     "text": "The usual build."
+    },
+    {
+     "package": "come.nanodata.armsx2.debug",
+     "activity": "kr.co.iefriends.pcsx2.MainActivity",
+     "label": "Test build",
+     "text": "Built every day or for testing: newest fixes, sometimes new bugs. Installs alongside the normal build."
+    }
+   ],
+   "launch": [
+    {
+     "esdeSystem": "ps2",
+     "system": "ps2",
+     "label": "ARMSX2 (Standalone)",
+     "template": "-n come.nanodata.armsx2/com.armsx2.MainActivity\n-a android.intent.action.VIEW\n-d {file.uri}"
+    }
+   ],
+   "obtainium": "obtainium://add/https://github.com/ARMSX2/ARMSX2",
+   "open": true,
+   "esde": [
+    "ARMSX2"
+   ],
+   "latest": {
+    "version": "ARMSX2 3.0.3",
+    "date": "2026-12-10",
+    "tag": "3.0.3"
+   },
+   "license": "GPL-3.0",
+   "downloads": [
+    {
+     "name": "a15 / sdk35",
+     "file": "ARMSX2-<ver>-a15-armv8.2-sdk35.apk",
+     "pick": "Android 15+.",
+     "url": ""
+    },
+    {
+     "name": "a13 / sdk33",
+     "file": "ARMSX2-<ver>-a13-armv8.2-sdk33.apk",
+     "pick": "Android 13-14.",
+     "url": ""
+    },
+    {
+     "name": "a11 / sdk30",
+     "file": "ARMSX2-<ver>-a11-armv8.2-sdk30.apk",
+     "pick": "Android 11-12.",
+     "url": ""
+    },
+    {
+     "name": "legacy armv8.0 / sdk26",
+     "file": "ARMSX2-<ver>-legacy-armv8.0-sdk26.apk",
+     "pick": "Older chips without ARMv8.2.",
+     "url": ""
+    }
+   ],
+   "checked": "2026-12-11",
+   "desktop": {
+    "macos": {
+     "app": [
+      "ARMSX2.app"
+     ]
+    }
+   },
+   "desktopSources": [],
+   "desktopLaunch": [
+    {
+     "os": "macos",
+     "esdeSystem": "ps2",
+     "system": "ps2",
+     "label": "ARMSX2 (Standalone)",
+     "command": "%EMULATOR_ARMSX2% %ROM%"
+    }
+   ],
+   "esdeDesktop": [
+    "ARMSX2"
+   ],
+   "gpuDrivers": {
+    "where": "armsx2",
+    "mali": true
+   },
+   "rev": 1,
+   "updatedAt": "2026-12-21"
+  },
+  {
    "id": "azahar",
    "name": "Azahar",
    "kind": "standalone",
@@ -1655,7 +1800,7 @@
     "checked": "2026-12-13"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:azahar",
@@ -1677,7 +1822,7 @@
    "sources": [],
    "open": false,
    "rev": 1,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:b2",
@@ -1846,7 +1991,7 @@
    "sources": [],
    "open": false,
    "rev": 1,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:chailove",
@@ -1870,11 +2015,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-19",
-    "checked": "2026-12-19"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-19"
+   "rev": 5,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:citra",
@@ -1911,7 +2056,7 @@
     "checked": "2026-12-15"
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:daphne",
@@ -1999,11 +2144,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-19",
-    "checked": "2026-12-19"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 7,
-   "updatedAt": "2026-12-19"
+   "rev": 8,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:dosbox_pure",
@@ -2056,11 +2201,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-15",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-16"
+   "rev": 6,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:ep128emu_core",
@@ -2217,7 +2362,7 @@
     "checked": "2026-12-16"
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:fmsx",
@@ -2248,7 +2393,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:freechaf",
@@ -2279,7 +2424,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:freeintv",
@@ -2392,7 +2537,7 @@
     "checked": "2026-12-18"
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:gearboy",
@@ -2424,7 +2569,7 @@
     "checked": "2026-12-20"
    },
    "rev": 9,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:gearcoleco",
@@ -2489,7 +2634,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:gpsp",
@@ -2577,7 +2722,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:hatari",
@@ -2666,7 +2811,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:kronos",
@@ -2699,7 +2844,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:lowresnx",
@@ -2964,7 +3109,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_pce_fast",
@@ -2996,7 +3141,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_pcfx",
@@ -3057,7 +3202,7 @@
     "checked": "2026-12-20"
    },
    "rev": 10,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3088,7 +3233,7 @@
     "checked": "2026-12-20"
    },
    "rev": 10,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3120,7 +3265,7 @@
     "checked": "2026-12-17"
    },
    "rev": 6,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_supergrafx",
@@ -3153,7 +3298,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mednafen_vb",
@@ -3279,7 +3424,7 @@
     "checked": "2026-12-19"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mesen",
@@ -3401,7 +3546,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:mojozork",
@@ -3490,7 +3635,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:neocd",
@@ -3521,7 +3666,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:nestopia",
@@ -3581,7 +3726,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:o2em",
@@ -3614,7 +3759,7 @@
     "checked": "2026-12-13"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:opera",
@@ -3645,7 +3790,7 @@
     "checked": "2026-12-17"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:parallel_n64",
@@ -3710,7 +3855,7 @@
     "checked": "2026-12-15"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:pd777",
@@ -3767,7 +3912,7 @@
     "checked": "2026-12-17"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:pokemini",
@@ -3849,11 +3994,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-20"
+   "rev": 11,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:prboom",
@@ -3945,7 +4090,7 @@
     "checked": "2026-12-15"
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:px68k",
@@ -3976,7 +4121,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:quasi88",
@@ -4007,7 +4152,7 @@
     "checked": "2026-12-15"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:retro8",
@@ -4066,7 +4211,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:sameboy",
@@ -4097,7 +4242,7 @@
     "checked": "2026-12-12"
    },
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:sameduck",
@@ -4180,7 +4325,7 @@
     "checked": "2026-12-13"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:snes9x2010",
@@ -4239,11 +4384,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-20"
+   "rev": 10,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:stella2014",
@@ -4317,7 +4462,7 @@
     "checked": "2026-12-13"
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:tamalibretro",
@@ -4367,11 +4512,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-19"
+    "pushedAt": "2026-12-20",
+    "checked": "2026-12-21"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-19"
+   "rev": 6,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:tic80",
@@ -4763,11 +4908,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-21"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:wasm4",
@@ -4825,7 +4970,7 @@
     "checked": "2026-12-13"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "core:yabause",
@@ -5209,7 +5354,7 @@
    "checked": "2026-12-11",
    "desktopSources": [],
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "duckstation",
@@ -5564,7 +5709,7 @@
     "fetcher": true
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "eka2l1",
@@ -6036,7 +6181,7 @@
     "where": "generic"
    },
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-armsx1",
@@ -6247,8 +6392,9 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 5,
-   "updatedAt": "2026-12-18"
+   "rev": 6,
+   "updatedAt": "2026-12-21",
+   "retired": true
   },
   {
    "id": "esde-armsx3",
@@ -6327,9 +6473,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.9.5 ",
-    "tag": "1.9.5",
-    "date": "2026-12-19"
+    "version": "ARMSX3 1.9.6 ",
+    "tag": "1.9.6",
+    "date": "2026-12-21"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6360,8 +6506,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-ax360e",
@@ -6802,7 +6948,7 @@
    "checked": "2026-12-11",
    "desktopSources": [],
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-citra",
@@ -7643,7 +7789,7 @@
    "checked": "2026-12-11",
    "desktopSources": [],
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-emucorev",
@@ -9550,7 +9696,7 @@
     "MANDARINE"
    ],
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-mastergear",
@@ -10037,7 +10183,7 @@
    "checked": "2026-12-11",
    "desktopSources": [],
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-my-boy",
@@ -13874,9 +14020,9 @@
     "X1-BOX"
    ],
    "latest": {
-    "version": "X1 BOX 1.3.5",
-    "tag": "1.3.5",
-    "date": "2026-12-12"
+    "version": "X1 BOX 1.3.6",
+    "tag": "1.3.6",
+    "date": "2026-12-21"
    },
    "license": "custom/unrecognised licence file (see repo)",
    "downloads": [
@@ -13889,8 +14035,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-12"
+   "rev": 6,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "esde-xendroid",
@@ -15048,7 +15194,7 @@
     "FLYCAST"
    ],
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "joey64",
@@ -15085,7 +15231,7 @@
    "open": true,
    "desktopSources": [],
    "rev": 1,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "lemuroid",
@@ -15156,7 +15302,7 @@
    "license": "GPL-3.0",
    "desktopSources": [],
    "rev": 4,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "love-android",
@@ -15193,7 +15339,7 @@
    "open": true,
    "desktopSources": [],
    "rev": 1,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "mame-desktop",
@@ -17919,7 +18065,7 @@
     "MELONDS"
    ],
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "mupen64plus-fz",
@@ -29669,9 +29815,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.9.0",
-    "tag": "v3.9.0",
-    "date": "2026-12-19"
+    "version": "v3.10.0",
+    "tag": "v3.10.0",
+    "date": "2026-12-21"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -29680,8 +29826,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-19"
+   "rev": 6,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "r-armflash",
@@ -29722,14 +29868,15 @@
    "obtainium": "",
    "open": true,
    "latest": {
-    "version": "ARMFlash 1.6",
-    "date": "2026-11-27"
+    "version": "ARMFlash 1.7",
+    "tag": "1.7",
+    "date": "2026-12-20"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "r-attractmodeplus",
@@ -34193,7 +34340,7 @@
    "checked": "2026-12-11",
    "desktopSources": [],
    "rev": 2,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "r-simcoupe",
@@ -34579,7 +34726,7 @@
     }
    ],
    "rev": 2,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "r-trs80emulator",
@@ -36440,7 +36587,7 @@
     "where": "vita3k"
    },
    "rev": 6,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "winlator",
@@ -36562,7 +36709,7 @@
     "builtIn": true
    },
    "rev": 5,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "xemu",
@@ -36750,9 +36897,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "1abdb0b_canary_experimental",
-    "tag": "1abdb0b",
-    "date": "2026-12-19"
+    "version": "dad0401_canary_experimental",
+    "tag": "dad0401",
+    "date": "2026-12-20"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -36805,8 +36952,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-21"
   },
   {
    "id": "yabasanshiro",
@@ -36927,7 +37074,7 @@
     "YABASANSHIRO-2"
    ],
    "rev": 3,
-   "updatedAt": "2026-12-20"
+   "updatedAt": "2026-12-21"
   }
  ]
 }
