@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 16,
- "updatedAt": "2026-12-21",
+ "version": 17,
+ "updatedAt": "2026-12-22",
  "records": [
   {
    "id": "aethersx2",
@@ -1279,9 +1279,9 @@
     "ARMSX2"
    ],
    "latest": {
-    "version": "ARMSX2 3.0.3",
-    "date": "2026-12-10",
-    "tag": "3.0.3"
+    "version": "ARMSX2 3.0.4 ",
+    "tag": "3.0.4",
+    "date": "2026-12-18"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -1335,8 +1335,8 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 1,
-   "updatedAt": "2026-12-21"
+   "rev": 2,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "azahar",
@@ -1796,11 +1796,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-22"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "rev": 5,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:azahar",
@@ -1846,11 +1846,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-20"
+   "rev": 5,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:bk",
@@ -2201,11 +2201,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-21"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-21"
+   "rev": 7,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:ep128emu_core",
@@ -2292,11 +2292,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-22"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:fceumm",
@@ -2595,11 +2595,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-22"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -2982,11 +2982,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-20"
+   "rev": 9,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:mamearcade",
@@ -3198,11 +3198,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-21"
+   "rev": 11,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3229,11 +3229,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-21"
+   "rev": 11,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3821,11 +3821,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-10",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -3994,11 +3994,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-21"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-21"
+   "rev": 12,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:prboom",
@@ -4384,11 +4384,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-21"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-21"
+   "rev": 11,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:stella2014",
@@ -4568,11 +4568,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-03",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-21",
+    "checked": "2026-12-22"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:uzem",
@@ -4908,11 +4908,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-21"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-22"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-21"
+   "rev": 10,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "core:wasm4",
@@ -6473,9 +6473,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.9.6 ",
-    "tag": "1.9.6",
-    "date": "2026-12-21"
+    "version": "ARMSX3 1.9.8 ",
+    "tag": "1.9.8",
+    "date": "2026-12-22"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6506,8 +6506,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 9,
-   "updatedAt": "2026-12-21"
+   "rev": 10,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "esde-ax360e",
@@ -15230,8 +15230,13 @@
    "obtainium": "obtainium://add/https://github.com/JoeysRetroHandhelds/Joey64",
    "open": true,
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-21"
+   "rev": 2,
+   "updatedAt": "2026-12-22",
+   "latest": {
+    "version": "Joey64 0.2.18.1",
+    "tag": "v0.2.18.1",
+    "date": "2026-12-21"
+   }
   },
   {
    "id": "lemuroid",
@@ -15338,8 +15343,13 @@
    "obtainium": "obtainium://add/https://github.com/love2d/love-android",
    "open": true,
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-21"
+   "rev": 2,
+   "updatedAt": "2026-12-22",
+   "latest": {
+    "version": "LÖVE 11.5 Hotfix 1 [Mysterious Mysteries]",
+    "tag": "11.5a",
+    "date": "2023-12-29"
+   }
   },
   {
    "id": "mame-desktop",
@@ -29815,9 +29825,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.10.0",
-    "tag": "v3.10.0",
-    "date": "2026-12-21"
+    "version": "v3.11.0",
+    "tag": "v3.11.0",
+    "date": "2026-12-22"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -29826,8 +29836,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 6,
-   "updatedAt": "2026-12-21"
+   "rev": 7,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "r-armflash",
@@ -36897,9 +36907,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "dad0401_canary_experimental",
-    "tag": "dad0401",
-    "date": "2026-12-20"
+    "version": "1f42b6c_canary_experimental",
+    "tag": "1f42b6c",
+    "date": "2026-12-22"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -36952,8 +36962,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 9,
-   "updatedAt": "2026-12-21"
+   "rev": 10,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "yabasanshiro",
