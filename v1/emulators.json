@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 17,
- "updatedAt": "2026-12-22",
+ "version": 18,
+ "updatedAt": "2026-12-23",
  "records": [
   {
    "id": "aethersx2",
@@ -1279,9 +1279,9 @@
     "ARMSX2"
    ],
    "latest": {
-    "version": "ARMSX2 3.0.4 ",
-    "tag": "3.0.4",
-    "date": "2026-12-18"
+    "version": "ARMSX2 3.0.5 ",
+    "tag": "3.0.5",
+    "date": "2026-12-22"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -1335,8 +1335,8 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 2,
-   "updatedAt": "2026-12-22"
+   "rev": 3,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "azahar",
@@ -1736,11 +1736,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-22",
+    "checked": "2026-12-23"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-18"
+   "rev": 5,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:ardens",
@@ -1796,11 +1796,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-22"
+   "rev": 6,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:azahar",
@@ -2144,11 +2144,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-21"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-21"
+   "rev": 9,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:dosbox_pure",
@@ -2201,11 +2201,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 7,
-   "updatedAt": "2026-12-22"
+   "rev": 8,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:ep128emu_core",
@@ -2292,11 +2292,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-22"
+   "rev": 10,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:fceumm",
@@ -2982,11 +2982,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-22"
+   "rev": 10,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:mamearcade",
@@ -3198,11 +3198,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-22"
+   "rev": 12,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3229,11 +3229,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-22"
+   "rev": 12,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3821,11 +3821,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-22"
+   "rev": 5,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -4022,11 +4022,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-11-22",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:prosystem",
@@ -4384,11 +4384,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-22"
+   "rev": 12,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:stella2014",
@@ -4568,11 +4568,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-22"
+   "rev": 4,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:uzem",
@@ -4908,11 +4908,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-23"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-22"
+   "rev": 11,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "core:wasm4",
@@ -7929,9 +7929,9 @@
     "EMUCOREX"
    ],
    "latest": {
-    "version": "v0.6.6",
-    "tag": "v0.6.6",
-    "date": "2026-12-18"
+    "version": "v0.6.7",
+    "tag": "v0.6.7",
+    "date": "2026-12-23"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -7950,8 +7950,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-18"
+   "rev": 6,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "esde-epsxe",
@@ -29387,9 +29387,9 @@
     "PPSSPP"
    ],
    "latest": {
-    "version": "v2.0.1",
-    "tag": "v2.0.1",
-    "date": "2026-12-16"
+    "version": "v2.0.2",
+    "tag": "v2.0.2",
+    "date": "2026-12-22"
    },
    "license": "GPL-2.0-or-later (per project; GitHub shows NOASSERTION)",
    "downloads": [
@@ -29496,8 +29496,8 @@
     "where": "ppsspp",
     "note": "ppsspp"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-17"
+   "rev": 5,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "r-86box",
