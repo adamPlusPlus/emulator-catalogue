@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 18,
- "updatedAt": "2026-12-23",
+ "version": 19,
+ "updatedAt": "2026-12-24",
  "records": [
   {
    "id": "aethersx2",
@@ -1736,11 +1736,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-24"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-23"
+   "rev": 6,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:ardens",
@@ -1846,11 +1846,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-22"
+   "rev": 6,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:bk",
@@ -2144,11 +2144,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-23"
+   "rev": 10,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:dosbox_pure",
@@ -2565,11 +2565,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-20",
-    "checked": "2026-12-20"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-24"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-21"
+   "rev": 10,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:gearcoleco",
@@ -2595,11 +2595,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-21",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-23",
+    "checked": "2026-12-24"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-22"
+   "rev": 10,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -3198,11 +3198,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-23"
+   "rev": 13,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3229,11 +3229,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-23"
+   "rev": 13,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3821,11 +3821,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-23"
+   "rev": 6,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -3994,11 +3994,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-22",
-    "checked": "2026-12-22"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-22"
+   "rev": 13,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:prboom",
@@ -4022,11 +4022,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-23"
+   "rev": 4,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:prosystem",
@@ -4384,11 +4384,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-23"
+   "rev": 13,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:stella2014",
@@ -4908,11 +4908,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-24"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-23"
+   "rev": 12,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "core:wasm4",
@@ -6473,9 +6473,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.9.8 ",
-    "tag": "1.9.8",
-    "date": "2026-12-22"
+    "version": "ARMSX3 1.9.9",
+    "tag": "1.9.9",
+    "date": "2026-12-23"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -6506,8 +6506,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 10,
-   "updatedAt": "2026-12-22"
+   "rev": 11,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "esde-ax360e",
@@ -36257,8 +36257,9 @@
    "obtainium": "obtainium://add/https://github.com/shadps4-emu/shadPS4",
    "open": true,
    "latest": {
-    "version": "v.0.21.0",
-    "date": "2026-10-30"
+    "version": "shadps4 v0.22.0 - codename My Name Is Bread",
+    "tag": "v.0.22.0",
+    "date": "2026-12-23"
    },
    "license": "GPL-2.0",
    "desktop": {
@@ -36385,8 +36386,8 @@
     "SHADPS4",
     "SHADPS4-GUI"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "strato",
@@ -36907,9 +36908,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "1f42b6c_canary_experimental",
-    "tag": "1f42b6c",
-    "date": "2026-12-22"
+    "version": "c8a920e_canary_experimental",
+    "tag": "c8a920e",
+    "date": "2026-12-24"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -36962,8 +36963,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 10,
-   "updatedAt": "2026-12-22"
+   "rev": 11,
+   "updatedAt": "2026-12-24"
   },
   {
    "id": "yabasanshiro",
