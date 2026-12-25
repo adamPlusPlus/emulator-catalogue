@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 19,
- "updatedAt": "2026-12-24",
+ "version": 20,
+ "updatedAt": "2026-12-25",
  "records": [
   {
    "id": "aethersx2",
@@ -1279,9 +1279,9 @@
     "ARMSX2"
    ],
    "latest": {
-    "version": "ARMSX2 3.0.5 ",
-    "tag": "3.0.5",
-    "date": "2026-12-22"
+    "version": "ARMSX2 3.0.6 ",
+    "tag": "3.0.6",
+    "date": "2026-12-24"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -1335,8 +1335,8 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 3,
-   "updatedAt": "2026-12-23"
+   "rev": 4,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "azahar",
@@ -1686,11 +1686,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-08-01",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-25"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:amiarcadia",
@@ -1846,11 +1846,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-24"
+   "rev": 7,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:bk",
@@ -2144,11 +2144,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-24"
+   "rev": 11,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:dosbox_pure",
@@ -2292,11 +2292,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-23"
+   "rev": 11,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:fceumm",
@@ -2323,11 +2323,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-11-22",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:flycast",
@@ -2358,11 +2358,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-16",
-    "checked": "2026-12-16"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "rev": 6,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:fmsx",
@@ -2389,11 +2389,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-09-26",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:freechaf",
@@ -2533,11 +2533,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-18",
-    "checked": "2026-12-18"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "rev": 6,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:gearboy",
@@ -2660,11 +2660,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-14",
-    "checked": "2026-12-15"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-15"
+   "rev": 5,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:gw",
@@ -3105,11 +3105,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-11-22",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:mednafen_pce_fast",
@@ -3198,11 +3198,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-24"
+   "rev": 14,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3229,11 +3229,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-24"
+   "rev": 14,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3261,11 +3261,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-17",
-    "checked": "2026-12-17"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-25"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-21"
+   "rev": 7,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:mednafen_supergrafx",
@@ -3351,11 +3351,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-07-31",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:melonds",
@@ -3389,11 +3389,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-11-15",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-25"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "rev": 4,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:melondsds",
@@ -3821,11 +3821,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-24"
+   "rev": 7,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -3994,11 +3994,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-24"
+   "rev": 14,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:prboom",
@@ -4022,11 +4022,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-24"
+   "rev": 5,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:prosystem",
@@ -4384,11 +4384,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-24"
+   "rev": 14,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:stella2014",
@@ -4458,11 +4458,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-13",
-    "checked": "2026-12-13"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "rev": 6,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:tamalibretro",
@@ -4568,11 +4568,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-23",
-    "checked": "2026-12-23"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-23"
+   "rev": 5,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:uzem",
@@ -4689,11 +4689,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-10-17",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-24",
+    "checked": "2026-12-25"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:vemulator",
@@ -4908,11 +4908,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-24",
-    "checked": "2026-12-24"
+    "pushedAt": "2026-12-25",
+    "checked": "2026-12-25"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-24"
+   "rev": 13,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "core:wasm4",
@@ -15230,12 +15230,12 @@
    "obtainium": "obtainium://add/https://github.com/JoeysRetroHandhelds/Joey64",
    "open": true,
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-22",
+   "rev": 3,
+   "updatedAt": "2026-12-25",
    "latest": {
-    "version": "Joey64 0.2.18.1",
-    "tag": "v0.2.18.1",
-    "date": "2026-12-21"
+    "version": "Joey64 0.2.19",
+    "tag": "v0.2.19",
+    "date": "2026-12-24"
    }
   },
   {
@@ -31056,14 +31056,15 @@
    "obtainium": "",
    "open": true,
    "latest": {
-    "version": "DroidDeck 0.8.0085",
-    "date": "2026-12-11"
+    "version": "DroidDeck 0.9.0",
+    "tag": "0.9.0",
+    "date": "2026-12-24"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "rev": 2,
+   "updatedAt": "2026-12-25"
   },
   {
    "id": "r-emubox",
