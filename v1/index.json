@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 20,
- "updatedAt": "2026-12-25",
+ "version": 21,
+ "updatedAt": "2026-12-26",
  "files": {
   "systems": {
    "path": "systems.json",
@@ -12,9 +12,9 @@
   },
   "emulators": {
    "path": "emulators.json",
-   "version": 20,
-   "sha256": "f978a2090d8d625e67b8790373998c8b969eb88006903a9a2afd166ab25d42ef",
-   "bytes": 889552,
+   "version": 21,
+   "sha256": "22ce8753d2fb07ebda1386497c67ad5f912be62a2ab8ff7c664666b840244d40",
+   "bytes": 889555,
    "count": 454
   }
  }
