@@ -19,9 +19,9 @@
   },
   "psx": {
    "path": "psx.json",
-   "version": 4,
-   "sha256": "543d1d7ae1f5191666c9e245830ac0e54699edf8c4659b6aad11e36e70c2f867",
-   "bytes": 142063,
+   "version": 1004,
+   "sha256": "c814f9f016678e4fc20d4b3ad17fbe067de4f900110323ba73575315765f6bc3",
+   "bytes": 141602,
    "count": 114
   },
   "snes": {
