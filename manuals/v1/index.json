@@ -1,13 +1,13 @@
 {
  "format": 1,
- "version": 4,
+ "version": 6,
  "updatedAt": "2026-12-28",
  "files": {
   "gba": {
    "path": "gba.json",
-   "version": 2,
-   "sha256": "7e51a8af4b9998b71f89d262a75092af576f96a2d6d5e60639825008e6284cbe",
-   "bytes": 28585,
+   "version": 1004,
+   "sha256": "b0229c573f8b54928306eb41b68c241b36d804697a7b76bf7eefb0bb6903fb40",
+   "bytes": 40866,
    "count": 10
   },
   "ps2": {
@@ -19,9 +19,9 @@
   },
   "psx": {
    "path": "psx.json",
-   "version": 1004,
-   "sha256": "c814f9f016678e4fc20d4b3ad17fbe067de4f900110323ba73575315765f6bc3",
-   "bytes": 141602,
+   "version": 1005,
+   "sha256": "8694ae39243762d4ab133027f50d32ecb8dbcbeda04a1f98dd96e676b2b7f8b8",
+   "bytes": 142546,
    "count": 114
   },
   "snes": {
