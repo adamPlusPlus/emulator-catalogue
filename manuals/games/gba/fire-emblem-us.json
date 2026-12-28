@@ -1,0 +1,127 @@
+{
+ "id": "fire-emblem-us",
+ "title": "Fire Emblem",
+ "alt": [
+  "Fire Emblem: The Blazing Blade",
+  "Fire Emblem 7"
+ ],
+ "region": "US",
+ "manual": {
+  "archive": "fireemblemmanualgba",
+  "pages": 31,
+  "cover": 0,
+  "spreads": true,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor and units, choose in menus"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Open the Map Menu",
+   "mode": "Cursor off units"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel, go back, close a window"
+  },
+  {
+   "press": [
+    "B Button",
+    "+ Control Pad"
+   ],
+   "how": "hold B",
+   "does": "Move the cursor faster",
+   "mode": "On the map"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a unit that has no orders yet"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Show the unit's status",
+   "mode": "Cursor on a unit"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Explain a command"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Start, skip talk and opening scenes, show the overview map"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Open the Map Menu, turn the Info Window on or off"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "fireemblemmanualgba",
+   "page": 3,
+   "printed": "6-7"
+  },
+  {
+   "archive": "fireemblemmanualgba",
+   "page": 4,
+   "printed": "8-9"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "fireemblemmanualgba",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Fire_Emblem/Controls",
+   "date": "2026-12-28"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The story",
+   "text": "A thousand years after a war drove the dragons from Elibe, a young swordfighter named Lyn finds an apprentice tactician on the plains of Sacae. They meet the noble Eliwood and his friend Hector.",
+   "page": 3
+  }
+ ]
+}

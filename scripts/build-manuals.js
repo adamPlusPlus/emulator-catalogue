@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Checks manuals/games/<system>/<id>.json (one file per game edition, edited by hand) and writes the files apps read:
+ * Checks manuals/games/<system>/<id>.json (one file per game edition, edited by hand) and manuals/sets/*.json (lists of
+ * scans that have no controls yet), and writes the files apps read:
  *
  *   manuals/v1/index.json      { format, version, updatedAt, files: { gba: { path, version, sha256, bytes, count } } }
  *   manuals/v1/<system>.json   { format, kind: "manuals", system, version, updatedAt, records }
@@ -51,7 +52,7 @@ function faults(rec, fileId, buttons) {
   if (rec.id !== fileId || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(rec.id || "")) bad(`id must be lower-case words with hyphens and match the file name (${fileId})`);
   if (!isText(rec.title, 120)) bad("title is missing");
   if (rec.alt && !(Array.isArray(rec.alt) && rec.alt.every((a) => isText(a, 120)))) bad("alt must be a list of titles");
-  if (!REGIONS.includes(rec.region)) bad("region must be one of " + REGIONS.join(", "));
+  if (rec.region !== undefined ? !REGIONS.includes(rec.region) : (rec.controls || []).length) bad("region must be one of " + REGIONS.join(", "));
   if (!rec.manual && !(rec.controls || []).length) bad("needs a manual, controls, or both");
 
   if (rec.manual) {
@@ -60,8 +61,9 @@ function faults(rec, fileId, buttons) {
     if (!isItem(m.archive)) bad("manual.archive must be an archive.org item name");
     if (!isIndex(m.cover)) bad("manual.cover must be a scan picture's number, from 0");
     if (m.coverSide !== undefined && !["left", "right"].includes(m.coverSide)) bad("manual.coverSide must be left or right");
-    if (m.pages !== undefined && !(isIndex(m.pages) && m.pages > m.cover)) bad("manual.pages must be the number of scan pictures");
-    if (typeof m.spreads !== "boolean") bad("manual.spreads must be true (two pages in a picture) or false");
+    if (!isIndex(m.pages) || m.pages <= m.cover) bad("manual.pages must be the number of scan pictures");
+    if (m.file !== undefined && !(isText(m.file, 200) && /\.pdf$/i.test(m.file) && !/[/\\]/.test(m.file))) bad("manual.file must be the PDF's name in the item");
+    if (m.spreads !== undefined && typeof m.spreads !== "boolean") bad("manual.spreads must be true (two pages in a picture) or false");
     if (!Array.isArray(m.lang) || !m.lang.length || !m.lang.every((l) => /^[a-z]{2}$/.test(l))) bad("manual.lang must list language codes");
     if (m.region && !REGIONS.includes(m.region)) bad("manual.region is not a known region");
   }
@@ -103,6 +105,26 @@ function faults(rec, fileId, buttons) {
     }
   });
   return out;
+}
+
+/** a title as the last part of a record's id */
+function slug(title) {
+  return title.normalize("NFKD").replace(/[\u0300-\u036f']/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+/** a set's lines as records with only a manual; region, lang and archive can stand once for the whole set */
+function fromSet(set) {
+  return (set.manuals || []).map((m) => {
+    const region = m.region || set.region;
+    const rec = { id: slug(m.title) + (region ? "-" + region.toLowerCase() : ""), title: m.title };
+    if (m.alt) rec.alt = m.alt;
+    if (region) rec.region = region;
+    if (m.serial) rec.serial = m.serial;
+    rec.manual = { archive: m.archive || set.archive };
+    if (m.file) rec.manual.file = m.file;
+    Object.assign(rec.manual, { pages: m.pages, cover: m.cover || 0, lang: m.lang || set.lang });
+    return rec;
+  });
 }
 
 /** read from the page's picture, and confirmed by something else */
@@ -150,6 +172,11 @@ function revise(system, records, prev, today) {
 }
 
 const text = (o) => JSON.stringify(o, null, 1) + "\n";
+/** a console's file: one record on each line, so it stays small and a change shows as one line */
+const textOfDoc = (d) => {
+  const head = JSON.stringify(Object.assign({}, d, { records: [] })).slice(0, -2);
+  return head + "\n" + d.records.map((r) => JSON.stringify(r)).join(",\n") + "\n]}\n";
+};
 const read = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null);
 
 function build(root, today) {
@@ -163,7 +190,9 @@ function build(root, today) {
   const index = { format: FORMAT, version: 0, updatedAt: "", files: {} };
   const gamesDir = path.join(dir, "games");
   const now = fs.readdirSync(gamesDir).filter((d) => fs.statSync(path.join(gamesDir, d)).isDirectory());
-  const all = new Set(now.concat(Object.keys((prevIndex && prevIndex.files) || {})));
+  const setsDir = path.join(dir, "sets");
+  const sets = (fs.existsSync(setsDir) ? fs.readdirSync(setsDir) : []).filter((n) => n.endsWith(".json")).sort().map((n) => Object.assign({ name: n }, read(path.join(setsDir, n))));
+  const all = new Set(now.concat(sets.map((s) => s.system)).concat(Object.keys((prevIndex && prevIndex.files) || {})));
   for (const system of [...all].sort()) {
     if (!systems.has(system)) { errors.push(`games/${system}: not a system id in v1/systems.json`); continue; }
     if (!buttons[system]) { errors.push(`games/${system}: add the console's buttons to manuals/buttons.json first`); continue; }
@@ -176,8 +205,20 @@ function build(root, today) {
       found.forEach((m) => errors.push(`games/${system}/${f}: ${m}`));
       if (!found.length) records.push(published(rec));
     }
+    // a game's own file wins over a set's line with the same id
+    const ids = new Set(records.map((r) => r.id));
+    for (const set of sets.filter((s) => s.system === system)) {
+      const mine = new Set();
+      for (const rec of fromSet(set)) {
+        const found = faults(rec, rec.id, buttons[system]);
+        if (mine.has(rec.id)) found.push("two lines give this id");
+        mine.add(rec.id);
+        found.forEach((m) => errors.push(`sets/${set.name}: ${rec.title}: ${m}`));
+        if (!found.length && !ids.has(rec.id)) { ids.add(rec.id); records.push(published(rec)); }
+      }
+    }
     const doc = revise(system, records, read(path.join(v1, system + ".json")), today);
-    const body = text(doc);
+    const body = textOfDoc(doc);
     files[system + ".json"] = body;
     index.files[system] = {
       path: system + ".json", version: doc.version, sha256: crypto.createHash("sha256").update(body).digest("hex"),
@@ -211,4 +252,4 @@ function main(argv) {
 }
 
 if (require.main === module) process.exit(main(process.argv.slice(2)));
-module.exports = { faults, isChecked, published, revise, knownButton };
+module.exports = { faults, isChecked, published, revise, knownButton, fromSet };

@@ -1,12 +1,12 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert");
-const { faults, isChecked, published, revise } = require("./build-manuals.js");
+const { faults, isChecked, published, revise, fromSet } = require("./build-manuals.js");
 
 const BUTTONS = ["+ Control Pad", "A Button", "R Button"];
 const good = () => ({
   id: "a-game-us", title: "A Game", region: "US",
-  manual: { archive: "a-game-manual", cover: 0, spreads: true, lang: ["en"] },
+  manual: { archive: "a-game-manual", pages: 20, cover: 0, spreads: true, lang: ["en"] },
   controls: [{ press: ["A Button"], does: "Jump" }],
   sources: [{ archive: "a-game-manual", page: 4 }],
   checks: [{ method: "page-picture", archive: "a-game-manual", page: 4, date: "2026-12-28" }],
@@ -65,4 +65,17 @@ test("rev goes up only for a changed record, and a removed one is retired", () =
   const two = revise("gba", [Object.assign({}, a, { title: "New" })], one, "2026-02-02");
   assert.equal(two.version, 2);
   assert.deepEqual(two.records.map((r) => [r.rev, !!r.retired, r.updatedAt]), [[2, false, "2026-02-02"], [2, true, "2026-02-02"]]);
+});
+
+test("a set's line becomes a record with only a manual", () => {
+  const [r] = fromSet({ archive: "a-set", region: "US", lang: ["en"], manuals: [{ title: "Pokémon: Tom's & Co.", file: "Pokemon (USA).pdf", pages: 12 }] });
+  assert.equal(r.id, "pokemon-toms-and-co-us");
+  assert.deepEqual(r.manual, { archive: "a-set", file: "Pokemon (USA).pdf", pages: 12, cover: 0, lang: ["en"] });
+  assert.deepEqual(faults(r, r.id, BUTTONS), []);
+});
+
+test("a manual needs its number of pictures", () => {
+  const r = good();
+  delete r.manual.pages;
+  assert.match(faults(r, "a-game-us", BUTTONS).join(), /manual.pages/);
 });

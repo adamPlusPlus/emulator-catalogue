@@ -1,0 +1,151 @@
+{
+ "id": "fire-emblem-the-sacred-stones-us",
+ "title": "Fire Emblem: The Sacred Stones",
+ "alt": [
+  "Fire Emblem - The Sacred Stones",
+  "Fire Emblem 8"
+ ],
+ "region": "US",
+ "manual": {
+  "archive": "fireemblemthesacredstonesmanualgba",
+  "pages": 28,
+  "cover": 0,
+  "coverSide": "right",
+  "spreads": true,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor, choose in menus"
+  },
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move units",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "B Button",
+    "+ Control Pad"
+   ],
+   "how": "hold B",
+   "does": "Move the cursor faster"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Open the Map Menu",
+   "mode": "Cursor off units and bases"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel, go back, close windows"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a base",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a unit waiting for orders",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Show a unit's status",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Explain an item or command"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Start, skip talk and opening scenes"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Turn the small map on or off",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Turn the small map on or off",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The story",
+   "text": "Five nations of Magvel each guard a Sacred Stone that once sealed the Demon King. When the Grado Empire invades Renais, Princess Eirika escapes to Frelia while her brother Ephraim is missing.",
+   "page": 3
+  }
+ ],
+ "sources": [
+  {
+   "archive": "fireemblemthesacredstonesmanualgba",
+   "page": 3,
+   "printed": "6-7"
+  },
+  {
+   "archive": "fireemblemthesacredstonesmanualgba",
+   "page": 4,
+   "printed": "8-9"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "fireemblemthesacredstonesmanualgba",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Fire_Emblem:_The_Sacred_Stones/Controls",
+   "date": "2026-12-28",
+   "note": "Agrees, but doesn't say which map START and SELECT apply to"
+  }
+ ]
+}

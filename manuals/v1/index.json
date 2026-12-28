@@ -6,9 +6,30 @@
   "gba": {
    "path": "gba.json",
    "version": 1,
-   "sha256": "76f6703a15ede6d8db94a0c4d143d4b7d55d7264179a03e2e01bd2ac16866770",
-   "bytes": 32866,
-   "count": 8
+   "sha256": "8ba22a89f14109ed443801f468219606b47a62c712765d923d8082c039579b0e",
+   "bytes": 27215,
+   "count": 10
+  },
+  "ps2": {
+   "path": "ps2.json",
+   "version": 1,
+   "sha256": "b75dc67bcaac704e468c0c4ef29d0999f832c941d071de4e1b7c35929cbd41d9",
+   "bytes": 562580,
+   "count": 1905
+  },
+  "psx": {
+   "path": "psx.json",
+   "version": 1,
+   "sha256": "efda0dd4a7869fbb45c5d4fda30542e1b1f581ac073bd79652692fd8c1903831",
+   "bytes": 26314,
+   "count": 114
+  },
+  "snes": {
+   "path": "snes.json",
+   "version": 1,
+   "sha256": "bca608f9a4a554553c8af2870cce365209f61e4138d352c6e244fc2209c3160f",
+   "bytes": 206204,
+   "count": 724
   }
  }
 }
