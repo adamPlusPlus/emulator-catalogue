@@ -1,0 +1,225 @@
+{
+ "id": "metroid-fusion-eu",
+ "title": "Metroid Fusion",
+ "alt": [
+  "Metroid 4"
+ ],
+ "region": "EU",
+ "serial": "AGB-AMTP",
+ "manual": {
+  "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+  "pages": 63,
+  "cover": 0,
+  "spreads": true,
+  "lang": [
+   "en",
+   "de",
+   "fr",
+   "es",
+   "it"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad left/right"
+   ],
+   "does": "Move; keep holding to dash"
+  },
+  {
+   "press": [
+    "+ Control Pad up"
+   ],
+   "does": "Aim straight up, climb a ladder, leave Morph Ball"
+  },
+  {
+   "press": [
+    "+ Control Pad down"
+   ],
+   "does": "Crouch, climb down a ladder"
+  },
+  {
+   "press": [
+    "+ Control Pad down"
+   ],
+   "how": "twice",
+   "does": "Curl into Morph Ball"
+  },
+  {
+   "press": [
+    "+ Control Pad up/down"
+   ],
+   "does": "Ride an elevator"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "+ Control Pad left/right",
+    "A Button"
+   ],
+   "does": "Spin jump; let go of a ladder"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Shoot"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "how": "hold",
+   "does": "Charge Beam: let go to fire"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Drop a bomb",
+   "mode": "In Morph Ball"
+  },
+  {
+   "press": [
+    "R Button",
+    "B Button"
+   ],
+   "how": "hold R",
+   "does": "Fire a missile"
+  },
+  {
+   "press": [
+    "R Button",
+    "B Button"
+   ],
+   "how": "hold R",
+   "does": "Drop a Power Bomb",
+   "mode": "In Morph Ball"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Aim up at an angle"
+  },
+  {
+   "press": [
+    "L Button",
+    "+ Control Pad down"
+   ],
+   "does": "Aim down at an angle"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Open the map"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Status Screen",
+   "mode": "On the map"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Sleep Mode Screen",
+   "mode": "On the map"
+  },
+  {
+   "press": [
+    "SELECT",
+    "L Button",
+    "R Button"
+   ],
+   "how": "together",
+   "does": "Wake from Sleep Mode"
+  },
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Choose",
+   "mode": "In menus"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm",
+   "mode": "In menus"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel, go back",
+   "mode": "In menus"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Abilities to find",
+   "text": "Speed Booster, Morph Ball and Charge Beam are lost at the start and must be recovered. Missiles, bombs and Power Bombs come as data downloads.",
+   "page": 4
+  },
+  {
+   "heading": "X Parasites",
+   "text": "The X copy the creatures they infect. Beat a host, then touch the X that floats out of it to win back energy and missiles.",
+   "page": 4
+  },
+  {
+   "heading": "Saving",
+   "text": "A game can be saved only in a Save Room, and play resumes from the last one used.",
+   "page": 5
+  }
+ ],
+ "sources": [
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 4,
+   "printed": "8-9"
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 5,
+   "printed": "10-11"
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 8,
+   "printed": "16-17"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Metroid_Fusion/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

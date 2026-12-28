@@ -1,0 +1,203 @@
+{
+ "id": "the-legend-of-zelda-the-minish-cap-us",
+ "title": "The Legend of Zelda: The Minish Cap",
+ "alt": [
+  "Legend of Zelda, The - The Minish Cap",
+  "Zelda: The Minish Cap"
+ ],
+ "region": "US",
+ "manual": {
+  "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+  "pages": 18,
+  "cover": 0,
+  "coverSide": "right",
+  "spreads": true,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Walk, push objects, hop down a step"
+  },
+  {
+   "press": [
+    "+ Control Pad",
+    "R Button"
+   ],
+   "does": "Roll",
+   "mode": "While walking"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Talk, read, lift, open a door or chest"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Shrink or grow",
+   "mode": "At a portal"
+  },
+  {
+   "press": [
+    "R Button",
+    "+ Control Pad"
+   ],
+   "how": "hold R",
+   "does": "Grab and drag a switch, lever or statue"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Use the item set to A"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Use the item set to B"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Swim faster",
+   "mode": "Swimming"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Dive",
+   "mode": "Swimming"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Speed up messages",
+   "mode": "Reading text"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Fuse Kinstones with someone who shows a thought bubble"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Pause and open the subscreens; press again to leave"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Change subscreen",
+   "mode": "On the subscreens"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Change subscreen",
+   "mode": "On the subscreens"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Set the chosen item to A",
+   "mode": "Items subscreen"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Set the chosen item to B",
+   "mode": "Items subscreen"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Hearts",
+   "text": "Damage empties the Heart Meter. Hearts, fairies and potions refill it, and four Pieces of Heart add a new Heart Container.",
+   "page": 12
+  },
+  {
+   "heading": "Kinstones",
+   "text": "Pieces turn up in cut grass, in chests and as gifts. Fuse two matching halves and something changes in the world; the map shows a clue.",
+   "page": 13
+  },
+  {
+   "heading": "Dungeons",
+   "text": "The Dungeon Map shows every room, the Compass shows chests and the boss, and the Big Key opens the boss's door.",
+   "page": 14
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 7,
+   "printed": "10-11"
+  },
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 9,
+   "printed": "14-15"
+  },
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 10,
+   "printed": "16-17"
+  },
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 12,
+   "printed": "20-21"
+  },
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 13,
+   "printed": "22-23"
+  },
+  {
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 14,
+   "printed": "24-25"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "page": 13,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "Legend_of_Zelda_The_The_Minish_Cap_2005_Nintendo_US",
+   "date": "2026-12-28"
+  }
+ ]
+}

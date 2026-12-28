@@ -1,0 +1,224 @@
+{
+ "id": "gunstar-super-heroes-us",
+ "title": "Gunstar Super Heroes",
+ "region": "US",
+ "serial": "AGB-BHGE-USA",
+ "manual": {
+  "archive": "gunstarsuperheroes600dpi",
+  "pages": 18,
+  "cover": 3,
+  "coverSide": "right",
+  "spreads": true,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move, aim"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Shoot; hold for rapid fire"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "how": "tap",
+   "does": "Sword"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Change weapon"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "how": "hold",
+   "does": "Stand still and shoot"
+  },
+  {
+   "press": [
+    "B Button",
+    "R Button"
+   ],
+   "how": "hold",
+   "does": "Keep shooting in one direction while moving"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "how": "twice",
+   "does": "Supercharge, when the gauge flashes"
+  },
+  {
+   "press": [
+    "+ Control Pad down",
+    "B Button"
+   ],
+   "does": "Pick up an item"
+  },
+  {
+   "press": [
+    "+ Control Pad diagonally down",
+    "A Button"
+   ],
+   "does": "Slide"
+  },
+  {
+   "press": [
+    "+ Control Pad up",
+    "A Button"
+   ],
+   "does": "Jumping uppercut"
+  },
+  {
+   "press": [
+    "+ Control Pad left/right",
+    "A Button"
+   ],
+   "does": "Side kick",
+   "mode": "In the air"
+  },
+  {
+   "press": [
+    "+ Control Pad diagonally down",
+    "A Button"
+   ],
+   "does": "Drill kick",
+   "mode": "In the air"
+  },
+  {
+   "press": [
+    "+ Control Pad down",
+    "A Button"
+   ],
+   "does": "Drop kick",
+   "mode": "In the air"
+  },
+  {
+   "press": [
+    "+ Control Pad left/right",
+    "A Button"
+   ],
+   "does": "Triangle kick, pressing toward a wall",
+   "mode": "In the air"
+  },
+  {
+   "press": [
+    "+ Control Pad down",
+    "A Button"
+   ],
+   "does": "Drop through the floor and hang",
+   "mode": "On a thin floor"
+  },
+  {
+   "press": [
+    "+ Control Pad up",
+    "A Button"
+   ],
+   "does": "Somersault kick",
+   "mode": "Hanging"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Pause"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Skip",
+   "mode": "Story scene"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Weapon buttons",
+   "text": "These are the NORMAL A buttons. OPTIONS has three other sets: NORMAL B, SIMPLE A and SIMPLE B.",
+   "page": 9
+  }
+ ],
+ "sources": [
+  {
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 6,
+   "printed": "6-7"
+  },
+  {
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 8,
+   "printed": "10-11"
+  },
+  {
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 9,
+   "printed": "12-13"
+  },
+  {
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 10,
+   "printed": "14-15"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "gunstarsuperheroes600dpi",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "gunstarsuperheroes600dpi",
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "Pictures 0 to 2 are the box and extras; the booklet starts at 3."
+}

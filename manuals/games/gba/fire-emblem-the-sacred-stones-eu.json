@@ -1,0 +1,156 @@
+{
+ "id": "fire-emblem-the-sacred-stones-eu",
+ "title": "Fire Emblem: The Sacred Stones",
+ "alt": [
+  "Fire Emblem - The Sacred Stones",
+  "Fire Emblem 8"
+ ],
+ "region": "EU",
+ "serial": "AGB-BE8P",
+ "manual": {
+  "archive": "manual-game-boy-advance-fire-emblem-the-sacred-stones-en-de-fr-es-it",
+  "cover": 0,
+  "spreads": true,
+  "lang": [
+   "en",
+   "de",
+   "fr",
+   "es",
+   "it"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor, choose in menus"
+  },
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move units",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "B Button",
+    "+ Control Pad"
+   ],
+   "how": "hold B",
+   "does": "Move the cursor faster"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Open the Map Menu",
+   "mode": "Cursor off units and bases"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel, go back, close windows"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a base",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a unit waiting for orders",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Show a unit's status",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Explain an item or command"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Start, skip talk and opening scenes"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Turn the small map on or off",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Turn the small map on or off",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Show the unit list",
+   "mode": "Combat Preparation Screen"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The story",
+   "text": "Five nations of Magvel each guard a Sacred Stone that once sealed the Demon King. When the Grado Empire invades Renais, Princess Eirika escapes to Frelia while her brother Ephraim is missing.",
+   "page": 2
+  }
+ ],
+ "sources": [
+  {
+   "archive": "manual-game-boy-advance-fire-emblem-the-sacred-stones-en-de-fr-es-it",
+   "page": 2,
+   "printed": "4-5"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-fire-emblem-the-sacred-stones-en-de-fr-es-it",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Fire_Emblem:_The_Sacred_Stones/Controls",
+   "date": "2026-12-28",
+   "note": "Agrees, but doesn't say which map START and SELECT apply to"
+  }
+ ]
+}

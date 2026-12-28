@@ -1,0 +1,117 @@
+{
+ "id": "fire-emblem-eu",
+ "title": "Fire Emblem",
+ "alt": [
+  "Fire Emblem: The Blazing Blade",
+  "Fire Emblem 7"
+ ],
+ "region": "EU",
+ "serial": "AGB-AE7P",
+ "manual": {
+  "archive": "manual-game-boy-advance-fire-emblem-en-es-it",
+  "cover": 0,
+  "spreads": true,
+  "lang": [
+   "en",
+   "es",
+   "it"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor and units, choose in menus"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Open the Map Menu",
+   "mode": "Cursor off units"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel, go back, close a window"
+  },
+  {
+   "press": [
+    "B Button",
+    "+ Control Pad"
+   ],
+   "how": "hold B",
+   "does": "Move the cursor faster",
+   "mode": "On the map"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to a unit that has no orders yet"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Show the unit's status",
+   "mode": "Cursor on a unit"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Explain a command"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Start, skip talk and opening scenes, show the overview map"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Open the Check Map Menu, turn the Info Window on or off"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "manual-game-boy-advance-fire-emblem-en-es-it",
+   "page": 2,
+   "printed": "4-5"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-fire-emblem-en-es-it",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Fire_Emblem/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

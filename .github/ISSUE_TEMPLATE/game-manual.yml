@@ -1,0 +1,14 @@
+name: Add or fix a game's manual or controls
+description: Point to a scan of the manual, or correct a control
+labels: ["manuals"]
+body:
+  - type: input
+    id: game
+    attributes: { label: Game, console and region, placeholder: "Drill Dozer, Game Boy Advance, US" }
+    validations: { required: true }
+  - type: input
+    id: scan
+    attributes: { label: Link to a scan of the manual, description: "On archive.org. Please don't attach manual pages here." }
+  - type: textarea
+    id: controls
+    attributes: { label: What each button does, description: "In your own words, with the manual's page number. Say so if you tried it in the game." }

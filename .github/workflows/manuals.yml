@@ -1,0 +1,21 @@
+# Checks manuals/ on every change: each record's fields, buttons, sources and checks, and that manuals/v1 is built.
+name: Check manuals
+on:
+  pull_request:
+    paths: ["manuals/**", "scripts/build-manuals*", "v1/systems.json", ".github/workflows/manuals.yml"]
+  push:
+    branches: [main]
+    paths: ["manuals/**", "scripts/build-manuals*"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test scripts/build-manuals.test.js
+      - run: node scripts/build-manuals.js --check

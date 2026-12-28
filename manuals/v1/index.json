@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": 1,
+ "updatedAt": "2026-12-28",
+ "files": {
+  "gba": {
+   "path": "gba.json",
+   "version": 1,
+   "sha256": "76f6703a15ede6d8db94a0c4d143d4b7d55d7264179a03e2e01bd2ac16866770",
+   "bytes": 32866,
+   "count": 8
+  }
+ }
+}

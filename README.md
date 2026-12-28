@@ -11,6 +11,9 @@ Served by GitHub Pages at `https://adamplusplus.github.io/emulator-catalogue/v1/
 | `v1/systems.json` | One record per system: name, maker, year, facts, the drawn console, box size and media, art aspect, emulation status. |
 | `v1/emulators.json` | One record per app or core: systems, status, sources, builds, which file to download, launch commands, setup. |
 
+[`manuals/`](manuals/README.md) is a second database: what each button does in a game, read from its real manual, and
+where to find a scan of that manual. It is edited by hand and takes contributions.
+
 Every record has `rev` and `updatedAt`; a removed record stays with `retired: true`. Shelf checks once a day, downloads
 only files whose sha256 changed, verifies them, and falls back to its built-in copy when offline.
 
@@ -23,7 +26,7 @@ last changed). A [daily workflow](.github/workflows/refresh-latest.yml) (`script
 `latest` from each app's GitHub releases and `freshness` from each core's repository, and re-signs `index.json`; the
 Shelf generator never moves a record back to an older release.
 
-Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
+Do not edit `v1/` by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
 
 ## Licence

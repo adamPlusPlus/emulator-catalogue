@@ -1,0 +1,210 @@
+{
+ "id": "mega-man-battle-network-5-team-protoman-us",
+ "title": "Mega Man Battle Network 5: Team ProtoMan",
+ "alt": [
+  "Megaman Battle Network 5 - Team Protoman",
+  "Mega Man Battle Network 5"
+ ],
+ "region": "US",
+ "serial": "AGB-BRBE-USA",
+ "manual": {
+  "archive": "megaman-battle-network-5-team-protoman-manual-images",
+  "pages": 40,
+  "cover": 0,
+  "spreads": false,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move, choose in menus",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Speak, examine, confirm",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "how": "hold",
+   "does": "Dash while moving",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Jack in to the Cyber World, or out of it",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Talk to Mega Man, or to Lan from the Cyber World",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Open the PET screen",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Skip a cutscene",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Read about a Battle Chip",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Run away",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Jump to OK",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Hide the Custom window",
+   "mode": "Custom screen"
+  },
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move Mega Man",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Use a Battle Chip",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Mega Buster; hold to charge",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Open the Custom screen when the gauge is full",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Open the Custom screen when the gauge is full",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Pause",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "megaman-battle-network-5-team-protoman-manual-images",
+   "page": 9,
+   "printed": "6"
+  },
+  {
+   "archive": "megaman-battle-network-5-team-protoman-manual-images",
+   "page": 10,
+   "printed": "7"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "megaman-battle-network-5-team-protoman-manual-images",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "megaman-battle-network-5-team-protoman-manual-images",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "megaman-battle-network-5-team-protoman-manual-images",
+   "date": "2026-12-28"
+  }
+ ]
+}

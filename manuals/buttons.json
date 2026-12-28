@@ -1,0 +1,14 @@
+{
+ "gba": ["+ Control Pad", "A Button", "B Button", "L Button", "R Button", "START", "SELECT"],
+ "gb": ["+ Control Pad", "A Button", "B Button", "START", "SELECT"],
+ "gbc": ["+ Control Pad", "A Button", "B Button", "START", "SELECT"],
+ "nes": ["+ Control Pad", "A Button", "B Button", "START", "SELECT"],
+ "snes": ["+ Control Pad", "A Button", "B Button", "X Button", "Y Button", "L Button", "R Button", "START", "SELECT"],
+ "n64": ["+ Control Pad", "Control Stick", "A Button", "B Button", "C Buttons", "L Button", "R Button", "Z Button", "START"],
+ "ngc": ["+ Control Pad", "Control Stick", "C Stick", "A Button", "B Button", "X Button", "Y Button", "L Button", "R Button", "Z Button", "START/PAUSE"],
+ "nds": ["+ Control Pad", "A Button", "B Button", "X Button", "Y Button", "L Button", "R Button", "START", "SELECT", "Touch Screen", "Microphone"],
+ "genesis": ["D-Pad", "A Button", "B Button", "C Button", "X Button", "Y Button", "Z Button", "START", "MODE"],
+ "psx": ["Directional buttons", "Left stick", "Right stick", "✕ button", "○ button", "□ button", "△ button", "L1 button", "L2 button", "L3 button", "R1 button", "R2 button", "R3 button", "START button", "SELECT button"],
+ "ps2": ["Directional buttons", "Left analog stick", "Right analog stick", "✕ button", "○ button", "□ button", "△ button", "L1 button", "L2 button", "L3 button", "R1 button", "R2 button", "R3 button", "START button", "SELECT button"],
+ "psp": ["Directional buttons", "Analog stick", "✕ button", "○ button", "□ button", "△ button", "L button", "R button", "START button", "SELECT button"]
+}

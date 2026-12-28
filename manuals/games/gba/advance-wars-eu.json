@@ -1,0 +1,117 @@
+{
+ "id": "advance-wars-eu",
+ "title": "Advance Wars",
+ "region": "EU",
+ "serial": "AGB-AWRP",
+ "manual": {
+  "archive": "manual-game-boy-advance-advance-wars-en-de-fr-es-it",
+  "cover": 0,
+  "spreads": true,
+  "lang": [
+   "en",
+   "de",
+   "fr",
+   "es",
+   "it"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "+ Control Pad"
+   ],
+   "does": "Move the cursor, choose in menus"
+  },
+  {
+   "press": [
+    "A Button"
+   ],
+   "does": "Confirm, open the Map Menu, show where a unit can move"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "does": "Cancel"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "how": "hold",
+   "does": "Show the unit's attack range",
+   "mode": "Cursor on a unit"
+  },
+  {
+   "press": [
+    "B Button"
+   ],
+   "how": "hold",
+   "does": "Highlight all units",
+   "mode": "Cursor off units"
+  },
+  {
+   "press": [
+    "L Button"
+   ],
+   "does": "Jump to units waiting for orders"
+  },
+  {
+   "press": [
+    "R Button"
+   ],
+   "does": "Facts about a unit or terrain"
+  },
+  {
+   "press": [
+    "START"
+   ],
+   "does": "Begin the game, show the overview map, skip the opening"
+  },
+  {
+   "press": [
+    "SELECT"
+   ],
+   "does": "Open the Map Menu, reorder the troop list"
+  },
+  {
+   "press": [
+    "A Button",
+    "B Button",
+    "START",
+    "SELECT"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The battlefield",
+   "text": "The orange army is yours. Each unit has up to ten hit points and moves like a piece on a board.",
+   "page": 2
+  }
+ ],
+ "sources": [
+  {
+   "archive": "manual-game-boy-advance-advance-wars-en-de-fr-es-it",
+   "page": 2,
+   "printed": "4-5"
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-advance-wars-en-de-fr-es-it",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture-other-language",
+   "archive": "manual-game-boy-advance-advance-wars-en-de-fr-es-it",
+   "page": 17,
+   "date": "2026-12-28",
+   "note": "The German controls page, printed page 34"
+  }
+ ]
+}
