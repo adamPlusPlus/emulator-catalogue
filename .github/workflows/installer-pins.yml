@@ -1,0 +1,25 @@
+# Once a week: do the APKs Shelf installs still carry the package name and signing key it has pinned? installers.json is a
+# copy of shelf/catalog/sources/installers.json in the Shelf repo, scripts/pin-installers.js of shelf/tools/build/. A
+# failed run means a release was renamed, moved or signed with another key: look before changing the pin.
+name: Installer pins
+on:
+  schedule:
+    - cron: "41 7 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths: ["installers.json", "scripts/pin-installers.js", ".github/workflows/installer-pins.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Compare each release with its pin
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/pin-installers.js

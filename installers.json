@@ -1,0 +1,422 @@
+{
+ "$comment": "Emulators Shelf can download and hand to Android's installer itself (side-loaded and debug builds; docs/EMULATOR-INSTALLS.md). Only open-source apps, only from their own developers' releases. certs: SHA-256 of the signing certificate, read from the developers' APK by tools/build/pin-installers.js; nothing else installs. builds are tried in order: the first whose sdk (lowest Android version), abi and needs fit the device. A change here reaches users with a Shelf update, never from the network.",
+ "checked": "",
+ "apps": [
+  {
+   "id": "retroarch",
+   "name": "RetroArch",
+   "repo": "libretro/RetroArch",
+   "url": "https://buildbot.libretro.com/stable/{version}/android/{file}",
+   "builds": [
+    {
+     "package": "com.retroarch.aarch64",
+     "file": "RetroArch_aarch64.apk",
+     "abi": "arm64-v8a",
+     "certs": []
+    },
+    {
+     "package": "com.retroarch.ra32",
+     "file": "RetroArch_ra32.apk",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "armsx2",
+   "name": "ARMSX2",
+   "repo": "ARMSX2/ARMSX2",
+   "builds": [
+    {
+     "package": "com.armsx2",
+     "file": "^ARMSX2-[0-9][^-_ ]*-a15-armv8\\.2-sdk35\\.apk$",
+     "sdk": 35,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx2",
+     "file": "^ARMSX2-[0-9][^-_ ]*-a13-armv8\\.2-sdk33\\.apk$",
+     "sdk": 33,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx2",
+     "file": "^ARMSX2-[0-9][^-_ ]*-a11-armv8\\.2-sdk30\\.apk$",
+     "sdk": 30,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx2",
+     "file": "^ARMSX2-[0-9][^-_ ]*-legacy-armv8\\.0-sdk26\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "repo": "azahar-emu/azahar",
+   "builds": [
+    {
+     "package": "org.azahar_emu.azahar",
+     "file": "^azahar-android-vanilla-.*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "eka2l1",
+   "name": "EKA2L1",
+   "repo": "EKA2L1/EKA2L1",
+   "builds": [
+    {
+     "package": "com.github.eka2l1",
+     "file": "^EKA2L1-Android\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-armsx3",
+   "name": "ARMSX3",
+   "repo": "ARMSX2/ARMSX3",
+   "builds": [
+    {
+     "package": "com.armsx3",
+     "file": "^ARMSX3-[0-9][^-_ ]*-a15-armv8\\.2-sdk35\\.apk$",
+     "sdk": 35,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx3",
+     "file": "^ARMSX3-[0-9][^-_ ]*-a13-armv8\\.2-sdk33\\.apk$",
+     "sdk": 33,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx3",
+     "file": "^ARMSX3-[0-9][^-_ ]*-a11-armv8\\.2-sdk30\\.apk$",
+     "sdk": 30,
+     "needs": "armv8.2",
+     "certs": []
+    },
+    {
+     "package": "com.armsx3",
+     "file": "^ARMSX3-[0-9][^-_ ]*-legacy-armv8\\.1-sdk30\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-azaharplus",
+   "name": "AzaharPlus",
+   "repo": "AzaharPlus/AzaharPlus",
+   "builds": [
+    {
+     "package": "io.github.azaharplus.android",
+     "file": "coexists_with_azahar\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-bachatas4",
+   "name": "Bachata S4",
+   "repo": "JICA98/Bachata-S4",
+   "builds": [
+    {
+     "package": "com.bachatas4.android.github",
+     "file": "-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-cemu",
+   "name": "Cemu",
+   "repo": "SSimco/Cemu",
+   "builds": [
+    {
+     "package": "info.cemu.cemu",
+     "file": "^Cemu-[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-citra-mmj",
+   "name": "Citra MMJ",
+   "repo": "weihuoya/citra",
+   "builds": [
+    {
+     "package": "org.citra.emu",
+     "file": "^Citra_MMJ_[0-9]+\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-emucorec",
+   "name": "EmuCoreC",
+   "repo": "sashkinbro/EmuCoreC",
+   "builds": [
+    {
+     "package": "com.sbro.emucorec",
+     "file": "^EmuCoreC\\.v[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-emucorev",
+   "name": "EmuCoreV",
+   "repo": "sashkinbro/EmuCoreV",
+   "builds": [
+    {
+     "package": "com.sbro.emucorev",
+     "file": "^EmuCoreV\\.v[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-emucorex",
+   "name": "EmuCoreX",
+   "repo": "sashkinbro/EmuCoreX",
+   "builds": [
+    {
+     "package": "com.sbro.emucorex",
+     "file": "^EmuCoreX\\.v[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-gamenative",
+   "name": "GameNative",
+   "repo": "utkarshdalal/GameNative",
+   "builds": [
+    {
+     "package": "app.gamenative",
+     "file": "^gamenative-v[0-9.]+\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-idtech4a",
+   "name": "idTech4A++",
+   "repo": "glKarin/com.n0n3m4.diii4a",
+   "builds": [
+    {
+     "package": "com.karin.idTech4Amm",
+     "file": "_arm64\\.apk$",
+     "abi": "arm64-v8a",
+     "certs": []
+    },
+    {
+     "package": "com.karin.idTech4Amm",
+     "file": "_armv7\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-j2me-loader",
+   "name": "J2ME Loader",
+   "repo": "nikita36078/J2ME-Loader",
+   "builds": [
+    {
+     "package": "ru.playsoftware.j2meloader",
+     "file": "-open-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-jl-mod",
+   "name": "JL-Mod",
+   "repo": "woesss/JL-Mod",
+   "builds": [
+    {
+     "package": "ru.woesss.j2meloader",
+     "file": "-arm64-v8a\\.apk$",
+     "abi": "arm64-v8a",
+     "certs": []
+    },
+    {
+     "package": "ru.woesss.j2meloader",
+     "file": "-universal\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-nesoid",
+   "name": "Nesoid",
+   "repo": "proninyaroslav/nesoid",
+   "builds": [
+    {
+     "package": "com.androidemu.nes",
+     "file": "-armeabi-v7a\\.apk$",
+     "abi": "armeabi-v7a",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-openbor",
+   "name": "OpenBOR",
+   "repo": "DCurrent/openbor",
+   "builds": [
+    {
+     "package": "org.openbor.engine",
+     "file": "Android.*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-ruffle",
+   "name": "Ruffle",
+   "repo": "ruffle-rs/ruffle-android",
+   "builds": [
+    {
+     "package": "rs.ruffle",
+     "file": "^app-arm64-v8a-release\\.apk$",
+     "abi": "arm64-v8a",
+     "certs": []
+    },
+    {
+     "package": "rs.ruffle",
+     "file": "^app-universal-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-seedlessds",
+   "name": "SeedlessDS",
+   "repo": "SapphireRhodonite/SeedlessDS",
+   "builds": [
+    {
+     "package": "com.seedlessds.app",
+     "file": "-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-skyemu",
+   "name": "SkyEmu",
+   "repo": "skylersaleh/SkyEmu",
+   "builds": [
+    {
+     "package": "com.sky.SkyEmu",
+     "file": "-Android\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-super3",
+   "name": "Super3",
+   "repo": "izzy2lost/Super3",
+   "builds": [
+    {
+     "package": "com.izzy2lost.super3",
+     "file": "^app-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "esde-watermelonds",
+   "name": "WatermelonDS",
+   "repo": "SapphireRhodonite/WatermelonDS",
+   "builds": [
+    {
+     "package": "me.magnum.melondualds",
+     "file": "^WatermelonDS-[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "flycast-app",
+   "name": "Flycast",
+   "repo": "flyinghead/flycast",
+   "builds": [
+    {
+     "package": "com.flycast.emulator",
+     "file": "^flycast-[^ ]*\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "lemuroid",
+   "name": "Lemuroid",
+   "repo": "Swordfish90/Lemuroid",
+   "builds": [
+    {
+     "package": "com.swordfish.lemuroid",
+     "file": "\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "mame4droid-2024",
+   "name": "MAME4droid",
+   "repo": "seleuco/MAME4droid-Current",
+   "builds": [
+    {
+     "package": "com.seleuco.mame4d2024",
+     "file": "-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "melonds-android",
+   "name": "melonDS",
+   "repo": "rafaelvcaetano/melonDS-android",
+   "builds": [
+    {
+     "package": "me.magnum.melonds",
+     "file": "^app-gitHub-prod-release\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "repo": "hrydgard/ppsspp",
+   "builds": [
+    {
+     "package": "org.ppsspp.ppsspp",
+     "file": "^ppsspp(-[0-9.]+)?\\.apk$",
+     "certs": []
+    }
+   ]
+  },
+  {
+   "id": "vita3k",
+   "name": "Vita3K",
+   "repo": "Vita3K/Vita3K",
+   "builds": [
+    {
+     "package": "org.vita3k.emulator",
+     "file": "^android-latest\\.apk$",
+     "certs": []
+    }
+   ]
+  }
+ ]
+}
