@@ -15,6 +15,7 @@
       "d7a5eab30902c9b2775af6fb4eac2d294a64634fb47dd1382bc3ac5bf669982e"
      ],
      "minSdk": 16,
+     "targetSdk": 28,
      "abis": [
       "arm64-v8a",
       "x86_64"
@@ -27,6 +28,7 @@
       "d7a5eab30902c9b2775af6fb4eac2d294a64634fb47dd1382bc3ac5bf669982e"
      ],
      "minSdk": 16,
+     "targetSdk": 28,
      "abis": [
       "armeabi-v7a",
       "x86"
@@ -48,6 +50,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 35,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -61,6 +64,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 33,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -74,6 +78,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 30,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -86,6 +91,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 26,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -104,6 +110,7 @@
       "5ba2563e0d13fae2aba067d1c230cd1c863a93005c10d648ce5b331792aa0af1"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a",
       "x86_64"
@@ -123,6 +130,7 @@
       "de1bd54dfc5a8b856c4e82486dfb0c9857427b8f918f2a35d029d5bf569af79c"
      ],
      "minSdk": 21,
+     "targetSdk": 34,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a"
@@ -143,6 +151,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 35,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -155,6 +164,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 33,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -167,6 +177,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -178,6 +189,7 @@
       "f942d6bbcf5c46971fc8ac02c53bb9f7c10ede226834412e8dac38f07c997ff5"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -196,6 +208,7 @@
       "410713f6a8b7cd3c8e7cedb6a35a7b7374872c56907d86e390907f9fd3c2275d"
      ],
      "minSdk": 28,
+     "targetSdk": 35,
      "abis": [
       "arm64-v8a",
       "x86_64"
@@ -215,6 +228,7 @@
       "a1d6e9aa7b3ff5ae3354f082b133b4d37b156be8aeaf704b0bfaaaee625761ee"
      ],
      "minSdk": 31,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -233,6 +247,7 @@
       "55d41ffc6b197c77958372301f529ca231ecd5b22bc83564de42087f4bcadb33"
      ],
      "minSdk": 30,
+     "targetSdk": 35,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -254,6 +269,7 @@
       "5ebda360d963001a31b3a062b6151f7d38345d8da49540e74895825ed0ca5e1a"
      ],
      "minSdk": 24,
+     "targetSdk": 29,
      "abis": [
       "arm64-v8a"
      ]
@@ -272,6 +288,7 @@
       "115afe5643a8e848d188f4dd21139d81883f84839558b6eed7896828e2f228aa"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -290,6 +307,7 @@
       "115afe5643a8e848d188f4dd21139d81883f84839558b6eed7896828e2f228aa"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -308,6 +326,7 @@
       "115afe5643a8e848d188f4dd21139d81883f84839558b6eed7896828e2f228aa"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -327,6 +346,7 @@
       "84f18931feba0334b66e5d1fc94a3f396a77f2b384c4a5da90ec76c59cb629de"
      ],
      "minSdk": 26,
+     "targetSdk": 28,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a"
@@ -346,6 +366,7 @@
       "4e156787540c3391c1143a5d98f83cb90dd331302fa6d726681bef3f4437585e"
      ],
      "minSdk": 19,
+     "targetSdk": 30,
      "abis": [
       "arm64-v8a"
      ]
@@ -357,6 +378,7 @@
       "4e156787540c3391c1143a5d98f83cb90dd331302fa6d726681bef3f4437585e"
      ],
      "minSdk": 19,
+     "targetSdk": 30,
      "abis": [
       "armeabi-v7a"
      ]
@@ -375,6 +397,7 @@
       "de1bd54dfc5a8b856c4e82486dfb0c9857427b8f918f2a35d029d5bf569af79c"
      ],
      "minSdk": 21,
+     "targetSdk": 36,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -396,6 +419,7 @@
       "197257390fd08c4166cd992494913f0da905387d541175a087dc17d0a86c304e"
      ],
      "minSdk": 14,
+     "targetSdk": 34,
      "abis": [
       "arm64-v8a"
      ]
@@ -407,6 +431,7 @@
       "197257390fd08c4166cd992494913f0da905387d541175a087dc17d0a86c304e"
      ],
      "minSdk": 14,
+     "targetSdk": 34,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -428,6 +453,7 @@
       "3932e11395fa6bc82b9bcd58662a5434badf4c7966d45843595a85e08c5bea8d"
      ],
      "minSdk": 16,
+     "targetSdk": 21,
      "abis": [
       "armeabi-v7a"
      ]
@@ -446,6 +472,7 @@
       "8f7c72fe81c34a26b2f1f47161af41a12af74786ebe1fef4514f8e4af703e6c6"
      ],
      "minSdk": 21,
+     "targetSdk": 35,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a"
@@ -466,6 +493,7 @@
       "294d74ce86d1f72038f9c4530dd2776b547f47272ca761805f996b088c626fc6"
      ],
      "minSdk": 26,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -477,6 +505,7 @@
       "294d74ce86d1f72038f9c4530dd2776b547f47272ca761805f996b088c626fc6"
      ],
      "minSdk": 26,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -498,6 +527,7 @@
       "a0305f51b38871df8b211f31d283732a2eaadfbe90edf20684488626ea938524"
      ],
      "minSdk": 21,
+     "targetSdk": 36,
      "abis": [
       "arm64-v8a"
      ]
@@ -516,6 +546,7 @@
       "15c1f0e5ecdf7893e9cb1a4a9a7d62b72f4e91eef7b302de6f9f8666ee17f0a2"
      ],
      "minSdk": 24,
+     "targetSdk": 33,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -537,6 +568,7 @@
       "d659662866ebaca354dd81bf9f784a051c4ec7824da0dfcd5691bb46c3c297d5"
      ],
      "minSdk": 26,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -555,6 +587,7 @@
       "a0305f51b38871df8b211f31d283732a2eaadfbe90edf20684488626ea938524"
      ],
      "minSdk": 24,
+     "targetSdk": 36,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -575,6 +608,7 @@
       "0774794c54c7e463004754e2caba432a2057d917e64c5e24460606a7471b1395"
      ],
      "minSdk": 21,
+     "targetSdk": 35,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -596,6 +630,7 @@
       "4fa1cb59ea4d8ca8555315eba215205f667975ba8985bbe736904f21bfebbeaf"
      ],
      "minSdk": 23,
+     "targetSdk": 35,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -617,6 +652,7 @@
       "218b28a42dba410d29adfd2233041032f521fbfb44b3d075dce406b135ab3077"
      ],
      "minSdk": 29,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a"
      ]
@@ -635,6 +671,7 @@
       "0493bb8749289f0304cc868489dd68b930c19ccc4dce2da876bfe6b9bdbabebc"
      ],
      "minSdk": 24,
+     "targetSdk": 36,
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
@@ -655,6 +692,7 @@
       "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
      ],
      "minSdk": 28,
+     "targetSdk": 37,
      "abis": [
       "arm64-v8a",
       "x86_64"
