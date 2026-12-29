@@ -25,9 +25,10 @@ const UA = "shelf-installer-pins";
 
 // ---------- where a build's file is ----------
 
-/** "github:owner/repo" releases/latest, or the release of one rolling tag; "retroarch" is the libretro build server */
+/** releases/latest; the release of one rolling "tag"; or the newest of any kind for a project that only makes test releases ("pre") */
 async function release(app, api) {
   const base = "https://api.github.com/repos/" + app.repo + "/releases/";
+  if (app.pre) return (await api(base.slice(0, -1) + "?per_page=1"))[0] || null;
   return api(app.tag ? base + "tags/" + encodeURIComponent(app.tag) : base + "latest");
 }
 
@@ -55,7 +56,9 @@ async function remote(fetchFn, url) {
     if (r.status !== 206) throw new Error("HTTP " + r.status + " (no ranges) " + url);
     return { buf: Buffer.from(await r.arrayBuffer()), size: Number(/\/(\d+)$/.exec(r.headers.get("content-range") || "")[1]) };
   };
-  const tail = await get("bytes=-65557");
+  // GitHub's file store has no "last N bytes" ranges, so ask for the size first
+  const { size } = await get("bytes=0-0");
+  const tail = Object.assign(await get("bytes=" + Math.max(0, size - 65557) + "-" + (size - 1)), { size });
   return {
     size: tail.size,
     read: async (from, to) => {

@@ -42,14 +42,14 @@
     },
     {
      "package": "com.armsx2",
-     "file": "^ARMSX2-[0-9][^-_ ]*-a11-armv8\\.2-sdk30\\.apk$",
+     "file": "^ARMSX2-[0-9][^-_ ]*-a11-armv8\\.2-sdk[0-9]+\\.apk$",
      "sdk": 30,
      "needs": "armv8.2",
      "certs": []
     },
     {
      "package": "com.armsx2",
-     "file": "^ARMSX2-[0-9][^-_ ]*-legacy-armv8\\.0-sdk26\\.apk$",
+     "file": "^ARMSX2-[0-9][^-_ ]*-legacy-armv8\\.0-sdk[0-9]+\\.apk$",
      "certs": []
     }
    ]
@@ -99,14 +99,14 @@
     },
     {
      "package": "com.armsx3",
-     "file": "^ARMSX3-[0-9][^-_ ]*-a11-armv8\\.2-sdk30\\.apk$",
+     "file": "^ARMSX3-[0-9][^-_ ]*-a11-armv8\\.2-sdk[0-9]+\\.apk$",
      "sdk": 30,
      "needs": "armv8.2",
      "certs": []
     },
     {
      "package": "com.armsx3",
-     "file": "^ARMSX3-[0-9][^-_ ]*-legacy-armv8\\.1-sdk30\\.apk$",
+     "file": "^ARMSX3-[0-9][^-_ ]*-legacy-armv8\\.1-sdk[0-9]+\\.apk$",
      "certs": []
     }
    ]
@@ -284,6 +284,7 @@
    "id": "esde-ruffle",
    "name": "Ruffle",
    "repo": "ruffle-rs/ruffle-android",
+   "pre": true,
    "builds": [
     {
      "package": "rs.ruffle",
@@ -329,7 +330,7 @@
    "builds": [
     {
      "package": "com.izzy2lost.super3",
-     "file": "^app-release\\.apk$",
+     "file": "^Super3-[0-9.]+-[0-9]+\\.apk$",
      "certs": []
     }
    ]
@@ -365,7 +366,7 @@
    "builds": [
     {
      "package": "com.swordfish.lemuroid",
-     "file": "\\.apk$",
+     "file": "^lemuroid-app-free-dynamic-release\\.apk$",
      "certs": []
     }
    ]
@@ -390,18 +391,6 @@
     {
      "package": "me.magnum.melonds",
      "file": "^app-gitHub-prod-release\\.apk$",
-     "certs": []
-    }
-   ]
-  },
-  {
-   "id": "ppsspp",
-   "name": "PPSSPP",
-   "repo": "hrydgard/ppsspp",
-   "builds": [
-    {
-     "package": "org.ppsspp.ppsspp",
-     "file": "^ppsspp(-[0-9.]+)?\\.apk$",
      "certs": []
     }
    ]
