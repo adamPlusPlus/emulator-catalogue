@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * The emulators Shelf can install itself (catalog/sources/installers.json): who signs each one, read from the APK its own
+ * The emulators Shelf can install itself (android/app/src/installer/assets/installers.json): who signs each one, read from the APK its own
  * developers publish. Shelf refuses to install an APK whose package name or signing key is not the one pinned here
  * (android/.../install/InstallPlan.kt), so a hijacked release or a look-alike repo can't get onto the device.
  *
@@ -8,9 +8,9 @@
  * ranges, a few hundred KB of an APK of any size) and compares.
  *
  *   node tools/build/pin-installers.js            check: exit 1 when a file is gone, or its package or key changed
- *   node tools/build/pin-installers.js --write    fill in empty "certs", sdk and abis. A key that CHANGED is never written:
+ *   node tools/build/pin-installers.js --write    fill in empty "certs", and minSdk, targetSdk, abis. A key that CHANGED is never written:
  *                                                 look at why first, then empty that build's "certs" by hand
- *   --file <path>   the list (default catalog/sources/installers.json, or ./installers.json beside scripts/ in the
+ *   --file <path>   the list (default the one above, or ./installers.json beside scripts/ in the
  *                   public catalogue repo, whose weekly workflow runs a copy of this file)
  *
  * GITHUB_TOKEN (optional) raises GitHub's limit from 60 to 5,000 calls an hour.
@@ -118,7 +118,7 @@ async function signers(src, cdAt) {
   return [...out].sort();
 }
 
-/** { package, versionCode, minSdk } from a compiled AndroidManifest.xml */
+/** { package, versionCode, minSdk, targetSdk } from a compiled AndroidManifest.xml */
 function manifest(b) {
   const sp = 8, count = b.readUInt32LE(sp + 8), utf8 = !!(b.readUInt32LE(sp + 16) & 256), base = sp + b.readUInt32LE(sp + 20);
   const text = (i) => {
@@ -130,7 +130,7 @@ function manifest(b) {
     if (n & 0x80) n = ((n & 0x7f) << 8) | b[p++];
     return b.toString("utf8", p, p + n);
   };
-  const out = { package: "", versionCode: 0, minSdk: 1 };
+  const out = { package: "", versionCode: 0, minSdk: 1, targetSdk: 0 };
   for (let p = sp + b.readUInt32LE(sp + 4); p + 8 <= b.length;) {
     const type = b.readUInt16LE(p), size = b.readUInt32LE(p + 4);
     if (size < 8) break;
@@ -141,11 +141,13 @@ function manifest(b) {
         if (tag === "manifest" && name === "package") out.package = text(b.readInt32LE(a + 8));
         if (tag === "manifest" && name === "versionCode") out.versionCode = num;
         if (tag === "uses-sdk" && name === "minSdkVersion") out.minSdk = num;
+        if (tag === "uses-sdk" && name === "targetSdkVersion") out.targetSdk = num;
       }
       if (tag === "uses-sdk") break;
     }
     p += size;
   }
+  out.targetSdk = out.targetSdk || out.minSdk; // Android's own rule when the app names none
   return out;
 }
 
@@ -168,6 +170,7 @@ function settle(build, found, write) {
   if (write) {
     if (!(build.certs || []).length) build.certs = found.certs;
     build.minSdk = found.minSdk;
+    build.targetSdk = found.targetSdk;
     build.abis = found.abis;
   }
   return "";
@@ -204,7 +207,7 @@ async function run(doc, opts) {
 if (require.main === module) {
   const at = process.argv.indexOf("--file");
   const beside = path.join(__dirname, "..", "installers.json");
-  const file = at > 0 ? path.resolve(process.argv[at + 1]) : fs.existsSync(beside) ? beside : path.join(__dirname, "..", "..", "catalog", "sources", "installers.json");
+  const file = at > 0 ? path.resolve(process.argv[at + 1]) : fs.existsSync(beside) ? beside : path.join(__dirname, "..", "..", "android", "app", "src", "installer", "assets", "installers.json");
   const doc = JSON.parse(fs.readFileSync(file, "utf8"));
   const write = process.argv.includes("--write");
   run(doc, { write, token: process.env.GITHUB_TOKEN }).then((rows) => {
