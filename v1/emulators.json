@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 24,
+ "version": 25,
  "updatedAt": "2026-12-29",
  "records": [
   {
@@ -93,8 +93,18 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.joeysretrohandhelds.com/guides/nethersx2-setup-guide/",
+    "steps": [
+     "Turn on App Settings › General › Enable Patch Codes.",
+     "Get the game's codes as a .pnach file: gamehacking.org offers that format for PS2 games.",
+     "Start the game, open the menu and choose Patch Codes › Add Patch › Import from File.",
+     "Pick the .pnach file. Codes in it are on until you clear them there."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "ares",
@@ -1335,8 +1345,18 @@
     "where": "armsx2",
     "mali": true
    },
-   "rev": 5,
-   "updatedAt": "2026-12-27"
+   "cheats": {
+    "how": "own",
+    "source": "https://github.com/ARMSX2/ARMSX2",
+    "steps": [
+     "Open ARMSX2, hold the game and open its settings, then the Patches tab.",
+     "Turn on Cheats (PNACH).",
+     "Choose Find patches & cheats for this game, and tick the ones you want.",
+     "Have a .pnach file already? Use Import .pnach there instead."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "azahar",
@@ -1503,8 +1523,18 @@
    "gpuDrivers": {
     "where": "azahar"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-15"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/azahar-emu/azahar",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "cemu",
@@ -1631,8 +1661,12 @@
    "esdeDesktop": [
     "CEMU"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/cemu-project/Cemu"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:81",
@@ -1685,12 +1719,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-24",
     "checked": "2026-12-25"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-25"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:amiarcadia",
@@ -1795,12 +1833,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-28",
     "checked": "2026-12-28"
    },
-   "rev": 7,
-   "updatedAt": "2026-12-28"
+   "rev": 8,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:azahar",
@@ -1905,12 +1947,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:bsnes",
@@ -1933,12 +1979,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-28",
     "checked": "2026-12-28"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-28"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:cap32",
@@ -2107,12 +2157,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-09-20",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:dolphin",
@@ -2291,11 +2345,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 14,
+   "rev": 15,
    "updatedAt": "2026-12-29"
   },
   {
@@ -2322,11 +2380,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 7,
+   "rev": 8,
    "updatedAt": "2026-12-29"
   },
   {
@@ -2357,11 +2419,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 9,
+   "rev": 10,
    "updatedAt": "2026-12-29"
   },
   {
@@ -2388,12 +2454,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-25",
     "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-25"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:freechaf",
@@ -2449,12 +2519,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-15",
     "checked": "2026-12-16"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-16"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:fuse",
@@ -2532,12 +2606,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-25",
     "checked": "2026-12-25"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-25"
+   "rev": 7,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:gearboy",
@@ -2564,12 +2642,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-28",
     "checked": "2026-12-28"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-28"
+   "rev": 13,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:gearcoleco",
@@ -2594,12 +2676,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-28",
     "checked": "2026-12-28"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-28"
+   "rev": 13,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -2629,12 +2715,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-25",
     "checked": "2026-12-26"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-26"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:gpsp",
@@ -2659,11 +2749,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 9,
+   "rev": 10,
    "updatedAt": "2026-12-29"
   },
   {
@@ -2717,12 +2811,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:hatari",
@@ -2839,12 +2937,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-11-06",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:lowresnx",
@@ -3042,12 +3144,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_ngp",
@@ -3071,12 +3177,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-06-14",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_pce",
@@ -3104,12 +3214,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-27",
     "checked": "2026-12-27"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-27"
+   "rev": 7,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_pce_fast",
@@ -3136,12 +3250,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-11-27",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_pcfx",
@@ -3166,12 +3284,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-09-04",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_psx",
@@ -3197,11 +3319,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 18,
+   "rev": 19,
    "updatedAt": "2026-12-29"
   },
   {
@@ -3228,11 +3354,15 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 18,
+   "rev": 19,
    "updatedAt": "2026-12-29"
   },
   {
@@ -3260,12 +3390,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-24",
     "checked": "2026-12-25"
    },
-   "rev": 7,
-   "updatedAt": "2026-12-25"
+   "rev": 8,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_supergrafx",
@@ -3293,12 +3427,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-10-06",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_vb",
@@ -3321,12 +3459,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-12-03",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mednafen_wswan",
@@ -3350,12 +3492,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-25",
     "checked": "2026-12-25"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-25"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:melonds",
@@ -3388,12 +3534,16 @@
      "melonds-android"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-24",
     "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-25"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:melondsds",
@@ -3419,12 +3569,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-18",
     "checked": "2026-12-19"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mesen",
@@ -3449,12 +3603,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-11-25",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mesen-s",
@@ -3479,12 +3637,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:mgba",
@@ -3511,12 +3673,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-08",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:minivmac",
@@ -3630,12 +3796,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-11-24",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:neocd",
@@ -3691,12 +3861,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-26",
     "checked": "2026-12-27"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-27"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:np2kai",
@@ -3820,11 +3994,15 @@
      "core:mupen64plus_next_gles3"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 11,
+   "rev": 12,
    "updatedAt": "2026-12-29"
   },
   {
@@ -3850,12 +4028,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-14",
     "checked": "2026-12-15"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:pd777",
@@ -3907,12 +4089,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-16",
     "checked": "2026-12-17"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:pokemini",
@@ -3993,11 +4179,15 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 17,
+   "rev": 18,
    "updatedAt": "2026-12-29"
   },
   {
@@ -4051,12 +4241,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-08-22",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:puae",
@@ -4237,12 +4431,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": false
+   },
    "freshness": {
     "pushedAt": "2026-07-22",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:sameduck",
@@ -4320,12 +4518,16 @@
    ],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:snes9x2010",
@@ -4355,11 +4557,15 @@
      "core:snes9x"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 8,
+   "rev": 9,
    "updatedAt": "2026-12-29"
   },
   {
@@ -4457,12 +4663,16 @@
      "core:pcsx_rearmed"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-27",
     "checked": "2026-12-27"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-27"
+   "rev": 9,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:tamalibretro",
@@ -4630,11 +4840,15 @@
      "core:mgba"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 7,
+   "rev": 8,
    "updatedAt": "2026-12-29"
   },
   {
@@ -4660,12 +4874,16 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-08-23",
     "checked": "2026-12-12"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "core:vecx",
@@ -4907,11 +5125,15 @@
    "bios": [],
    "sources": [],
    "open": true,
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 16,
+   "rev": 17,
    "updatedAt": "2026-12-29"
   },
   {
@@ -5003,12 +5225,16 @@
      "yabasanshiro"
     ]
    },
+   "cheats": {
+    "how": "shelf",
+    "codes": true
+   },
    "freshness": {
     "pushedAt": "2026-12-13",
     "checked": "2026-12-13"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-13"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "dolphin",
@@ -5267,8 +5493,12 @@
    "gpuDrivers": {
     "where": "dolphin"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "shelf",
+    "source": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/GeckoCodeConfig.cpp"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "dolphin-handheld",
@@ -5300,8 +5530,12 @@
    "obtainium": "",
    "open": false,
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "shelf",
+    "source": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/GeckoCodeConfig.cpp"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "drastic",
@@ -5353,8 +5587,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "own",
+    "source": "https://pokedsarchive.blogspot.com/2025/12/how-to-use-cheats-safely-on-nintendo-ds.html",
+    "steps": [
+     "Start the game and tap the menu icon.",
+     "Choose Cheats, and tick the ones you want in DraStic's own list.",
+     "For a code that isn't listed: copy it here, then add it there as a custom cheat."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "duckstation",
@@ -5520,8 +5763,18 @@
    "esdeDesktop": [
     "DUCKSTATION"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "own",
+    "source": "https://fantasyanime.com/emuhelp/duckstation-android",
+    "steps": [
+     "Start the game and tap the pause button.",
+     "Choose Patch Codes (DuckStation's name for cheats) and turn on Enable Codes.",
+     "Tick the ones you want in its list for the game, then close the menu.",
+     "If nothing changes, start the game again."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "eden",
@@ -5708,8 +5961,19 @@
     "where": "eden",
     "fetcher": true
    },
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "app",
+    "source": "https://evilperson1337.notion.site/Using-Cheats-with-Eden-2b057c2edaf6818fab66c276e2304bb4",
+    "steps": [
+     "Get the game's codes and its Build ID: Eden's log names it after you start the game once (build_id=…, the main line, first 16 characters).",
+     "Make a folder named after the cheat, with a folder named cheats in it.",
+     "In cheats, save the codes as a text file named after the Build ID, such as AEE6DCCC06D9C05B.txt.",
+     "In Eden, hold the game, then Add-ons › Install › Mods and cheats, and pick the cheat's folder.",
+     "Tick or untick it in Add-ons."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "eka2l1",
@@ -6054,8 +6318,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-aps3e",
@@ -6180,8 +6448,12 @@
    "gpuDrivers": {
     "where": "generic"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/aenu1/aps3e"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-armsx1",
@@ -6703,8 +6975,18 @@
    "esdeDesktop": [
     "AZAHARPLUS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/AzaharPlus/AzaharPlus",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-bachatas4",
@@ -6868,8 +7150,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-cemu",
@@ -6947,8 +7233,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/cemu-project/Cemu"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-citra",
@@ -7067,8 +7357,17 @@
    "esdeDesktop": [
     "CITRA"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-citra-canary",
@@ -7117,8 +7416,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-citra-mmj",
@@ -7410,8 +7718,16 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "In the emulator, hold the game and choose Edit Cheats.",
+     "Add a new Gecko or AR code and paste it.",
+     "Tick it, and turn on Enable Cheats in the emulator's settings."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-dolphin-mmjr2",
@@ -7469,8 +7785,16 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "In the emulator, hold the game and choose Edit Cheats.",
+     "Add a new Gecko or AR code and paste it.",
+     "Tick it, and turn on Enable Cheats in the emulator's settings."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-droidarcadia",
@@ -7703,8 +8027,19 @@
     "where": "eden",
     "fetcher": true
    },
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://evilperson1337.notion.site/Using-Cheats-with-Eden-2b057c2edaf6818fab66c276e2304bb4",
+    "steps": [
+     "Get the game's codes and its Build ID: Eden's log names it after you start the game once (build_id=…, the main line, first 16 characters).",
+     "Make a folder named after the cheat, with a folder named cheats in it.",
+     "In cheats, save the codes as a text file named after the Build ID, such as AEE6DCCC06D9C05B.txt.",
+     "In Eden, hold the game, then Add-ons › Install › Mods and cheats, and pick the cheat's folder.",
+     "Tick or untick it in Add-ons."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-emucorec",
@@ -8600,8 +8935,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "steps": [
+     "Start the game and open the app's menu.",
+     "Choose System Actions › Cheats › Add/Edit, and add the code.",
+     "Tick the cheat in Cheats to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-gbc-emu",
@@ -8691,8 +9035,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "steps": [
+     "Start the game and open the app's menu.",
+     "Choose System Actions › Cheats › Add/Edit, and add the code.",
+     "Tick the cheat in Cheats to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-hakux",
@@ -9436,13 +9789,22 @@
    "esdeDesktop": [
     "LIME3DS"
    ],
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
    "latest": {
     "version": "Azahar 2127.1.1",
     "tag": "2127.1.1",
     "date": "2026-12-14"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-15"
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-linkboy",
@@ -9599,8 +9961,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-mandarine",
@@ -9915,8 +10281,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "steps": [
+     "Start the game and open the app's menu.",
+     "Choose System Actions › Cheats › Add/Edit, and add the code.",
+     "Tick the cheat in Cheats to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-melonds-nightly",
@@ -9992,8 +10367,19 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "file",
+    "format": "melonds",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android/wiki/Cheats",
+    "steps": [
+     "Tap Save this game's cheat file. It goes to Downloads.",
+     "In melonDS: Settings › Cheats, turn on Enable cheats.",
+     "Import cheats, and pick that file. This replaces any cheats you imported before.",
+     "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-msx-emu",
@@ -10101,8 +10487,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-mupen64plus-ae",
@@ -10182,8 +10572,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "own",
+    "source": "https://github.com/mupen64plus-ae/mupen64plus-ae",
+    "steps": [
+     "Hold the game in Mupen64Plus and turn on Enable cheats. Its own list for the game appears.",
+     "Tick the cheats you want there.",
+     "For a code that isn't listed: copy it here, then use Manage cheat codes to add it."
+    ]
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-my-boy",
@@ -10250,8 +10649,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu at the top and choose Cheats.",
+     "Tap +, give the cheat a name and paste the code. Leave the type on auto-detect.",
+     "Save it from the ⋮ menu, then tick its box."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-my-oldboy",
@@ -10415,8 +10823,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-nes-emu",
@@ -10512,8 +10924,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "steps": [
+     "Start the game and open the app's menu.",
+     "Choose System Actions › Cheats › Add/Edit, and add the code.",
+     "Tick the cheat in Cheats to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-nesoid",
@@ -10677,8 +11098,18 @@
     "where": "builtin",
     "builtIn": true
    },
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.joeysretrohandhelds.com/guides/nethersx2-setup-guide/",
+    "steps": [
+     "Turn on App Settings › General › Enable Patch Codes.",
+     "Get the game's codes as a .pnach file: gamehacking.org offers that format for PS2 games.",
+     "Start the game, open the menu and choose Patch Codes › Add Patch › Import from File.",
+     "Pick the .pnach file. Codes in it are on until you clear them there."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-nethersx2-turnip-classic",
@@ -10758,8 +11189,18 @@
     "where": "builtin",
     "builtIn": true
    },
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.joeysretrohandhelds.com/guides/nethersx2-setup-guide/",
+    "steps": [
+     "Turn on App Settings › General › Enable Patch Codes.",
+     "Get the game's codes as a .pnach file: gamehacking.org offers that format for PS2 games.",
+     "Start the game, open the menu and choose Patch Codes › Add Patch › Import from File.",
+     "Pick the .pnach file. Codes in it are on until you clear them there."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-ngp-emu",
@@ -10849,8 +11290,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-noods",
@@ -10991,8 +11436,12 @@
    "esdeDesktop": [
     "NOODS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Hydr8gon/NooDS"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-openbor",
@@ -11229,8 +11678,12 @@
    "esdeDesktop": [
     "PANDA3DS"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/wheremyfoodat/Panda3DS"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-pce-emu",
@@ -11339,8 +11792,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-pico-8",
@@ -11638,8 +12095,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Pick the code's type, paste it and give it a name. Tick the master code box only for a master code.",
+     "Tap Add/Update Cheat, then tick its box."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-pizza-boy-gbc",
@@ -12107,8 +12573,12 @@
    "esdeDesktop": [
     "PLAY!"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/jpd002/Play-"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-real3doplayer",
@@ -12420,8 +12890,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-seedlessds",
@@ -12873,8 +13347,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+    "steps": [
+     "Start the game and open the app's menu.",
+     "Choose System Actions › Cheats › Add/Edit, and add the code.",
+     "Tick the cheat in Cheats to turn it on."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-speccy",
@@ -13227,8 +13710,12 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Rakashazi/emu-ex-plus-alpha"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-swf-player",
@@ -13613,8 +14100,19 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-16"
+   "cheats": {
+    "how": "file",
+    "format": "melonds",
+    "source": "https://github.com/SapphireRhodonite/WatermelonDS",
+    "steps": [
+     "Tap Save this game's cheat file. It goes to Downloads.",
+     "In melonDS: Settings › Cheats, turn on Enable cheats.",
+     "Import cheats, and pick that file. This replaces any cheats you imported before.",
+     "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "esde-winlator-cmod",
@@ -15193,8 +15691,19 @@
    "esdeDesktop": [
     "FLYCAST"
    ],
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "file",
+    "format": "cht",
+    "source": "https://github.com/flyinghead/flycast/blob/master/core/cheats.cpp",
+    "steps": [
+     "Tap Save this game's cheat file. It goes to Downloads.",
+     "Start the game, open Flycast's menu and choose Cheats.",
+     "Choose Load and pick that file. Flycast remembers it for this game.",
+     "Tick the cheats you want."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "joey64",
@@ -15230,13 +15739,13 @@
    "obtainium": "obtainium://add/https://github.com/JoeysRetroHandhelds/Joey64",
    "open": true,
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-29",
    "latest": {
     "version": "Joey64 0.3.0",
     "tag": "v0.3.0",
     "date": "2026-12-29"
-   }
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "lemuroid",
@@ -15306,8 +15815,12 @@
    },
    "license": "GPL-3.0",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "none",
+    "source": "https://github.com/Swordfish90/Lemuroid"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "love-android",
@@ -15343,13 +15856,13 @@
    "obtainium": "obtainium://add/https://github.com/love2d/love-android",
    "open": true,
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-22",
    "latest": {
     "version": "LÖVE 11.5 Hotfix 1 [Mysterious Mysteries]",
     "tag": "11.5a",
     "date": "2023-12-29"
-   }
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-22"
   },
   {
    "id": "mame-desktop",
@@ -18074,8 +18587,19 @@
    "esdeDesktop": [
     "MELONDS"
    ],
-   "rev": 5,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "file",
+    "format": "melonds",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android/wiki/Cheats",
+    "steps": [
+     "Tap Save this game's cheat file. It goes to Downloads.",
+     "In melonDS: Settings › Cheats, turn on Enable cheats.",
+     "Import cheats, and pick that file. This replaces any cheats you imported before.",
+     "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
+    ]
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mupen64plus-fz",
@@ -18186,8 +18710,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "own",
+    "source": "https://github.com/mupen64plus-ae/mupen64plus-ae",
+    "steps": [
+     "Hold the game in Mupen64Plus and turn on Enable cheats. Its own list for the game appears.",
+     "Tick the cheats you want there.",
+     "For a code that isn't listed: copy it here, then use Manage cheat codes to add it."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "pc-3dsen",
@@ -29496,8 +30029,12 @@
     "where": "ppsspp",
     "note": "ppsspp"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-23"
+   "cheats": {
+    "how": "shelf",
+    "source": "https://github.com/hrydgard/ppsspp/blob/master/Core/CwCheat.cpp"
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "r-86box",
@@ -32191,8 +32728,17 @@
    "license": "proprietary (closed source)",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Tap +, enter a name, the type and the code, then OK.",
+     "Tick the cheat's box and go back to the game."
+    ]
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "r-johngbac",
@@ -36598,8 +37144,18 @@
    "gpuDrivers": {
     "where": "vita3k"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "app",
+    "source": "https://github.com/Vita3K/Vita3K/blob/master/vita3k/cheat/README.md",
+    "steps": [
+     "Get the game's VitaCheat file. It is named after the game's title ID, such as PCSA00147.psv.",
+     "In that file, change _V0 to _V1 in front of each cheat you want on.",
+     "Put it in the cheats folder inside Vita3K's data folder.",
+     "Start the game: the cheats begin a second or two in."
+    ]
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "winlator",

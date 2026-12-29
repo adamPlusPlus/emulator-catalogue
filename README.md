@@ -23,6 +23,10 @@ last changed). A [daily workflow](.github/workflows/refresh-latest.yml) (`script
 `latest` from each app's GitHub releases and `freshness` from each core's repository, and re-signs `index.json`; the
 Shelf generator never moves a record back to an older release.
 
+`cheats` says how an emulator takes cheats: `how` is `shelf` (Shelf hands them over at launch), `file` (it opens a cheat
+file, in `format`), `app` (it has a cheat editor), `own` (it keeps its own list) or `none`; `steps` are what the user does,
+and for a core `codes` is false when it ignores cheat codes. No `cheats` means it isn't known.
+
 Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
 
