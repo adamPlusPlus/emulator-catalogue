@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 25,
- "updatedAt": "2026-12-29",
+ "version": 26,
+ "updatedAt": "2026-12-30",
  "records": [
   {
    "id": "aethersx2",
@@ -1774,11 +1774,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-29"
+   "rev": 10,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:ardens",
@@ -1888,11 +1888,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-29"
+   "rev": 10,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:bk",
@@ -2198,11 +2198,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-28",
-    "checked": "2026-12-28"
+    "pushedAt": "2026-12-29",
+    "checked": "2026-12-30"
    },
-   "rev": 14,
-   "updatedAt": "2026-12-28"
+   "rev": 15,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:dosbox_pure",
@@ -2283,11 +2283,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-11-15",
-    "checked": "2026-12-12"
+    "pushedAt": "2026-12-29",
+    "checked": "2026-12-30"
    },
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "rev": 3,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:fake08",
@@ -2385,11 +2385,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-29"
+   "rev": 9,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:flycast",
@@ -2647,11 +2647,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-28",
-    "checked": "2026-12-28"
+    "pushedAt": "2026-12-29",
+    "checked": "2026-12-30"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-29"
+   "rev": 14,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:gearcoleco",
@@ -3084,11 +3084,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-28",
-    "checked": "2026-12-28"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-28"
+   "rev": 13,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:mamearcade",
@@ -3324,11 +3324,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 19,
-   "updatedAt": "2026-12-29"
+   "rev": 20,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3359,11 +3359,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 19,
-   "updatedAt": "2026-12-29"
+   "rev": 20,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3999,11 +3999,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 12,
-   "updatedAt": "2026-12-29"
+   "rev": 13,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -4184,11 +4184,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 18,
-   "updatedAt": "2026-12-29"
+   "rev": 19,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:prboom",
@@ -4212,11 +4212,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-29"
+   "rev": 10,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:prosystem",
@@ -4562,11 +4562,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-29"
+   "rev": 10,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:stella",
@@ -4590,11 +4590,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 17,
-   "updatedAt": "2026-12-29"
+   "rev": 18,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:stella2014",
@@ -4778,11 +4778,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 9,
-   "updatedAt": "2026-12-29"
+   "rev": 10,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:uzem",
@@ -5130,11 +5130,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-30"
    },
-   "rev": 17,
-   "updatedAt": "2026-12-29"
+   "rev": 18,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "core:wasm4",
@@ -8183,9 +8183,9 @@
     "EMUCOREV"
    ],
    "latest": {
-    "version": "v0.3.5",
-    "tag": "v0.3.5",
-    "date": "2026-12-27"
+    "version": "v0.3.7",
+    "tag": "v0.3.7",
+    "date": "2026-12-30"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -8204,8 +8204,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 5,
-   "updatedAt": "2026-12-27"
+   "rev": 6,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "esde-emucorex",
@@ -30362,9 +30362,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.15.0",
-    "tag": "v3.15.0",
-    "date": "2026-12-29"
+    "version": "v3.16.0",
+    "tag": "v3.16.0",
+    "date": "2026-12-30"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -30373,8 +30373,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 10,
-   "updatedAt": "2026-12-29"
+   "rev": 11,
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "r-armflash",
