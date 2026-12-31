@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 27,
+ "version": 28,
  "updatedAt": "2026-12-31",
  "records": [
   {
@@ -103,8 +103,44 @@
      "Pick the .pnach file. Codes in it are on until you clear them there."
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "files": [
+     {
+      "path": "inis/PCSX2.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "gamesettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "inputprofiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "private",
+      "how": "It keeps its folder in Android/data. Change its settings in the app itself."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "ares",
@@ -1200,8 +1236,43 @@
    "esdeDesktop": [
     "ARES"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/ares-emulator/ares"
+    ],
+    "files": [
+     {
+      "path": "settings.bml",
+      "format": "bml",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%",
+       "%LOCALAPPDATA%\\ares"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.local/share/ares"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "single",
+     "linux": "single"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "armsx2",
@@ -1355,8 +1426,49 @@
      "Have a .pnach file already? Use Import .pnach there instead."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/ARMSX2/ARMSX2"
+    ],
+    "files": [
+     {
+      "path": "PCSX2-Android.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "gamesettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "inputprofiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "folder",
+      "key": "ARMSX2",
+      "how": "Pick the folder you chose for ARMSX2's data when you set it up."
+     }
+    },
+    "hotkeys": {
+     "android": "single"
+    },
+    "shelf": {},
+    "note": "The button mapping in use and the hotkeys are in the app's own storage, where no other app can write.",
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "azahar",
@@ -1533,8 +1645,83 @@
      "Tick the cheat in the list to turn it on."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/azahar-emu/azahar"
+    ],
+    "files": [
+     {
+      "path": "config/qt-config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     },
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Azahar",
+       "%EXE%\\user"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/azahar-emu",
+       "~/.var/app/org.azahar_emu.Azahar/config/azahar-emu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "CITRA",
+      "how": "Pick the folder you chose as Azahar's user folder when you set it up."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "hold"
+    },
+    "from": {
+     "android": {
+      "hotkeys": "2127.0"
+     }
+    },
+    "shelf": {
+     "android": [
+      "hotkeys"
+     ]
+    },
+    "note": "Its PC version has controller shortcuts too; how it writes them down was not read.",
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "cemu",
@@ -1665,8 +1852,72 @@
     "how": "none",
     "source": "https://github.com/cemu-project/Cemu"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/cemu-project/Cemu",
+     "https://github.com/SSimco/Cemu"
+    ],
+    "files": [
+     {
+      "path": "settings.xml",
+      "format": "xml",
+      "holds": [
+       "settings",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "controllerProfiles/*.xml",
+      "format": "xml",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "network_services.xml",
+      "format": "xml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "gameProfiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Cemu",
+       "%EXE%\\portable",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/Cemu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "CEMU",
+      "how": "In the folder picker, open the side menu and choose Cemu."
+     }
+    },
+    "hotkeys": {
+     "windows": "hold",
+     "linux": "hold",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "note": "settings.xml, <Hotkeys>: one hold button for all (modifiers), and a button each for full screen, screenshot, fast-forward and exit.",
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:81",
@@ -1721,14 +1972,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-12-24",
     "checked": "2026-12-25"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:amiarcadia",
@@ -2421,14 +2673,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-12-29",
     "checked": "2026-12-29"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-29"
+   "rev": 11,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:fmsx",
@@ -2813,14 +3066,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:hatari",
@@ -3146,14 +3400,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-04-20",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_ngp",
@@ -3179,14 +3434,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-06-14",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_pce",
@@ -3286,14 +3542,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-09-04",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_psx",
@@ -3461,14 +3718,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-12-03",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_wswan",
@@ -3536,14 +3794,15 @@
    },
    "cheats": {
     "how": "shelf",
-    "codes": true
+    "codes": false,
+    "ram": "some"
    },
    "freshness": {
     "pushedAt": "2026-12-24",
     "checked": "2026-12-25"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:melondsds",
@@ -4243,14 +4502,15 @@
    "open": true,
    "cheats": {
     "how": "shelf",
-    "codes": false
+    "codes": false,
+    "ram": true
    },
    "freshness": {
     "pushedAt": "2026-08-22",
     "checked": "2026-12-12"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:puae",
@@ -5497,8 +5757,114 @@
     "how": "shelf",
     "source": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/GeckoCodeConfig.cpp"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/dolphin-emu/dolphin"
+    ],
+    "files": [
+     {
+      "path": "Config/Dolphin.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "Config/GFX.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "Config/Hotkeys.ini",
+      "format": "ini",
+      "holds": [
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "Config/GCPadNew.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/WiimoteNew.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/Profiles/GCPad/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/Profiles/Wiimote/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "GameSettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Dolphin Emulator",
+       "%APPDATA%\\Dolphin Emulator",
+       "%EXE%\\User"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/dolphin-emu",
+       "~/.local/share/dolphin-emu",
+       "~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "DOLPHIN",
+      "how": "In the folder picker, open the side menu and choose Dolphin."
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos",
+     "android": "combos"
+    },
+    "from": {
+     "android": {
+      "hotkeys": "2612"
+     }
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "android": [
+      "games",
+      "controls",
+      "hotkeys"
+     ]
+    },
+    "note": "On Android it has no hotkey for leaving a game, pausing or rewinding.",
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "dolphin-handheld",
@@ -5534,8 +5900,89 @@
     "how": "shelf",
     "source": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/GeckoCodeConfig.cpp"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/dolphin-emu/dolphin"
+    ],
+    "files": [
+     {
+      "path": "Config/Dolphin.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "Config/GFX.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "Config/Hotkeys.ini",
+      "format": "ini",
+      "holds": [
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "Config/GCPadNew.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/WiimoteNew.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/Profiles/GCPad/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Config/Profiles/Wiimote/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "GameSettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "folder",
+      "key": "DOLPHIN",
+      "how": "In the folder picker, open the side menu and choose Dolphin."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {
+     "android": [
+      "games",
+      "controls",
+      "hotkeys"
+     ]
+    },
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "drastic",
@@ -5596,8 +6043,22 @@
      "For a code that isn't listed: copy it here, then add it there as a custom cheat."
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "files": [],
+    "where": {
+     "android": {
+      "access": "unknown"
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "note": "Its source code isn't public, so where it keeps its settings is not known.",
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "duckstation",
@@ -5773,8 +6234,71 @@
      "If nothing changes, start the game again."
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/stenzek/duckstation"
+    ],
+    "files": [
+     {
+      "path": "settings.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "gamesettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "inputprofiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\DuckStation",
+       "%LOCALAPPDATA%\\DuckStation",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.local/share/duckstation",
+       "~/.var/app/org.duckstation.DuckStation/config/duckstation"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "It keeps its folder in Android/data. Change its settings in DuckStation itself."
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos",
+     "android": "unknown"
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "linux": [
+      "hotkeys"
+     ]
+    },
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "eden",
@@ -5972,8 +6496,90 @@
      "Tick or untick it in Add-ons."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://git.eden-emu.dev/eden-emu/eden"
+    ],
+    "files": [
+     {
+      "path": "config/qt-config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     },
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "config/input/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\eden",
+       "%EXE%\\user"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/eden"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "YUZU",
+      "how": "In the folder picker, open the side menu and choose Eden."
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos",
+     "android": "none"
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "linux": [
+      "hotkeys"
+     ]
+    },
+    "note": "One combination for each action. It has none for save states: Eden has no save states.",
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "eka2l1",
@@ -6985,8 +7591,70 @@
      "Tick the cheat in the list to turn it on."
     ]
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "files": [
+     {
+      "path": "config/qt-config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     },
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Azahar",
+       "%EXE%\\user"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/azahar-emu",
+       "~/.var/app/org.azahar_emu.Azahar/config/azahar-emu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "CITRA",
+      "how": "Pick the folder you chose as Azahar's user folder when you set it up."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-bachatas4",
@@ -7237,8 +7905,58 @@
     "how": "none",
     "source": "https://github.com/cemu-project/Cemu"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/cemu-project/Cemu",
+     "https://github.com/SSimco/Cemu"
+    ],
+    "files": [
+     {
+      "path": "settings.xml",
+      "format": "xml",
+      "holds": [
+       "settings",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "controllerProfiles/*.xml",
+      "format": "xml",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "network_services.xml",
+      "format": "xml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "gameProfiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "folder",
+      "key": "CEMU",
+      "how": "In the folder picker, open the side menu and choose Cemu."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "note": "settings.xml, <Hotkeys>: one hold button for all (modifiers), and a button each for full screen, screenshot, fast-forward and exit.",
+    "checked": "2026-12-31"
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-citra",
@@ -7366,8 +8084,69 @@
      "Tick the cheat in the list to turn it on."
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "files": [
+     {
+      "path": "config/qt-config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     },
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Citra",
+       "%APPDATA%\\Lime3DS",
+       "%EXE%\\user"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/citra-emu",
+       "~/.config/lime3ds-emu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "CITRA",
+      "how": "Pick the folder you chose as its user folder when you set it up."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-citra-canary",
@@ -7513,8 +8292,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-colem",
@@ -7661,8 +8449,18 @@
    "esdeDesktop": [
     "COLEM"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://fms.komkon.org/EmuAndroid",
+    "steps": [
+     "Once: download ColEm-Cheats.zip from the app's page, and open it in ColEm's file selector.",
+     "Start the game, open the menu and choose Cheats.",
+     "Pick a cheat from its list, or add the code you copied here.",
+     "Turn cheats on with Cheats On/Off in the same menu."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-dolphin-mmjr",
@@ -8038,8 +8836,46 @@
      "Tick or untick it in Add-ons."
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://git.eden-emu.dev/eden-emu/eden"
+    ],
+    "files": [
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "folder",
+      "key": "YUZU",
+      "how": "In the folder picker, open the side menu and choose Eden."
+     }
+    },
+    "hotkeys": {
+     "android": "none"
+    },
+    "shelf": {},
+    "note": "One combination for each action. It has none for save states: Eden has no save states.",
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-emucorec",
@@ -8367,8 +9203,17 @@
      "url": "https://www.epsxe.com/download.php"
     }
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "own",
+    "source": "https://www.epsxe.com/android/gameplay.html",
+    "steps": [
+     "Start the game, open the menu and choose Cheat codes.",
+     "Choose Download to get its list for the game, and tick the ones you want.",
+     "For your own codes: put them in epsxe/cheats, in a text file named after the disc, such as SLUS_005.94.txt, with #name above each code."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-fmsx",
@@ -8474,8 +9319,18 @@
      "url": "https://fms.komkon.org/fMSX/"
     }
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://fms.komkon.org/EmuAndroid",
+    "steps": [
+     "Once: download fMSX-Cheats.zip from the app's page, and open it in fMSX's file selector.",
+     "Start the game, open the menu and choose Cheats.",
+     "Pick a cheat from its list, or add the code you copied here.",
+     "Turn cheats on with Cheats On/Off in the same menu."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-fpse",
@@ -9297,8 +10152,17 @@
    "downloads": [],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://fms.komkon.org/EmuAndroid",
+    "steps": [
+     "Start the game and open the menu.",
+     "Choose Cheats, then Edit Cheat Codes for your own code, or Cheatopedia for its built-in list.",
+     "Turn cheats on with Cheats On/Off in the same menu."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-infinity",
@@ -9798,13 +10662,74 @@
      "Tick the cheat in the list to turn it on."
     ]
    },
+   "config": {
+    "files": [
+     {
+      "path": "config/qt-config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     },
+     {
+      "path": "config/config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ],
+      "os": [
+       "android"
+      ]
+     },
+     {
+      "path": "config/custom/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Citra",
+       "%APPDATA%\\Lime3DS",
+       "%EXE%\\user"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/citra-emu",
+       "~/.config/lime3ds-emu"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "CITRA",
+      "how": "Pick the folder you chose as its user folder when you set it up."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
    "latest": {
     "version": "Azahar 2127.1.1",
     "tag": "2127.1.1",
     "date": "2026-12-14"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-linkboy",
@@ -10061,8 +10986,17 @@
    "esdeDesktop": [
     "MANDARINE"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-mastergear",
@@ -10153,8 +11087,18 @@
    "downloads": [],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://fms.komkon.org/EmuAndroid",
+    "steps": [
+     "Once: download MasterGear-Cheats.zip from the app's page, and open it in MasterGear's file selector.",
+     "Start the game, open the menu and choose Cheats.",
+     "Pick a cheat from its list, or add the code you copied here.",
+     "Turn cheats on with Cheats On/Off in the same menu."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-md-emu",
@@ -10378,8 +11322,25 @@
      "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
     ]
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/rafaelvcaetano/melonDS-android"
+    ],
+    "files": [],
+    "where": {
+     "android": {
+      "access": "private",
+      "how": "Its settings are in the app's own storage. It can save them to a backup file and read one back."
+     }
+    },
+    "hotkeys": {
+     "android": "single"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-msx-emu",
@@ -10727,8 +11688,17 @@
    "downloads": [],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu at the top and choose Cheats.",
+     "Tap +, give the cheat a name and paste the code. Leave the type on auto-detect.",
+     "Save it from the ⋮ menu, then tick its box."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-neo-emu",
@@ -11441,8 +12411,25 @@
     "how": "none",
     "source": "https://github.com/Hydr8gon/NooDS"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/Hydr8gon/NooDS"
+    ],
+    "files": [],
+    "where": {
+     "android": {
+      "access": "private",
+      "how": "It keeps noods.ini in Android/data. Change its settings in the app itself."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-openbor",
@@ -11683,8 +12670,41 @@
     "how": "none",
     "source": "https://github.com/wheremyfoodat/Panda3DS"
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/wheremyfoodat/Panda3DS"
+    ],
+    "files": [
+     {
+      "path": "config.toml",
+      "format": "toml",
+      "holds": [
+       "settings"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%",
+       "%APPDATA%\\Alber"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "PANDA3DS",
+      "how": "In the folder picker, open the side menu and choose Panda3DS."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-pce-emu",
@@ -12199,8 +13219,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Pick the code's type, paste it and give it a name.",
+     "Tap Add/Update Cheat, then tick its box."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-pizza-boy-sc",
@@ -12338,8 +13367,17 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Pick the code's type, paste it and give it a name.",
+     "Tap Add/Update Cheat, then tick its box."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-play",
@@ -12578,8 +13616,53 @@
     "how": "none",
     "source": "https://github.com/jpd002/Play-"
    },
-   "rev": 4,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/jpd002/Play-"
+    ],
+    "files": [
+     {
+      "path": "config.xml",
+      "format": "xml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "inputprofiles/*.xml",
+      "format": "xml",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Play Data Files",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.local/share/Play Data Files"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "Its settings are in the app's own storage."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-real3doplayer",
@@ -13179,8 +14262,25 @@
    "esdeDesktop": [
     "SKYEMU"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/skylersaleh/SkyEmu"
+    ],
+    "files": [],
+    "where": {
+     "android": {
+      "access": "private",
+      "how": "Its settings are in the app's own storage."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-skyline",
@@ -13453,8 +14553,18 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "cheats": {
+    "how": "app",
+    "source": "https://fms.komkon.org/EmuAndroid",
+    "steps": [
+     "Once: download Speccy-Cheats.zip from the app's page, and open it in Speccy's file selector.",
+     "Start the game, open the menu and choose Cheats.",
+     "Pick a cheat from its list, or add the code you copied here.",
+     "Turn cheats on with Cheats On/Off in the same menu."
+    ]
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-starboard",
@@ -14112,8 +15222,22 @@
      "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "files": [],
+    "where": {
+     "android": {
+      "access": "private",
+      "how": "Its settings are in the app's own storage. It can save them to a backup file and read one back."
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-winlator-cmod",
@@ -15703,8 +16827,66 @@
      "Tick the cheats you want."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/flyinghead/flycast"
+    ],
+    "files": [
+     {
+      "path": "emu.cfg",
+      "format": "cfg",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "mappings/*.cfg",
+      "format": "cfg",
+      "holds": [
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%",
+       "%APPDATA%\\flycast"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/flycast",
+       "~/.var/app/org.flycast.Flycast/config/flycast"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "In Flycast: Settings › General › Home Folder › Export, change the files, then Import."
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos",
+     "android": "combos"
+    },
+    "from": {
+     "windows": {
+      "hotkeys": "2.6"
+     },
+     "linux": {
+      "hotkeys": "2.6"
+     },
+     "android": {
+      "hotkeys": "2.6"
+     }
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "joey64",
@@ -17705,8 +18887,66 @@
    "esdeDesktop": [
     "MAME"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "files": [
+     {
+      "path": "mame.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "ui.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "ini/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "cfg/*.cfg",
+      "format": "xml",
+      "holds": [
+       "controls",
+       "games"
+      ]
+     },
+     {
+      "path": "ctrlr/*.cfg",
+      "format": "xml",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.mame"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mame4droid",
@@ -18599,8 +19839,55 @@
      "Start the game, open melonDS's menu, choose Cheats and tick the ones you want."
     ]
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/rafaelvcaetano/melonDS-android",
+     "https://github.com/melonDS-emu/melonDS"
+    ],
+    "files": [
+     {
+      "path": "melonDS.toml",
+      "format": "toml",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ],
+      "os": [
+       "windows",
+       "linux"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\melonDS",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/melonDS",
+       "~/.var/app/net.kuribo64.melonDS/config/melonDS"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "Its settings are in the app's own storage. It can save them to a backup file and read one back."
+     }
+    },
+    "hotkeys": {
+     "windows": "single",
+     "linux": "single",
+     "android": "single"
+    },
+    "shelf": {},
+    "note": "One button each, no combinations: a hotkey takes a button away from the game.",
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mupen64plus-fz",
@@ -18720,8 +20007,47 @@
      "For a code that isn't listed: copy it here, then use Manage cheat codes to add it."
     ]
    },
-   "rev": 3,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/fzurita/mupen64plus-ae"
+    ],
+    "files": [
+     {
+      "path": "Profiles/controller.cfg",
+      "format": "cfg",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Profiles/touchscreen.cfg",
+      "format": "cfg",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "Profiles/emulation.cfg",
+      "format": "cfg",
+      "holds": [
+       "settings"
+      ]
+     }
+    ],
+    "where": {
+     "android": {
+      "access": "unknown"
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "note": "It can be told to use another folder; whether other apps can write there was not tried.",
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-3dsen",
@@ -20927,8 +22253,48 @@
    "esdeDesktop": [
     "DOSBOX-STAGING"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/dosbox-staging/dosbox-staging"
+    ],
+    "files": [
+     {
+      "path": "dosbox-staging.conf",
+      "format": "conf",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "mapperfiles/*.map",
+      "format": "conf",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%LOCALAPPDATA%\\DOSBox",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/dosbox"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-dosbox-x",
@@ -25196,8 +26562,44 @@
    "esdeDesktop": [
     "MESEN"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/SourMesen/Mesen2"
+    ],
+    "files": [
+     {
+      "path": "settings.json",
+      "format": "json",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Mesen2",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/Mesen2"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos"
+    },
+    "shelf": {},
+    "note": "Up to three buttons each, two sets for every action. Buttons are numbers in the file, not names.",
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-mfme",
@@ -25455,8 +26857,52 @@
    "esdeDesktop": [
     "MGBA"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/mgba-emu/mgba"
+    ],
+    "files": [
+     {
+      "path": "config.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls"
+      ]
+     },
+     {
+      "path": "qt.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\mGBA",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/mgba",
+       "~/.var/app/io.mgba.mGBA/config/mgba"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "single",
+     "linux": "single"
+    },
+    "shelf": {},
+    "note": "One button each, no combinations: a hotkey takes a button away from the game.",
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-missingno",
@@ -25614,8 +27060,39 @@
    "esdeDesktop": [
     "MUPEN64PLUS"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "files": [
+     {
+      "path": "mupen64plus.cfg",
+      "format": "cfg",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Mupen64Plus"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/mupen64plus"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-nestopia-ue",
@@ -26533,8 +28010,34 @@
    "esdeDesktop": [
     "PROJECT64"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/project64/project64"
+    ],
+    "files": [
+     {
+      "path": "Config/Project64.cfg",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-proton",
@@ -26830,8 +28333,44 @@
    "esdeDesktop": [
     "ROSALIES-MUPEN-GUI"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/Rosalie241/RMG"
+    ],
+    "files": [
+     {
+      "path": "mupen64plus.cfg",
+      "format": "cfg",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%\\Config",
+       "%APPDATA%\\RMG\\Config"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/RMG",
+       "~/.var/app/com.github.Rosalie241.RMG/config/RMG"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-ryujinx",
@@ -26937,8 +28476,54 @@
    "esdeDesktop": [
     "RYUJINX"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "files": [
+     {
+      "path": "Config.json",
+      "format": "json",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "games/*/Config.json",
+      "format": "json",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "profiles/controller/*.json",
+      "format": "json",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Ryujinx",
+       "%EXE%\\portable"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/Ryujinx"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-sameboy",
@@ -27637,8 +29222,42 @@
    "esdeDesktop": [
     "SNES9X"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/snes9xgit/snes9x"
+    ],
+    "files": [
+     {
+      "path": "snes9x.conf",
+      "format": "conf",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/snes9x"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-solarus",
@@ -27877,8 +29496,28 @@
    "esdeDesktop": [
     "STELLA"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/stella-emu/stella"
+    ],
+    "files": [],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Stella",
+       "%EXE%"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown"
+    },
+    "shelf": {},
+    "note": "It keeps its settings in a database (stella.sqlite3), not in a text file.",
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-supermodel",
@@ -29151,8 +30790,39 @@
    "esdeDesktop": [
     "XENIA-EDGE"
    ],
-   "rev": 1,
-   "updatedAt": "2026-12-11"
+   "config": {
+    "files": [
+     {
+      "path": "xenia-edge.config.toml",
+      "format": "toml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "config/*.config.toml",
+      "format": "toml",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Xenia",
+       "%EXE%"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "fixed"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "pc-xenios",
@@ -29820,8 +31490,65 @@
    "esdeDesktop": [
     "PCSX2"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/PCSX2/pcsx2"
+    ],
+    "files": [
+     {
+      "path": "inis/PCSX2.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "gamesettings/*.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "inputprofiles/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\PCSX2",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/PCSX2",
+       "~/.var/app/net.pcsx2.PCSX2/config/PCSX2"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos"
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "linux": [
+      "hotkeys"
+     ]
+    },
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "ppsspp",
@@ -30034,8 +31761,80 @@
     "how": "shelf",
     "source": "https://github.com/hrydgard/ppsspp/blob/master/Core/CwCheat.cpp"
    },
-   "rev": 6,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/hrydgard/ppsspp"
+    ],
+    "files": [
+     {
+      "path": "PSP/SYSTEM/ppsspp.ini",
+      "format": "ini",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "PSP/SYSTEM/controls.ini",
+      "format": "ini",
+      "holds": [
+       "controls",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "PSP/SYSTEM/*_ppsspp.ini",
+      "format": "ini",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "PSP/SYSTEM/*_controls.ini",
+      "format": "ini",
+      "holds": [
+       "games",
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\PPSSPP",
+       "%EXE%\\memstick"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/ppsspp",
+       "~/.var/app/org.ppsspp.PPSSPP/config/ppsspp"
+      ]
+     },
+     "android": {
+      "access": "folder",
+      "key": "PPSSPP",
+      "how": "Pick PPSSPP's PSP folder. Settings › System › Memory stick folder shows where it is."
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos",
+     "android": "combos"
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "android": [
+      "games",
+      "controls",
+      "hotkeys"
+     ]
+    },
+    "checked": "2026-12-31"
+   },
+   "rev": 7,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-86box",
@@ -30893,8 +32692,17 @@
    "license": "GPL-2.0",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "steps": [
+     "Start the game and open the emulator's menu.",
+     "Choose Cheats, then Add Cheat.",
+     "Give it a name, paste the code, and save.",
+     "Tick the cheat in the list to turn it on."
+    ]
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-caprice32",
@@ -32784,8 +34592,17 @@
    "license": "proprietary (closed source)",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Tap +, enter a name, the type and the code, then OK.",
+     "Tick the cheat's box and go back to the game."
+    ]
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-johngbc",
@@ -32839,8 +34656,17 @@
    "license": "proprietary (closed source)",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Tap +, enter a name, the type and the code, then OK.",
+     "Tick the cheat's box and go back to the game."
+    ]
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-johnness",
@@ -32884,8 +34710,17 @@
    "license": "proprietary (closed source)",
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "cheats": {
+    "how": "app",
+    "source": "https://www.pokemoncoders.com/how-to-use-gba-cheats-on-android/",
+    "steps": [
+     "Start the game, open the menu and choose Cheats.",
+     "Tap +, enter a name, the type and the code, then OK.",
+     "Tick the cheat's box and go back to the game."
+    ]
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-kegafusion",
@@ -36027,8 +37862,43 @@
      "url": "https://github.com/xenia-canary/xenia-canary/releases/latest"
     }
    ],
-   "rev": 1,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/xenia-canary/xenia-canary"
+    ],
+    "files": [
+     {
+      "path": "xenia-canary.config.toml",
+      "format": "toml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "config/*.config.toml",
+      "format": "toml",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Xenia",
+       "%EXE%"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "fixed"
+    },
+    "shelf": {},
+    "note": "Its controller shortcuts are fixed. controller_hotkeys = true in its file turns them on.",
+    "checked": "2026-12-31"
+   },
+   "rev": 2,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-xpectroid",
@@ -36210,8 +38080,22 @@
    "esdeDesktop": [
     "REDREAM"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "files": [],
+    "where": {
+     "android": {
+      "access": "unknown"
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "note": "Its source code isn't public, so where it keeps its settings is not known.",
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "retroarch",
@@ -36352,8 +38236,90 @@
      "url": "https://www.retroarch.com/?page=platforms"
     }
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/libretro/RetroArch"
+    ],
+    "files": [
+     {
+      "path": "retroarch.cfg",
+      "format": "cfg",
+      "holds": [
+       "settings",
+       "controls",
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "config/*/*.cfg",
+      "format": "cfg",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "config/*/*.opt",
+      "format": "cfg",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "config/remaps/*/*.rmp",
+      "format": "cfg",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%",
+       "%APPDATA%\\RetroArch",
+       "C:\\RetroArch-Win64",
+       "C:\\RetroArch"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/retroarch",
+       "~/.var/app/org.libretro.RetroArch/config/retroarch"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "Shelf starts RetroArch with a settings file of its own, so nothing has to be written in there."
+     }
+    },
+    "hotkeys": {
+     "windows": "hold",
+     "linux": "hold",
+     "android": "hold"
+    },
+    "shelf": {
+     "windows": [
+      "settings",
+      "games",
+      "controls",
+      "hotkeys"
+     ],
+     "linux": [
+      "settings",
+      "games",
+      "controls"
+     ],
+     "android": [
+      "settings",
+      "games",
+      "controls",
+      "hotkeys"
+     ]
+    },
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "rpcs3",
@@ -36571,8 +38537,95 @@
    "esdeDesktop": [
     "RPCS3"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-12"
+   "config": {
+    "source": [
+     "https://github.com/RPCS3/rpcs3"
+    ],
+    "files": [
+     {
+      "path": "config/config.yml",
+      "format": "yaml",
+      "holds": [
+       "settings"
+      ],
+      "os": [
+       "windows"
+      ]
+     },
+     {
+      "path": "config/custom_configs/*.yml",
+      "format": "yaml",
+      "holds": [
+       "games"
+      ],
+      "os": [
+       "windows"
+      ]
+     },
+     {
+      "path": "config/input_configs/*/*.yml",
+      "format": "yaml",
+      "holds": [
+       "controls"
+      ],
+      "os": [
+       "windows"
+      ]
+     },
+     {
+      "path": "config.yml",
+      "format": "yaml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "custom_configs/*.yml",
+      "format": "yaml",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "input_configs/*/*.yml",
+      "format": "yaml",
+      "holds": [
+       "controls"
+      ]
+     },
+     {
+      "path": "GuiConfigs/*.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "hotkeys"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%\\portable",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/rpcs3",
+       "~/.var/app/net.rpcs3.RPCS3/config/rpcs3"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "none",
+     "linux": "none"
+    },
+    "shelf": {},
+    "note": "Its shortcuts take keyboard keys only.",
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "scummvm-app",
@@ -36755,8 +38808,43 @@
    "esdeDesktop": [
     "SCUMMVM"
    ],
-   "rev": 2,
-   "updatedAt": "2026-12-11"
+   "config": {
+    "files": [
+     {
+      "path": "scummvm.ini",
+      "format": "ini",
+      "holds": [
+       "settings",
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\ScummVM",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/scummvm"
+      ]
+     },
+     "android": {
+      "access": "unknown"
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 3,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "shadps4",
@@ -36934,7 +39022,83 @@
     "SHADPS4",
     "SHADPS4-GUI"
    ],
-   "rev": 5,
+   "config": {
+    "source": [
+     "https://github.com/shadps4-emu/shadPS4"
+    ],
+    "files": [
+     {
+      "path": "config.json",
+      "format": "json",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "config.toml",
+      "format": "toml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "custom_configs/*.json",
+      "format": "json",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "custom_configs/*.toml",
+      "format": "toml",
+      "holds": [
+       "games"
+      ]
+     },
+     {
+      "path": "input_config/global.ini",
+      "format": "ini",
+      "holds": [
+       "hotkeys"
+      ]
+     },
+     {
+      "path": "input_config/*.ini",
+      "format": "ini",
+      "holds": [
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%EXE%\\user",
+       "%APPDATA%\\shadPS4"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.local/share/shadPS4"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "combos",
+     "linux": "combos"
+    },
+    "shelf": {
+     "windows": [
+      "hotkeys"
+     ],
+     "linux": [
+      "hotkeys"
+     ]
+    },
+    "note": "It has no save states.",
+    "checked": "2026-12-31"
+   },
+   "rev": 6,
    "updatedAt": "2026-12-31"
   },
   {
@@ -37155,8 +39319,55 @@
      "Start the game: the cheats begin a second or two in."
     ]
    },
-   "rev": 7,
-   "updatedAt": "2026-12-29"
+   "config": {
+    "source": [
+     "https://github.com/Vita3K/Vita3K"
+    ],
+    "files": [
+     {
+      "path": "config.yml",
+      "format": "yaml",
+      "holds": [
+       "settings",
+       "controls"
+      ]
+     },
+     {
+      "path": "config/config_*.xml",
+      "format": "xml",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\Vita3K\\Vita3K",
+       "%EXE%\\portable",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.config/Vita3K"
+      ]
+     },
+     "android": {
+      "access": "private",
+      "how": "The folder it opens to other apps holds the games' files, not config.yml."
+     }
+    },
+    "hotkeys": {
+     "windows": "unknown",
+     "linux": "unknown",
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 8,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "winlator",
@@ -37426,8 +39637,43 @@
    "esdeDesktop": [
     "XEMU"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-16"
+   "config": {
+    "source": [
+     "https://github.com/xemu-project/xemu"
+    ],
+    "files": [
+     {
+      "path": "xemu.toml",
+      "format": "toml",
+      "holds": [
+       "settings",
+       "controls"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%APPDATA%\\xemu\\xemu",
+       "%EXE%"
+      ]
+     },
+     "linux": {
+      "dirs": [
+       "~/.local/share/xemu/xemu",
+       "~/.var/app/app.xemu.xemu/data/xemu/xemu"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "none",
+     "linux": "none"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "xenia",
@@ -37521,7 +39767,38 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 12,
+   "config": {
+    "files": [
+     {
+      "path": "xenia.config.toml",
+      "format": "toml",
+      "holds": [
+       "settings"
+      ]
+     },
+     {
+      "path": "config/*.config.toml",
+      "format": "toml",
+      "holds": [
+       "games"
+      ]
+     }
+    ],
+    "where": {
+     "windows": {
+      "dirs": [
+       "%DOCUMENTS%\\Xenia",
+       "%EXE%"
+      ]
+     }
+    },
+    "hotkeys": {
+     "windows": "fixed"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 13,
    "updatedAt": "2026-12-31"
   },
   {
@@ -37642,8 +39919,21 @@
    "esdeDesktop": [
     "YABASANSHIRO-2"
    ],
-   "rev": 3,
-   "updatedAt": "2026-12-21"
+   "config": {
+    "files": [],
+    "where": {
+     "android": {
+      "access": "unknown"
+     }
+    },
+    "hotkeys": {
+     "android": "unknown"
+    },
+    "shelf": {},
+    "checked": "2026-12-31"
+   },
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   }
  ]
 }

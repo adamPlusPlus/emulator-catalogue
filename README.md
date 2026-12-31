@@ -27,6 +27,20 @@ Shelf generator never moves a record back to an older release.
 file, in `format`), `app` (it has a cheat editor), `own` (it keeps its own list) or `none`; `steps` are what the user does,
 and for a core `codes` is false when it ignores cheat codes. No `cheats` means it isn't known.
 
+`config` says where an emulator keeps its settings and what can be set there:
+
+| Field | What it says |
+|---|---|
+| `files` | `path` inside the emulator's folder (`*` stands for any name in one folder), `format`, what it `holds` (`settings`, `games`, `controls`, `hotkeys`), and `os` when it is only there on some systems |
+| `where.windows`, `where.linux` | `dirs` to look in; `%EXE%` is the program's own folder |
+| `where.android` | `access`: `folder` (another app may write there once the user picks that folder), `private` (Android lets no other app in) or `unknown`; `how`: what the user does |
+| `hotkeys` | per system, for a controller: `combos`, `hold` (one hold button, then one each), `single`, `fixed`, `none` or `unknown` |
+| `shelf` | per system, what Shelf writes itself |
+| `from`, `note` | the first release that reads it; what else to know |
+| `source`, `checked` | what it was read from and when. No `source` means its code was not read |
+
+No `config` means it isn't known.
+
 Do not edit by hand. The files are generated in the Shelf repo (`node tools/build/gen-catalog.js`) and copied here,
 `index.json` last.
 
