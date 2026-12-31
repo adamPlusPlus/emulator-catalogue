@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 26,
- "updatedAt": "2026-12-30",
+ "version": 27,
+ "updatedAt": "2026-12-31",
  "records": [
   {
    "id": "aethersx2",
@@ -1774,11 +1774,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-30"
+   "rev": 11,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:ardens",
@@ -2198,11 +2198,11 @@
     ]
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-30",
+    "checked": "2026-12-31"
    },
-   "rev": 15,
-   "updatedAt": "2026-12-30"
+   "rev": 16,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:dosbox_pure",
@@ -2283,11 +2283,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 3,
-   "updatedAt": "2026-12-30"
+   "rev": 4,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:fake08",
@@ -2350,11 +2350,11 @@
     "codes": false
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 15,
-   "updatedAt": "2026-12-29"
+   "rev": 16,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:fceumm",
@@ -2647,11 +2647,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 14,
-   "updatedAt": "2026-12-30"
+   "rev": 15,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:gearcoleco",
@@ -2681,11 +2681,11 @@
     "codes": false
    },
    "freshness": {
-    "pushedAt": "2026-12-28",
-    "checked": "2026-12-28"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-29"
+   "rev": 14,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -3084,11 +3084,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-30"
+   "rev": 14,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mamearcade",
@@ -3324,11 +3324,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 20,
-   "updatedAt": "2026-12-30"
+   "rev": 21,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3359,11 +3359,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 20,
-   "updatedAt": "2026-12-30"
+   "rev": 21,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:mednafen_saturn",
@@ -3999,11 +3999,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-30"
+   "rev": 14,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -4184,11 +4184,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 19,
-   "updatedAt": "2026-12-30"
+   "rev": 20,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:prboom",
@@ -4212,11 +4212,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-30"
+   "rev": 11,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:prosystem",
@@ -4562,11 +4562,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-30"
+   "rev": 11,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:stella",
@@ -4590,11 +4590,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 18,
-   "updatedAt": "2026-12-30"
+   "rev": 19,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:stella2014",
@@ -4722,11 +4722,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-29",
-    "checked": "2026-12-29"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 8,
-   "updatedAt": "2026-12-29"
+   "rev": 9,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:tic80",
@@ -4778,11 +4778,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 10,
-   "updatedAt": "2026-12-30"
+   "rev": 11,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:uzem",
@@ -5130,11 +5130,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-30",
-    "checked": "2026-12-30"
+    "pushedAt": "2026-12-31",
+    "checked": "2026-12-31"
    },
-   "rev": 18,
-   "updatedAt": "2026-12-30"
+   "rev": 19,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "core:wasm4",
@@ -10558,8 +10558,9 @@
     "MUPEN64PLUS-AE"
    ],
    "latest": {
-    "version": "3.0.246",
-    "date": "2020-11-28"
+    "version": "v3.0.400",
+    "tag": "v3.0.400",
+    "date": "2026-12-30"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -10581,8 +10582,8 @@
      "For a code that isn't listed: copy it here, then use Manage cheat codes to add it."
     ]
    },
-   "rev": 5,
-   "updatedAt": "2026-12-29"
+   "rev": 6,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "esde-my-boy",
@@ -30362,9 +30363,9 @@
    "obtainium": "obtainium://add/https://github.com/rommapp/argosy-launcher",
    "open": true,
    "latest": {
-    "version": "v3.16.0",
-    "tag": "v3.16.0",
-    "date": "2026-12-30"
+    "version": "v3.16.2",
+    "tag": "v3.16.2",
+    "date": "2026-12-31"
    },
    "license": "GPL-3.0",
    "checked": "2026-12-11",
@@ -30373,8 +30374,8 @@
     "android"
    ],
    "desktopSources": [],
-   "rev": 11,
-   "updatedAt": "2026-12-30"
+   "rev": 12,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "r-armflash",
@@ -36804,9 +36805,9 @@
    "obtainium": "obtainium://add/https://github.com/shadps4-emu/shadPS4",
    "open": true,
    "latest": {
-    "version": "shadps4 v0.22.0 - codename My Name Is Bread",
-    "tag": "v.0.22.0",
-    "date": "2026-12-23"
+    "version": "shadps4 v0.22.5 - codename Metr1kZone",
+    "tag": "v.0.22.5",
+    "date": "2026-12-30"
    },
    "license": "GPL-2.0",
    "desktop": {
@@ -36933,8 +36934,8 @@
     "SHADPS4",
     "SHADPS4-GUI"
    ],
-   "rev": 4,
-   "updatedAt": "2026-12-24"
+   "rev": 5,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "strato",
@@ -37465,9 +37466,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "c8a920e_canary_experimental",
-    "tag": "c8a920e",
-    "date": "2026-12-24"
+    "version": "22f9008_canary_experimental",
+    "tag": "22f9008",
+    "date": "2026-12-31"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -37520,8 +37521,8 @@
     "XENIA",
     "XENIA-WINDOWS"
    ],
-   "rev": 11,
-   "updatedAt": "2026-12-24"
+   "rev": 12,
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "yabasanshiro",
