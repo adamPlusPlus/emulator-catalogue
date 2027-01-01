@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "emulators",
- "version": 28,
- "updatedAt": "2026-12-31",
+ "version": 29,
+ "updatedAt": "2027-01-01",
  "records": [
   {
    "id": "aethersx2",
@@ -2026,11 +2026,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-31"
+   "rev": 12,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:ardens",
@@ -2864,11 +2864,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-25",
-    "checked": "2026-12-25"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 7,
-   "updatedAt": "2026-12-29"
+   "rev": 8,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:gearboy",
@@ -2900,11 +2900,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 15,
-   "updatedAt": "2026-12-31"
+   "rev": 16,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:gearcoleco",
@@ -2934,11 +2934,11 @@
     "codes": false
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 14,
-   "updatedAt": "2026-12-31"
+   "rev": 15,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:genesis_plus_gx",
@@ -3338,11 +3338,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 14,
-   "updatedAt": "2026-12-31"
+   "rev": 15,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:mamearcade",
@@ -3581,11 +3581,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 21,
-   "updatedAt": "2026-12-31"
+   "rev": 22,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:mednafen_psx_hw",
@@ -3616,11 +3616,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 21,
-   "updatedAt": "2026-12-31"
+   "rev": 22,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:mednafen_saturn",
@@ -4258,11 +4258,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 14,
-   "updatedAt": "2026-12-31"
+   "rev": 15,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:pcsx_rearmed",
@@ -4443,11 +4443,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 20,
-   "updatedAt": "2026-12-31"
+   "rev": 21,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:prboom",
@@ -4471,11 +4471,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-31"
+   "rev": 12,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:prosystem",
@@ -4822,11 +4822,11 @@
     "codes": true
    },
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-31"
+   "rev": 12,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:stella",
@@ -4850,11 +4850,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 19,
-   "updatedAt": "2026-12-31"
+   "rev": 20,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:stella2014",
@@ -5038,11 +5038,11 @@
    "sources": [],
    "open": true,
    "freshness": {
-    "pushedAt": "2026-12-31",
-    "checked": "2026-12-31"
+    "pushedAt": "2027-01-01",
+    "checked": "2027-01-01"
    },
-   "rev": 11,
-   "updatedAt": "2026-12-31"
+   "rev": 12,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "core:uzem",
@@ -7351,9 +7351,9 @@
     "ARMSX3"
    ],
    "latest": {
-    "version": "ARMSX3 1.10.3",
-    "tag": "1.10.3",
-    "date": "2026-12-29"
+    "version": "1.10.5",
+    "tag": "1.10.5",
+    "date": "2026-12-31"
    },
    "license": "GPL-2.0",
    "downloads": [
@@ -7384,8 +7384,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 14,
-   "updatedAt": "2026-12-29"
+   "rev": 15,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "esde-ax360e",
@@ -9100,9 +9100,9 @@
     "EMUCOREX"
    ],
    "latest": {
-    "version": "v0.6.9",
-    "tag": "v0.6.9",
-    "date": "2026-12-26"
+    "version": "v0.7.0",
+    "tag": "v0.7.0",
+    "date": "2027-01-01"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -9121,8 +9121,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 8,
-   "updatedAt": "2026-12-27"
+   "rev": 9,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "esde-epsxe",
@@ -9685,9 +9685,9 @@
     "GAMENATIVE"
    ],
    "latest": {
-    "version": "v1.4.2",
-    "date": "2026-12-07",
-    "tag": "v1.4.2"
+    "version": "v1.4.3",
+    "tag": "v1.4.3",
+    "date": "2026-12-31"
    },
    "license": "GPL-3.0",
    "downloads": [
@@ -9706,8 +9706,8 @@
    ],
    "checked": "2026-12-11",
    "desktopSources": [],
-   "rev": 3,
-   "updatedAt": "2026-12-11"
+   "rev": 4,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "esde-gba-emu",
@@ -39712,9 +39712,9 @@
    "obtainium": "obtainium://add/https://github.com/xenia-canary/xenia-canary",
    "open": true,
    "latest": {
-    "version": "22f9008_canary_experimental",
-    "tag": "22f9008",
-    "date": "2026-12-31"
+    "version": "24563c9_canary_experimental",
+    "tag": "24563c9",
+    "date": "2027-01-01"
    },
    "license": "BSD-3-Clause (repo shows \"Other\")",
    "desktop": {
@@ -39798,8 +39798,8 @@
     "shelf": {},
     "checked": "2026-12-31"
    },
-   "rev": 13,
-   "updatedAt": "2026-12-31"
+   "rev": 14,
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "yabasanshiro",
